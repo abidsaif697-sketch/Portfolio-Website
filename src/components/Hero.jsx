@@ -9,7 +9,6 @@ export default function Hero() {
   const content = useLocale();
   const ref = useRef(null);
   const { isMobile, isTablet } = useBreakpoint();
-  const isSmall = isMobile || isTablet;
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
 

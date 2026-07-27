@@ -9,13 +9,14 @@ import { toggleMute, getIsMuted } from '../utils/audio';
 export default function Navigation() {
   const { scrollY } = useScroll();
   const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpenState, setMenuOpen] = useState(false);
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark');
   const [isMuted, setIsMuted] = useState(getIsMuted());
   const content = useLocale();
   const { lang, setLang } = useLanguage();
   const { isMobile, isTablet } = useBreakpoint();
   const isSmall = isMobile || isTablet;
+  const menuOpen = isSmall && menuOpenState;
 
   const handleMuteToggle = () => {
     setIsMuted(toggleMute());
@@ -34,11 +35,6 @@ export default function Navigation() {
     }
     localStorage.setItem('theme', theme);
   }, [theme]);
-
-  // Close mobile menu on resize to desktop
-  useEffect(() => {
-    if (!isSmall) setMenuOpen(false);
-  }, [isSmall]);
 
   // Lock body scroll when mobile menu is open
   useEffect(() => {
