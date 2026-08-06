@@ -125,7 +125,7 @@ export default function ContactSection() {
                   { label: 'Facebook', href: c.facebook },
                   { label: 'YouTube', href: c.youtube },
                   { label: 'Email', href: `mailto:${c.email}` },
-                ].map(({ label, href }) => (
+                ].filter(({ href }) => href).map(({ label, href }) => (
                   <motion.a key={label} href={href}
                     target={href.startsWith('http') ? '_blank' : undefined}
                     rel="noopener noreferrer"

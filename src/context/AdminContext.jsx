@@ -2,10 +2,20 @@ import { useState, useCallback } from 'react';
 import { AdminContext } from './AdminContextCore';
 import { DEFAULT_CONTENT, DEFAULT_CONTENT_AR } from '../data/defaultContent';
 
+const isPlainObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+
 function loadContent(key, defaults) {
   try {
     const saved = localStorage.getItem(key);
-    return saved ? { ...defaults, ...JSON.parse(saved) } : defaults;
+    if (!saved) return defaults;
+    const parsed = JSON.parse(saved);
+    const merged = { ...defaults, ...parsed };
+    for (const k of Object.keys(defaults)) {
+      if (isPlainObject(defaults[k]) && isPlainObject(parsed[k])) {
+        merged[k] = { ...defaults[k], ...parsed[k] };
+      }
+    }
+    return merged;
   } catch { return defaults; }
 }
 
