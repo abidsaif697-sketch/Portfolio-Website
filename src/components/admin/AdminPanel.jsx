@@ -6,7 +6,7 @@ import { useLanguage } from '../../hooks/useLanguage';
 /* ── tiny helpers ─────────────────────────────────────── */
 const inputStyle = {
   width: '100%', background: '#1a1a1a', border: '1px solid #2a2a2a',
-  borderRadius: '8px', padding: '10px 14px', color: 'var(--text-light)',
+  borderRadius: '8px', padding: '10px 14px', color: '#f2ede8',
   fontFamily: 'Inter, sans-serif', fontSize: '13px', outline: 'none',
   transition: 'border-color 0.2s ease', boxSizing: 'border-box',
 };
@@ -17,7 +17,7 @@ const labelStyle = {
 };
 const sectionHead = {
   fontFamily: 'Inter, sans-serif', fontSize: '15px', fontWeight: 700,
-  color: 'var(--text-light)', marginBottom: '16px', paddingBottom: '10px',
+  color: '#f2ede8', marginBottom: '16px', paddingBottom: '10px',
   borderBottom: '1px solid #222',
 };
 
@@ -51,7 +51,7 @@ function ImageUploadField({ label, value, onChange }) {
             onClick={() => onChange('')}
             style={{
               position: 'absolute', top: '8px', right: '8px',
-              background: 'rgba(var(--bg-dark-rgb),0.7)', border: '1px solid #444',
+              background: 'rgba(8,8,8,0.7)', border: '1px solid #444',
               borderRadius: '6px', color: '#e05555', fontWeight: 700,
               fontSize: '11px', padding: '4px 10px', cursor: 'pointer',
             }}
@@ -131,26 +131,26 @@ function ScreensUploadField({ label, value = [], onChange }) {
             <div key={i} style={{ 
               position: 'relative', width: '80px', height: '60px', 
               borderRadius: '8px', overflow: 'hidden', border: '1px solid #2a2a2a',
-              background: 'var(--bg-dark)'
+              background: '#080808'
             }}>
               <img src={src} alt={`screen ${i + 1}`} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               
               {/* Overlay Controls */}
               <div style={{
-                position: 'absolute', inset: 0, background: 'rgba(var(--bg-dark-rgb),0.4)',
+                position: 'absolute', inset: 0, background: 'rgba(8,8,8,0.4)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 gap: '4px', opacity: 0, transition: 'opacity 0.2s',
               }}
               onMouseEnter={e => e.currentTarget.style.opacity = 1}
               onMouseLeave={e => e.currentTarget.style.opacity = 0}
               >
-                {i > 0 && <button onClick={() => move(i, -1)} style={{ background: '#111', border: 'none', color: 'var(--text-light)', borderRadius: '4px', width: '20px', height: '20px', cursor: 'pointer', fontSize: '10px' }}>←</button>}
-                {i < value.length - 1 && <button onClick={() => move(i, 1)} style={{ background: '#111', border: 'none', color: 'var(--text-light)', borderRadius: '4px', width: '20px', height: '20px', cursor: 'pointer', fontSize: '10px' }}>→</button>}
+                {i > 0 && <button onClick={() => move(i, -1)} style={{ background: '#111', border: 'none', color: '#f2ede8', borderRadius: '4px', width: '20px', height: '20px', cursor: 'pointer', fontSize: '10px' }}>←</button>}
+                {i < value.length - 1 && <button onClick={() => move(i, 1)} style={{ background: '#111', border: 'none', color: '#f2ede8', borderRadius: '4px', width: '20px', height: '20px', cursor: 'pointer', fontSize: '10px' }}>→</button>}
                 <button
                   onClick={() => onChange(value.filter((_, j) => j !== i))}
                   style={{
                     background: '#e05555', border: 'none',
-                    color: 'var(--text-light)', width: '20px', height: '20px', borderRadius: '4px', cursor: 'pointer',
+                    color: '#f2ede8', width: '20px', height: '20px', borderRadius: '4px', cursor: 'pointer',
                     fontSize: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center',
                   }}
                 >✕</button>
@@ -251,7 +251,7 @@ function Accordion({ title, children, accent = '#c9a96e', onMove, isFirst, isLas
           flex: 1, display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           background: 'none', border: 'none', padding: '14px 16px', cursor: 'pointer',
           fontFamily: 'Inter, sans-serif', fontSize: '13px', fontWeight: 600,
-          color: 'var(--text-light)', textAlign: 'left',
+          color: '#f2ede8', textAlign: 'left',
         }}>
           <span style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: accent, flexShrink: 0 }} />
@@ -360,14 +360,14 @@ function FocalPointPicker({ posX, posY, onChange }) {
           borderRadius: '8px', border: '1px solid #2a2a2a', cursor: 'crosshair', overflow: 'hidden',
         }}
       >
-        {[33, 66].map(p => <div key={p} style={{ position: 'absolute', top: 0, bottom: 0, left: `${p}%`, width: '1px', background: 'rgba(var(--text-rgb),0.07)' }} />)}
-        <div style={{ position: 'absolute', left: 0, right: 0, top: '50%', height: '1px', background: 'rgba(var(--text-rgb),0.07)' }} />
+        {[33, 66].map(p => <div key={p} style={{ position: 'absolute', top: 0, bottom: 0, left: `${p}%`, width: '1px', background: 'rgba(242,237,232,0.07)' }} />)}
+        <div style={{ position: 'absolute', left: 0, right: 0, top: '50%', height: '1px', background: 'rgba(242,237,232,0.07)' }} />
         <div style={{
           position: 'absolute', left: `${posX}%`, top: `${posY}%`,
           transform: 'translate(-50%,-50%)',
           width: '18px', height: '18px', borderRadius: '50%',
           background: '#c9a96e', border: '2px solid #fff',
-          boxShadow: '0 0 0 3px rgba(201,169,110,0.35), 0 2px 8px rgba(var(--bg-dark-rgb),0.5)',
+          boxShadow: '0 0 0 3px rgba(201,169,110,0.35), 0 2px 8px rgba(8,8,8,0.5)',
           pointerEvents: 'none',
         }} />
         <div style={{
@@ -431,14 +431,14 @@ function TabHero({ content, upd }) {
           </div>
         )}
         {/* Simulated dark overlay */}
-        <div style={{ position: 'absolute', inset: 0, background: `rgba(var(--bg-dark-rgb),${media.overlayStrength / 100})`, pointerEvents: 'none' }} />
+        <div style={{ position: 'absolute', inset: 0, background: `rgba(8,8,8,${media.overlayStrength / 100})`, pointerEvents: 'none' }} />
         {media.src && (
-          <div style={{ position: 'absolute', top: '8px', left: '8px', background: 'rgba(var(--bg-dark-rgb),0.75)', border: '1px solid #333', borderRadius: '6px', padding: '3px 10px', fontFamily: 'Inter, sans-serif', fontSize: '10px', fontWeight: 700, color: '#c9a96e', letterSpacing: '0.1em', textTransform: 'uppercase', display: 'flex', gap: '6px' }}>
+          <div style={{ position: 'absolute', top: '8px', left: '8px', background: 'rgba(8,8,8,0.75)', border: '1px solid #333', borderRadius: '6px', padding: '3px 10px', fontFamily: 'Inter, sans-serif', fontSize: '10px', fontWeight: 700, color: '#c9a96e', letterSpacing: '0.1em', textTransform: 'uppercase', display: 'flex', gap: '6px' }}>
             <span>{media.type === 'video' ? '▶ Video' : '🖼 Image'}</span>
             {media.lightSrc && <span style={{ color: '#fff' }}>+ ☀️ Light</span>}
           </div>
         )}
-        <div style={{ position: 'absolute', bottom: '8px', right: '8px', fontFamily: 'Inter, sans-serif', fontSize: '9px', color: 'rgba(var(--text-rgb),0.3)', letterSpacing: '0.08em' }}>LIVE PREVIEW</div>
+        <div style={{ position: 'absolute', bottom: '8px', right: '8px', fontFamily: 'Inter, sans-serif', fontSize: '9px', color: 'rgba(242,237,232,0.3)', letterSpacing: '0.08em' }}>LIVE PREVIEW</div>
       </div>
 
       {/* Upload buttons */}
@@ -449,7 +449,7 @@ function TabHero({ content, upd }) {
           { label: 'Light Image', icon: '☀️', sub: 'PNG, JPG', ref: lightImageRef, accept: 'image/*', type: 'lightImage' },
         ].map(({ label, icon, sub, ref, type }) => (
           <button key={type} onClick={() => ref.current.click()}
-            style={{ background: '#141414', border: '1px solid #2a2a2a', borderRadius: '8px', padding: '10px 8px', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '12px', fontWeight: 600, color: 'var(--text-light)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', transition: 'border-color 0.2s' }}
+            style={{ background: '#141414', border: '1px solid #2a2a2a', borderRadius: '8px', padding: '10px 8px', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '12px', fontWeight: 600, color: '#f2ede8', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', transition: 'border-color 0.2s' }}
             onMouseEnter={e => e.currentTarget.style.borderColor = '#c9a96e'}
             onMouseLeave={e => e.currentTarget.style.borderColor = '#2a2a2a'}
           >
@@ -718,7 +718,7 @@ export default function AdminPanel() {
           border: '2px solid rgba(201,169,110,0.4)',
           color: panelOpen ? '#c9a96e' : '#080808',
           fontSize: '20px', cursor: 'pointer',
-          boxShadow: '0 8px 32px rgba(var(--bg-dark-rgb),0.5)',
+          boxShadow: '0 8px 32px rgba(8,8,8,0.5)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
         }}
       >{panelOpen ? '✕' : '⚙'}</motion.button>
@@ -728,7 +728,7 @@ export default function AdminPanel() {
         {panelOpen && (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
             onClick={() => setPanelOpen(false)}
-            style={{ position: 'fixed', inset: 0, background: 'rgba(var(--bg-dark-rgb),0.5)', zIndex: 9000, backdropFilter: 'blur(4px)' }} />
+            style={{ position: 'fixed', inset: 0, background: 'rgba(8,8,8,0.5)', zIndex: 9000, backdropFilter: 'blur(4px)' }} />
         )}
       </AnimatePresence>
 
@@ -743,7 +743,7 @@ export default function AdminPanel() {
               width: '420px', background: '#0a0a0a',
               borderLeft: '1px solid #1e1e1e', zIndex: 9999,
               display: 'flex', flexDirection: 'column',
-              boxShadow: '-20px 0 60px rgba(var(--bg-dark-rgb),0.7)',
+              boxShadow: '-20px 0 60px rgba(8,8,8,0.7)',
             }}
           >
             {/* Header */}
@@ -753,7 +753,7 @@ export default function AdminPanel() {
               flexShrink: 0,
             }}>
               <div>
-                <div style={{ fontFamily: 'Inter, sans-serif', fontSize: '16px', fontWeight: 800, color: 'var(--text-light)', letterSpacing: '-0.02em' }}>
+                <div style={{ fontFamily: 'Inter, sans-serif', fontSize: '16px', fontWeight: 800, color: '#f2ede8', letterSpacing: '-0.02em' }}>
                   ⚙ Admin Panel
                 </div>
                 <div style={{ fontFamily: 'Inter, sans-serif', fontSize: '11px', color: '#c9a96e', marginTop: '2px', letterSpacing: '0.06em' }}>

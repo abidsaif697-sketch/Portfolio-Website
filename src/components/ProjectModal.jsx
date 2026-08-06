@@ -70,12 +70,12 @@ export default function ProjectModal({ project, onClose }) {
           style={{
             width: '100%', maxWidth: '1400px', height: '85vh',
             background: '#060606',
-            border: '1px solid rgba(var(--text-rgb),0.08)',
+            border: '1px solid rgba(242,237,232,0.08)',
             borderRadius: '24px',
             overflow: 'hidden',
             display: 'grid',
             gridTemplateColumns: '420px 1fr',
-            boxShadow: '0 50px 150px rgba(var(--bg-dark-rgb),1)',
+            boxShadow: '0 50px 150px rgba(8,8,8,1)',
             position: 'relative',
           }}
         >
@@ -83,7 +83,7 @@ export default function ProjectModal({ project, onClose }) {
           <div style={{
             display: 'flex', flexDirection: 'column',
             padding: '48px 40px',
-            borderRight: '1px solid rgba(var(--text-rgb),0.05)',
+            borderRight: '1px solid rgba(242,237,232,0.05)',
             overflowY: 'auto',
             background: '#080808',
             position: 'relative',
@@ -102,12 +102,12 @@ export default function ProjectModal({ project, onClose }) {
             {/* ID + Title */}
             <div style={{
               fontFamily: 'var(--font-serif)', fontStyle: 'italic',
-              fontSize: '14px', color: 'rgba(var(--text-rgb),0.25)', marginBottom: '12px',
+              fontSize: '14px', color: 'rgba(242,237,232,0.25)', marginBottom: '12px',
             }}>{project.id}</div>
             <h2 style={{
               fontFamily: 'var(--font-display)', fontWeight: 900,
               fontSize: 'clamp(28px, 4vw, 42px)', lineHeight: 1.05, letterSpacing: '-0.04em',
-              color: 'var(--text-light)', margin: '0 0 12px',
+              color: '#f2ede8', margin: '0 0 12px',
             }}>{project.title}</h2>
             <p style={{
               fontFamily: 'var(--font-body)', fontSize: '14px',
@@ -130,7 +130,7 @@ export default function ProjectModal({ project, onClose }) {
             {/* Description */}
             <p style={{
               fontFamily: 'var(--font-body)', fontSize: '15px', lineHeight: 1.85,
-              color: 'rgba(var(--text-rgb),0.45)', marginBottom: '32px',
+              color: 'rgba(242,237,232,0.45)', marginBottom: '32px',
             }}>{project.desc}</p>
 
             {/* Keywords / Tags */}
@@ -191,7 +191,7 @@ export default function ProjectModal({ project, onClose }) {
           </div>
 
           {/* ── RIGHT: Draggable Slideshow ── */}
-          <div style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', position: 'relative', background: 'var(--bg-dark)' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', position: 'relative', background: '#080808' }}>
             
             {/* Close button (top right) */}
             <button
@@ -199,14 +199,14 @@ export default function ProjectModal({ project, onClose }) {
               style={{
                 position: 'absolute', top: '24px', right: '24px', zIndex: 100,
                 width: '44px', height: '44px', borderRadius: '50%',
-                background: 'rgba(var(--bg-dark-rgb),0.5)', border: '1px solid rgba(var(--text-rgb),0.1)',
-                color: 'var(--text-light)', fontSize: '18px', cursor: 'pointer',
+                background: 'rgba(8,8,8,0.5)', border: '1px solid rgba(242,237,232,0.1)',
+                color: '#f2ede8', fontSize: '18px', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 backdropFilter: 'blur(12px)',
                 transition: 'all 0.3s var(--ease-out)',
               }}
               onMouseEnter={e => { e.currentTarget.style.scale = '1.1'; e.currentTarget.style.background = '#e05555'; }}
-              onMouseLeave={e => { e.currentTarget.style.scale = '1'; e.currentTarget.style.background = 'rgba(var(--bg-dark-rgb),0.5)'; }}
+              onMouseLeave={e => { e.currentTarget.style.scale = '1'; e.currentTarget.style.background = 'rgba(8,8,8,0.5)'; }}
             >✕</button>
 
             {/* Slideshow area */}
@@ -240,14 +240,14 @@ export default function ProjectModal({ project, onClose }) {
                     }}
                   />
                   {/* Subtle vignette */}
-                  <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, transparent 30%, rgba(var(--bg-dark-rgb),0.3) 100%)', pointerEvents: 'none' }} />
+                  <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, transparent 30%, rgba(8,8,8,0.3) 100%)', pointerEvents: 'none' }} />
                 </motion.div>
               </AnimatePresence>
 
               {/* Progress bar (bottom of image) */}
               <div style={{
                 position: 'absolute', bottom: 0, left: 0, right: 0, height: '4px',
-                background: 'rgba(var(--text-rgb),0.05)', zIndex: 10,
+                background: 'rgba(242,237,232,0.05)', zIndex: 10,
               }}>
                 <motion.div
                   initial={false}
@@ -260,11 +260,11 @@ export default function ProjectModal({ project, onClose }) {
               {/* Hint */}
               <div style={{
                 position: 'absolute', bottom: '24px', left: '50%', transform: 'translateX(-50%)',
-                background: 'rgba(var(--bg-dark-rgb),0.6)', backdropFilter: 'blur(8px)',
+                background: 'rgba(8,8,8,0.6)', backdropFilter: 'blur(8px)',
                 borderRadius: '100px', padding: '6px 14px',
-                fontFamily: 'var(--font-body)', fontSize: '10px', fontWeight: 600, color: 'rgba(var(--text-rgb),0.4)',
+                fontFamily: 'var(--font-body)', fontSize: '10px', fontWeight: 600, color: 'rgba(242,237,232,0.4)',
                 letterSpacing: '0.08em', pointerEvents: 'none', textTransform: 'uppercase',
-                border: '1px solid rgba(var(--text-rgb),0.05)',
+                border: '1px solid rgba(242,237,232,0.05)',
               }}>
                 Drag to slide ↔
               </div>
@@ -274,7 +274,7 @@ export default function ProjectModal({ project, onClose }) {
             {screens.length > 1 && (
               <div style={{
                 display: 'flex', gap: '8px', padding: '20px 24px',
-                background: '#040404', borderTop: '1px solid rgba(var(--text-rgb),0.04)',
+                background: '#040404', borderTop: '1px solid rgba(242,237,232,0.04)',
                 overflowX: 'auto', flexShrink: 0, scrollbarWidth: 'none',
                 alignItems: 'center',
               }}>

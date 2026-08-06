@@ -41,7 +41,7 @@ export default function AdminLogin() {
           <>
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               onClick={() => { setOpen(false); setPw(''); }}
-              style={{ position: 'fixed', inset: 0, background: 'rgba(var(--bg-dark-rgb),0.7)', zIndex: 9998, backdropFilter: 'blur(8px)' }} />
+              style={{ position: 'fixed', inset: 0, background: 'rgba(var(--scrim-rgb),0.7)', zIndex: 9998, backdropFilter: 'blur(8px)' }} />
 
             <motion.div
               initial={{ opacity: 0, scale: 0.9, y: 20 }}
@@ -54,7 +54,7 @@ export default function AdminLogin() {
                 zIndex: 9999, width: '340px',
                 background: '#0a0a0a', border: '1px solid #1e1e1e',
                 borderRadius: '20px', padding: '36px 32px',
-                boxShadow: '0 40px 80px rgba(var(--bg-dark-rgb),0.8)',
+                boxShadow: '0 40px 80px rgba(var(--scrim-rgb),0.8)',
               }}
             >
               <div style={{ textAlign: 'center', marginBottom: '28px' }}>
@@ -64,7 +64,7 @@ export default function AdminLogin() {
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
                   fontSize: '22px', margin: '0 auto 16px',
                 }}>🔐</div>
-                <h3 style={{ fontFamily: 'Inter, sans-serif', fontSize: '18px', fontWeight: 800, color: 'var(--text-light)', margin: 0 }}>Admin Access</h3>
+                <h3 style={{ fontFamily: 'Inter, sans-serif', fontSize: '18px', fontWeight: 800, color: '#f2ede8', margin: 0 }}>Admin Access</h3>
                 <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '13px', color: '#555', marginTop: '6px' }}>Enter your password to continue</p>
               </div>
 
@@ -76,7 +76,7 @@ export default function AdminLogin() {
                 autoFocus
                 style={{
                   width: '100%', background: '#111', border: `1px solid ${error ? '#e05555' : '#2a2a2a'}`,
-                  borderRadius: '10px', padding: '14px 16px', color: 'var(--text-light)',
+                  borderRadius: '10px', padding: '14px 16px', color: '#f2ede8',
                   fontFamily: 'Inter, sans-serif', fontSize: '14px', outline: 'none',
                   boxSizing: 'border-box', marginBottom: '8px',
                   transition: 'border-color 0.2s ease',

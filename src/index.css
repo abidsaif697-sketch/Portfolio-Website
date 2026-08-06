@@ -16,6 +16,11 @@
   --border:     rgba(var(--text-rgb),0.08);
   --border-h:   rgba(var(--text-rgb),0.18);
 
+  /* Fixed-dark scrim for legibility overlays & shadows (photos, video, modals,
+     backdrops) — deliberately NOT theme-tied, since these darken media/dim
+     the page rather than represent page chrome. */
+  --scrim-rgb: 8, 8, 8;
+
   --font-display: 'Poppins', sans-serif;   /* bold headings */
   --font-body:    'Inter', sans-serif;      /* body copy */
   --font-serif:   'Cormorant Garamond', serif; /* elegant accents */
@@ -26,7 +31,7 @@
 
 /* ─── Light Mode Overrides ─────────────────────── */
 html.light {
-  --overlay-boost: 0.5;
+  --overlay-boost: 0.12;
   --bg-dark-rgb: 248, 245, 240;
   --text-rgb: 8, 8, 8;
   --bg-dark:    #f8f5f0;

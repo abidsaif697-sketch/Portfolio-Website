@@ -86,7 +86,7 @@ export default function ContentSection({ subtitle, title, body, image, reverse =
             animate={isInView ? { opacity: 1, scale: 1 } : {}}
             transition={{ duration: 1, ease: 'easeOut', delay: 0.15 }}
           >
-            <div style={{ position: 'relative', borderRadius: '4px', overflow: 'hidden', boxShadow: '0 60px 120px rgba(var(--bg-dark-rgb),0.7)' }}>
+            <div style={{ position: 'relative', borderRadius: '4px', overflow: 'hidden', boxShadow: '0 60px 120px rgba(var(--scrim-rgb),0.7)' }}>
               <img src={image} alt={title} style={{
                 width: '100%', height: '560px',
                 objectFit: 'cover', display: 'block',

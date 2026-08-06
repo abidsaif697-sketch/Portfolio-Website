@@ -130,7 +130,7 @@ export default function ParallaxSection({ title, subtitle, content, image, rever
                 position: 'relative',
                 borderRadius: '6px',
                 overflow: 'hidden',
-                boxShadow: '0 40px 100px rgba(var(--bg-dark-rgb),0.6)',
+                boxShadow: '0 40px 100px rgba(var(--scrim-rgb),0.6)',
               }}
             >
               <img
