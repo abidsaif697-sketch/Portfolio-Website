@@ -29,7 +29,9 @@ function Footer() {
     : [{ l: 'Work', h: '#work' }, { l: 'Experience', h: '#experience' }, { l: 'About', h: '#about' }, { l: 'Services', h: '#services' }, { l: 'Reviews', h: '#testimonials' }, { l: 'Contact', h: '#contact' }];
   const socials = [
     { label: 'Behance',  href: content.contact.behance },
-    { label: 'LinkedIn', href: '#' },
+    { label: 'LinkedIn', href: content.contact.linkedin },
+    { label: 'Facebook', href: content.contact.facebook },
+    { label: 'YouTube',  href: content.contact.youtube },
     { label: 'Email',    href: `mailto:${content.contact.email}` },
   ];
   return (

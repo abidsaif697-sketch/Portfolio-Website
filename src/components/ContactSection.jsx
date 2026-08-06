@@ -120,9 +120,11 @@ export default function ContactSection() {
 
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
                 {[
-                  { label: 'Behance', href: 'https://www.behance.net/asaif' },
-                  { label: 'LinkedIn', href: '#' },
-                  { label: 'Email', href: 'mailto:abidsayf67@gmail.com' },
+                  { label: 'Behance', href: c.behance },
+                  { label: 'LinkedIn', href: c.linkedin },
+                  { label: 'Facebook', href: c.facebook },
+                  { label: 'YouTube', href: c.youtube },
+                  { label: 'Email', href: `mailto:${c.email}` },
                 ].map(({ label, href }) => (
                   <motion.a key={label} href={href}
                     target={href.startsWith('http') ? '_blank' : undefined}

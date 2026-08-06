@@ -39,6 +39,7 @@ export const DEFAULT_CONTENT = {
   ],
   contact: {
     email: 'abidsayf67@gmail.com', phone: '+974 77697169', behance: 'https://www.behance.net/asaif',
+    linkedin: 'https://linkedin.com/in/abid-saif-2137b5156', facebook: 'https://facebook.com/themercurytech', youtube: 'https://youtube.com/@channel/UCAABDtm19JTD-wW1QIvYMsA',
     location: 'Doha, Qatar', availability: 'Available worldwide',
     heading: 'Have a project in mind?',
     subtext: "Currently available for new projects and collaborations. Whether it's a brand identity, a product design, or a creative campaign — let's make it happen.",
@@ -84,6 +85,7 @@ export const DEFAULT_CONTENT_AR = {
   ],
   contact: {
     email: 'abidsayf67@gmail.com', phone: '+974 77697169', behance: 'https://www.behance.net/asaif',
+    linkedin: 'https://linkedin.com/in/abid-saif-2137b5156', facebook: 'https://facebook.com/themercurytech', youtube: 'https://youtube.com/@channel/UCAABDtm19JTD-wW1QIvYMsA',
     location: 'الدوحة، قطر', availability: 'متاح عالمياً',
     heading: 'هل لديك مشروع؟',
     subtext: 'متاح حالياً لمشاريع وتعاونات جديدة. سواء كانت هوية بصرية أو تصميم منتج أو حملة إبداعية — دعنا نصنعها معاً.',

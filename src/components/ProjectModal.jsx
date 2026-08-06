@@ -235,7 +235,7 @@ export default function ProjectModal({ project, onClose }) {
                     alt={`${project.title} screen ${activeScreen + 1}`}
                     style={{
                       width: '100%', height: '100%',
-                      objectFit: 'cover', objectPosition: 'center top',
+                      objectFit: 'contain', objectPosition: 'center',
                       pointerEvents: 'none',
                     }}
                   />
