@@ -292,44 +292,6 @@ export default function TestimonialsSection() {
           </div>
         )}
       </motion.div>
-
-      {/* Bottom CTA */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={inView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
-        style={{
-          maxWidth: '1200px', margin: '72px auto 0',
-          padding: `0 ${sidePad}`, position: 'relative', zIndex: 1,
-          textAlign: 'center',
-        }}
-      >
-        <a
-          href="https://www.google.com/search?q=Abid+Saif+Designer"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{
-            display: 'inline-flex', alignItems: 'center', gap: '10px',
-            fontFamily: 'var(--font-display)', fontWeight: 700,
-            fontSize: '13px', letterSpacing: '0.04em',
-            color: 'var(--text-muted)',
-            border: '1px solid var(--border)',
-            borderRadius: '100px', padding: '12px 24px',
-            transition: 'color 0.2s, border-color 0.2s',
-          }}
-          onMouseEnter={e => {
-            e.currentTarget.style.color = 'var(--accent)';
-            e.currentTarget.style.borderColor = 'rgba(201,169,110,0.4)';
-          }}
-          onMouseLeave={e => {
-            e.currentTarget.style.color = 'var(--text-muted)';
-            e.currentTarget.style.borderColor = 'var(--border)';
-          }}
-        >
-          <GoogleLogo size={14} />
-          {lang === 'ar' ? 'عرض جميع التقييمات على Google ↗' : 'View all reviews on Google ↗'}
-        </a>
-      </motion.div>
     </section>
   );
 }
