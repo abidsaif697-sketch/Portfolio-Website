@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Sun } from 'lucide-react';
 import { useAdmin } from '../../hooks/useAdmin';
 import { useLanguage } from '../../hooks/useLanguage';
 
@@ -435,7 +436,7 @@ function TabHero({ content, upd }) {
         {media.src && (
           <div style={{ position: 'absolute', top: '8px', left: '8px', background: 'rgba(8,8,8,0.75)', border: '1px solid #333', borderRadius: '6px', padding: '3px 10px', fontFamily: 'Inter, sans-serif', fontSize: '10px', fontWeight: 700, color: '#c9a96e', letterSpacing: '0.1em', textTransform: 'uppercase', display: 'flex', gap: '6px' }}>
             <span>{media.type === 'video' ? '▶ Video' : '🖼 Image'}</span>
-            {media.lightSrc && <span style={{ color: '#fff' }}>+ ☀️ Light</span>}
+            {media.lightSrc && <span style={{ color: '#fff', display: 'inline-flex', alignItems: 'center', gap: '3px' }}>+ <Sun size={10} /> Light</span>}
           </div>
         )}
         <div style={{ position: 'absolute', bottom: '8px', right: '8px', fontFamily: 'Inter, sans-serif', fontSize: '9px', color: 'rgba(242,237,232,0.3)', letterSpacing: '0.08em' }}>LIVE PREVIEW</div>
@@ -446,7 +447,7 @@ function TabHero({ content, upd }) {
         {[
           { label: 'Upload Video', icon: '🎬', sub: 'MP4, WebM', ref: videoRef, accept: 'video/mp4,video/webm', type: 'video' },
           { label: 'Dark Image', icon: '🖼', sub: 'PNG, JPG', ref: imageRef, accept: 'image/*', type: 'image' },
-          { label: 'Light Image', icon: '☀️', sub: 'PNG, JPG', ref: lightImageRef, accept: 'image/*', type: 'lightImage' },
+          { label: 'Light Image', icon: <Sun size={18} />, sub: 'PNG, JPG', ref: lightImageRef, accept: 'image/*', type: 'lightImage' },
         ].map(({ label, icon, sub, ref, type }) => (
           <button key={type} onClick={() => ref.current.click()}
             style={{ background: '#141414', border: '1px solid #2a2a2a', borderRadius: '8px', padding: '10px 8px', cursor: 'pointer', fontFamily: 'Inter, sans-serif', fontSize: '12px', fontWeight: 600, color: '#f2ede8', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', transition: 'border-color 0.2s' }}

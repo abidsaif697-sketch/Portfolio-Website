@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
+import { MapPin } from 'lucide-react';
 import { useLocale } from '../hooks/useLocale';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import RevealText from './RevealText';
@@ -232,7 +233,7 @@ export default function Hero() {
           backdropFilter: 'blur(10px)',
         }}
       >
-        <span style={{ fontSize: '14px' }}>📍</span>
+        <MapPin size={14} style={{ color: 'rgba(var(--text-rgb),0.7)', flexShrink: 0 }} />
         <span style={{
           fontFamily: 'var(--font-body)',
           fontSize: isMobile ? '11px' : '12px',

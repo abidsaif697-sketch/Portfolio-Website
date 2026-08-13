@@ -1,5 +1,6 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
+import { GraduationCap, Wrench, Award } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 
@@ -124,7 +125,7 @@ export default function AboutSection() {
             )}
 
             <div style={{ padding: '20px 24px', borderRadius: '10px', border: '1px solid var(--border)', background: 'rgba(201,169,110,0.06)', marginBottom: '28px' }}>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '8px' }}>🎓 {lang === 'ar' ? 'التعليم' : 'Education'}</p>
+              <p style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '8px' }}><GraduationCap size={14} /> {lang === 'ar' ? 'التعليم' : 'Education'}</p>
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '15px', fontWeight: 700, color: 'var(--text-light)', marginBottom: '4px' }}>{lang === 'ar' ? 'بكالوريوس في علوم الحاسب' : "Bachelor's in Computer Science"}</p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)' }}>{lang === 'ar' ? 'جامعة هزارة مانسهرا · يوليو 2014 – يناير 2018' : 'Hazara University Mansehra · July 2014 – January 2018'}</p>
             </div>
@@ -158,7 +159,7 @@ export default function AboutSection() {
 
         {/* Tools */}
         <motion.div variants={fadeUp}>
-          <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}>🛠 {lang === 'ar' ? 'الأدوات والبرامج' : 'Tools & Software'}</p>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Wrench size={14} /> {lang === 'ar' ? 'الأدوات والبرامج' : 'Tools & Software'}</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '72px' }}>
             {tools.map(({ name, icon }) => (
               <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
@@ -172,7 +173,7 @@ export default function AboutSection() {
 
         {/* Certifications */}
         <motion.div variants={fadeUp}>
-          <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}>📜 {lang === 'ar' ? 'الشهادات المهنية' : 'Certifications'}</p>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Award size={14} /> {lang === 'ar' ? 'الشهادات المهنية' : 'Certifications'}</p>
           <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(2, 1fr)', gap: '16px' }}>
             {certs.map((c, i) => (
               <motion.div key={i} whileHover={{ borderColor: 'rgba(201,169,110,0.4)' }}

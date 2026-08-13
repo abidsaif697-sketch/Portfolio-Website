@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
+import { Sun, Moon, Volume2, VolumeX } from 'lucide-react';
 import { useLocale } from '../hooks/useLocale';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
@@ -110,19 +111,21 @@ export default function Navigation() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginLeft: '12px' }}>
               <Magnetic scale={1.15}>
                 <motion.button onClick={handleMuteToggle}
+                  aria-label={isMuted ? 'Unmute' : 'Mute'}
                   whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-                  style={{ display: 'flex', background: 'transparent', border: 'none', width: '34px', height: '34px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', opacity: isMuted ? 0.4 : 1, transition: 'opacity 0.2s', fontSize: '15px' }}
+                  style={{ display: 'flex', background: 'transparent', border: 'none', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', opacity: isMuted ? 0.4 : 1, transition: 'opacity 0.2s', color: 'var(--accent)' }}
                 >
-                  {isMuted ? '🔇' : '🔉'}
+                  {isMuted ? <VolumeX size={17} /> : <Volume2 size={17} />}
                 </motion.button>
               </Magnetic>
 
               <Magnetic scale={1.15}>
                 <motion.button onClick={toggleTheme}
+                  aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
                   whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-                  style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '34px', height: '34px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
+                  style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
                 >
-                  {theme === 'dark' ? '☀️' : '🌙'}
+                  {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
                 </motion.button>
               </Magnetic>
 
@@ -157,10 +160,11 @@ export default function Navigation() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', zIndex: 101 }}>
             {/* Theme toggle */}
             <motion.button onClick={toggleTheme}
+              aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
               whileTap={{ scale: 0.95 }}
-              style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '34px', height: '34px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
+              style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
             >
-              {theme === 'dark' ? '☀️' : '🌙'}
+              {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
             </motion.button>
 
             {/* Lang toggle */}
@@ -186,7 +190,7 @@ export default function Navigation() {
                 display: 'flex', flexDirection: 'column', justifyContent: 'center',
                 alignItems: 'center', gap: '5px',
                 background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)',
-                borderRadius: '10px', width: '40px', height: '40px',
+                borderRadius: '10px', width: '44px', height: '44px',
                 cursor: 'pointer', padding: '10px',
               }}
               aria-label="Toggle menu"
@@ -284,9 +288,10 @@ export default function Navigation() {
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <button
                   onClick={handleMuteToggle}
-                  style={{ flex: 1, background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '10px', padding: '14px', fontSize: '18px', cursor: 'pointer' }}
+                  aria-label={isMuted ? 'Unmute' : 'Mute'}
+                  style={{ flex: 1, background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '10px', padding: '14px', minHeight: '44px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--accent)', cursor: 'pointer' }}
                 >
-                  {isMuted ? '🔇' : '🔉'}
+                  {isMuted ? <VolumeX size={18} /> : <Volume2 size={18} />}
                 </button>
                 <a
                   href="https://www.behance.net/asaif" target="_blank" rel="noopener noreferrer"

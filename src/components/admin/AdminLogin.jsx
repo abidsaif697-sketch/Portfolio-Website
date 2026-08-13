@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Lock } from 'lucide-react';
 import { useAdmin } from '../../hooks/useAdmin';
 
 export default function AdminLogin() {
@@ -22,18 +23,19 @@ export default function AdminLogin() {
         whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}
         onClick={() => setOpen(true)}
         title="Admin Login"
+        aria-label="Admin Login"
         style={{
           position: 'fixed', bottom: '32px', left: '32px', zIndex: 8000,
-          width: '40px', height: '40px', borderRadius: '50%',
+          width: '44px', height: '44px', borderRadius: '50%',
           background: 'rgba(var(--text-rgb),0.04)', border: '1px solid rgba(var(--text-rgb),0.08)',
-          color: 'rgba(var(--text-rgb),0.25)', fontSize: '16px', cursor: 'pointer',
+          color: 'rgba(var(--text-rgb),0.25)', cursor: 'pointer',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           transition: 'all 0.3s ease',
           backdropFilter: 'blur(8px)',
         }}
         onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(201,169,110,0.4)'; e.currentTarget.style.color = '#c9a96e'; }}
         onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(var(--text-rgb),0.08)'; e.currentTarget.style.color = 'rgba(var(--text-rgb),0.25)'; }}
-      >🔒</motion.button>
+      ><Lock size={16} /></motion.button>
 
       {/* Modal */}
       <AnimatePresence>
@@ -62,8 +64,8 @@ export default function AdminLogin() {
                   width: '52px', height: '52px', borderRadius: '50%',
                   background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.3)',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  fontSize: '22px', margin: '0 auto 16px',
-                }}>🔐</div>
+                  color: '#c9a96e', margin: '0 auto 16px',
+                }}><Lock size={22} /></div>
                 <h3 style={{ fontFamily: 'Inter, sans-serif', fontSize: '18px', fontWeight: 800, color: '#f2ede8', margin: 0 }}>Admin Access</h3>
                 <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '13px', color: '#555', marginTop: '6px' }}>Enter your password to continue</p>
               </div>

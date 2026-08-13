@@ -183,8 +183,8 @@ export default function ProjectModal({ project, onClose }) {
                       {isPlaying ? 'PAUSE SLIDESHOW' : 'AUTO PLAY'}
                     </button>
                   )}
-                  <button onClick={prevScreen} style={{ background: 'none', border: '1px solid #222', color: '#888', width: '32px', height: '32px', borderRadius: '50%', cursor: 'pointer', fontSize: '14px' }}>←</button>
-                  <button onClick={nextScreen} style={{ background: 'none', border: '1px solid #222', color: '#888', width: '32px', height: '32px', borderRadius: '50%', cursor: 'pointer', fontSize: '14px' }}>→</button>
+                  <button onClick={prevScreen} aria-label="Previous screen" style={{ background: 'none', border: '1px solid #222', color: '#888', width: '44px', height: '44px', borderRadius: '50%', cursor: 'pointer', fontSize: '14px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>←</button>
+                  <button onClick={nextScreen} aria-label="Next screen" style={{ background: 'none', border: '1px solid #222', color: '#888', width: '44px', height: '44px', borderRadius: '50%', cursor: 'pointer', fontSize: '14px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>→</button>
                 </div>
               </div>
             )}
