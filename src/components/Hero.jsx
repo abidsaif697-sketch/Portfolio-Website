@@ -58,13 +58,24 @@ export default function Hero() {
             )}
           </>
         ) : heroMedia.src ? (
-          <img src={heroMedia.src} alt="Hero background"
-            style={{
-              width: '100%', height: '100%', objectFit: 'cover',
-              objectPosition: `${heroMedia.posX}% ${heroMedia.posY}%`,
-              transform: `scale(${heroMedia.scale})`,
-              filter: `brightness(${heroMedia.brightness}%) contrast(${heroMedia.contrast}%)${heroMedia.blur > 0 ? ` blur(${heroMedia.blur}px)` : ''}`,
-            }} />
+          <>
+            <img className={heroMedia.lightSrc ? 'dark-only' : ''} src={heroMedia.src} alt="Hero background"
+              style={{
+                width: '100%', height: '100%', objectFit: 'cover',
+                objectPosition: `${heroMedia.posX}% ${heroMedia.posY}%`,
+                transform: `scale(${heroMedia.scale})`,
+                filter: `brightness(${heroMedia.brightness}%) contrast(${heroMedia.contrast}%)${heroMedia.blur > 0 ? ` blur(${heroMedia.blur}px)` : ''}`,
+              }} />
+            {heroMedia.lightSrc && (
+              <img className="light-only" src={heroMedia.lightSrc} alt="Hero light background"
+                style={{
+                  width: '100%', height: '100%', objectFit: 'cover',
+                  objectPosition: `${heroMedia.posX}% ${heroMedia.posY}%`,
+                  transform: `scale(${heroMedia.scale})`,
+                  filter: `brightness(${heroMedia.brightness}%) contrast(${heroMedia.contrast}%)${heroMedia.blur > 0 ? ` blur(${heroMedia.blur}px)` : ''}`,
+                }} />
+            )}
+          </>
         ) : null}
       </motion.div>
 
