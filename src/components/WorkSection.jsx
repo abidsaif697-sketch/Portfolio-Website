@@ -45,8 +45,8 @@ function SlideCard({ slide, isActive, onClick, onViewProject }) {
       <div style={{
         position: 'absolute', inset: 0,
         background: isActive
-          ? 'linear-gradient(to top, rgba(var(--bg-dark-rgb),0.92) 0%, rgba(var(--bg-dark-rgb),0.4) 55%, rgba(var(--bg-dark-rgb),0.08) 100%)'
-          : 'linear-gradient(to top, rgba(var(--bg-dark-rgb),0.82) 0%, rgba(var(--bg-dark-rgb),0.55) 100%)',
+          ? 'linear-gradient(to top, rgba(var(--scrim-rgb),0.92) 0%, rgba(var(--scrim-rgb),0.4) 55%, rgba(var(--scrim-rgb),0.08) 100%)'
+          : 'linear-gradient(to top, rgba(var(--scrim-rgb),0.82) 0%, rgba(var(--scrim-rgb),0.55) 100%)',
         transition: 'background 0.5s ease',
       }} />
       <div style={{
@@ -67,15 +67,15 @@ function SlideCard({ slide, isActive, onClick, onViewProject }) {
             background: slide.accent + '18', border: `1px solid ${slide.accent}44`,
             padding: '5px 12px', borderRadius: '100px',
           }}>{slide.category}</span>
-          <span style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '13px', color: 'rgba(var(--text-rgb),0.35)' }}>{slide.year}</span>
+          <span style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '13px', color: 'rgba(242,237,232,0.35)' }}>{slide.year}</span>
         </div>
 
         <div>
-          <div style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '13px', color: 'rgba(var(--text-rgb),0.35)', marginBottom: '10px' }}>{slide.id}</div>
+          <div style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '13px', color: 'rgba(242,237,232,0.35)', marginBottom: '10px' }}>{slide.id}</div>
           <h3 style={{
             fontFamily: 'var(--font-display)',
             fontSize: isActive ? (isMobile ? '22px' : 'clamp(28px, 3.5vw, 46px)') : '22px',
-            fontWeight: 800, lineHeight: 1.1, color: 'var(--text-light)',
+            fontWeight: 800, lineHeight: 1.1, color: '#f2ede8',
             marginBottom: '14px', letterSpacing: '-0.02em',
             transition: 'font-size 0.5s ease',
           }}>{slide.title}</h3>
@@ -84,11 +84,13 @@ function SlideCard({ slide, isActive, onClick, onViewProject }) {
             <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
               <p style={{
                 fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.75,
-                color: 'rgba(var(--text-rgb),0.6)', marginBottom: '20px',
+                color: 'rgba(242,237,232,0.6)', marginBottom: '20px',
                 maxWidth: isMobile ? '100%' : '440px',
               }}>{slide.desc}</p>
               <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '24px' }}>
-                {slide.tags.map(t => <span key={t} className="chip">{t}</span>)}
+                {slide.tags.map(t => (
+                  <span key={t} className="chip" style={{ color: 'rgba(242,237,232,0.65)', borderColor: 'rgba(242,237,232,0.15)' }}>{t}</span>
+                ))}
               </div>
               <div
                 onClick={(e) => { e.stopPropagation(); onViewProject(slide); }}
@@ -222,13 +224,13 @@ function ProjectGrid({ slides, onViewProject }) {
           <motion.img src={slide.image} alt={slide.title} loading="lazy" decoding="async"
             variants={{ hovered: { scale: 1.07 } }} transition={{ duration: 0.6 }}
             style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
-          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(var(--bg-dark-rgb),0.88) 0%, rgba(var(--bg-dark-rgb),0.1) 60%)' }} />
+          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(var(--scrim-rgb),0.88) 0%, rgba(var(--scrim-rgb),0.1) 60%)' }} />
           <motion.div variants={{ hovered: { scaleX: 1 } }} initial={{ scaleX: 0 }}
             style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '2px', background: slide.accent, transformOrigin: 'left', transition: 'transform 0.5s var(--ease-expo)' }} />
           <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '20px 24px', zIndex: 2 }}>
             <span style={{ fontFamily: 'var(--font-body)', fontSize: '10px', fontWeight: 600, letterSpacing: '0.18em', color: slide.accent, textTransform: 'uppercase', display: 'block', marginBottom: '8px' }}>{slide.category}</span>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
-              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '16px' : '20px', fontWeight: 800, color: 'var(--text-light)', letterSpacing: '-0.01em', lineHeight: 1.2 }}>{slide.title}</h4>
+              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '16px' : '20px', fontWeight: 800, color: '#f2ede8', letterSpacing: '-0.01em', lineHeight: 1.2 }}>{slide.title}</h4>
               <motion.span variants={{ hovered: { x: 0, opacity: 1 } }} initial={{ x: lang === 'ar' ? 8 : -8, opacity: 0 }} style={{ color: slide.accent, fontSize: '18px' }}>{lang === 'ar' ? '↖' : '↗'}</motion.span>
             </div>
           </div>
