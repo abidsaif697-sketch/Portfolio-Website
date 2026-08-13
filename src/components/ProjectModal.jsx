@@ -1,29 +1,72 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, useMotionValue, animate as animateValue } from 'framer-motion';
+import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
+
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 4;
+const ZOOM_STEP = 0.5;
+const clampZoom = z => Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, +z.toFixed(2)));
 
 export default function ProjectModal({ project, onClose }) {
   const [activeScreen, setActiveScreen] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [playSpeed] = useState(3000);
+  const [zoom, setZoom] = useState(1);
   const timerRef = useRef(null);
+  const boundsRef = useRef(null);
+  const panX = useMotionValue(0);
+  const panY = useMotionValue(0);
+  const scaleMV = useMotionValue(1);
+
+  useEffect(() => {
+    const controls = animateValue(scaleMV, zoom, { duration: 0.25, ease: [0.16, 1, 0.3, 1] });
+    return controls.stop;
+  }, [zoom, scaleMV]);
 
   const screens = project?.screens?.length ? project.screens : [project?.image].filter(Boolean);
 
+  const resetPan = useCallback(() => {
+    animateValue(panX, 0, { duration: 0.25, ease: [0.16, 1, 0.3, 1] });
+    animateValue(panY, 0, { duration: 0.25, ease: [0.16, 1, 0.3, 1] });
+  }, [panX, panY]);
+
+  const resetZoom = useCallback(() => {
+    setZoom(1);
+    resetPan();
+  }, [resetPan]);
+
+  const zoomIn  = useCallback(() => setZoom(z => clampZoom(z + ZOOM_STEP)), []);
+  const zoomOut = useCallback(() => setZoom(z => {
+    const next = clampZoom(z - ZOOM_STEP);
+    if (next === 1) resetPan();
+    return next;
+  }), [resetPan]);
+
+  const toggleZoom = useCallback(() => {
+    if (zoom > 1) resetZoom();
+    else setZoom(2.5);
+  }, [zoom, resetZoom]);
+
   const nextScreen = useCallback(() => {
     if (!screens.length) return;
+    resetZoom();
     setActiveScreen(s => s === screens.length - 1 ? 0 : s + 1);
-  }, [screens.length]);
+  }, [screens.length, resetZoom]);
 
   const prevScreen = useCallback(() => {
     if (!screens.length) return;
+    resetZoom();
     setActiveScreen(s => s === 0 ? screens.length - 1 : s - 1);
-  }, [screens.length]);
+  }, [screens.length, resetZoom]);
 
   const handleKey = useCallback((e) => {
     if (e.key === 'Escape') onClose();
     if (e.key === 'ArrowRight') nextScreen();
     if (e.key === 'ArrowLeft')  prevScreen();
-  }, [onClose, nextScreen, prevScreen]);
+    if (e.key === '+' || e.key === '=') zoomIn();
+    if (e.key === '-' || e.key === '_') zoomOut();
+    if (e.key === '0') resetZoom();
+  }, [onClose, nextScreen, prevScreen, zoomIn, zoomOut, resetZoom]);
 
   useEffect(() => {
     document.addEventListener('keydown', handleKey);
@@ -40,6 +83,23 @@ export default function ProjectModal({ project, onClose }) {
     }
     return () => clearInterval(timerRef.current);
   }, [isPlaying, nextScreen, playSpeed, screens.length]);
+
+  // Wheel-to-zoom on the slideshow area (non-passive so preventDefault works)
+  useEffect(() => {
+    const el = boundsRef.current;
+    if (!el) return;
+    const onWheel = (e) => {
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? ZOOM_STEP : -ZOOM_STEP;
+      setZoom(z => {
+        const next = clampZoom(z + delta);
+        if (next === 1) resetPan();
+        return next;
+      });
+    };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    return () => el.removeEventListener('wheel', onWheel);
+  }, [resetPan]);
 
   if (!project) return null;
 
@@ -210,13 +270,15 @@ export default function ProjectModal({ project, onClose }) {
             >✕</button>
 
             {/* Slideshow area */}
-            <div style={{ flex: 1, position: 'relative', cursor: 'grab', overflow: 'hidden' }} active={activeScreen}>
+            <div ref={boundsRef} title="Scroll or double-click to zoom · Drag to pan" style={{ flex: 1, position: 'relative', cursor: zoom > 1 ? 'grab' : 'zoom-in', overflow: 'hidden' }}>
               <AnimatePresence initial={false} custom={activeScreen}>
                 <motion.div
                   key={activeScreen}
                   drag="x"
+                  dragListener={zoom === 1}
                   dragConstraints={{ left: 0, right: 0 }}
                   onDragEnd={(e, { offset }) => {
+                    if (zoom > 1) return;
                     const swipe = offset.x;
                     if (swipe < -100 && activeScreen < screens.length - 1) nextScreen();
                     else if (swipe > 100 && activeScreen > 0) prevScreen();
@@ -230,19 +292,59 @@ export default function ProjectModal({ project, onClose }) {
                     width: '100%', height: '100%',
                   }}
                 >
-                  <img
+                  <motion.img
                     src={screens[activeScreen]}
                     alt={`${project.title} screen ${activeScreen + 1}`}
+                    onDoubleClick={toggleZoom}
+                    drag
+                    dragListener={zoom > 1}
+                    dragConstraints={boundsRef}
+                    dragElastic={0.08}
+                    dragMomentum={false}
                     style={{
                       width: '100%', height: '100%',
                       objectFit: 'contain', objectPosition: 'center',
-                      pointerEvents: 'none',
+                      x: panX, y: panY, scale: scaleMV,
+                      cursor: zoom > 1 ? 'grab' : 'zoom-in',
+                      touchAction: 'none',
                     }}
                   />
                   {/* Subtle vignette */}
                   <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, transparent 30%, rgba(8,8,8,0.3) 100%)', pointerEvents: 'none' }} />
                 </motion.div>
               </AnimatePresence>
+
+              {/* Zoom controls */}
+              <div style={{
+                position: 'absolute', bottom: '24px', left: '50%', transform: 'translateX(-50%)',
+                display: 'flex', alignItems: 'center', gap: '2px', zIndex: 20,
+                background: 'rgba(8,8,8,0.6)', backdropFilter: 'blur(8px)',
+                borderRadius: '100px', padding: '4px',
+                border: '1px solid rgba(242,237,232,0.08)',
+              }}>
+                <button onClick={zoomOut} disabled={zoom <= MIN_ZOOM} aria-label="Zoom out"
+                  style={{
+                    width: '44px', height: '44px', borderRadius: '50%', background: 'none', border: 'none',
+                    color: zoom <= MIN_ZOOM ? '#3a3a3a' : '#f2ede8', cursor: zoom <= MIN_ZOOM ? 'default' : 'pointer',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'color 0.2s',
+                  }}
+                ><ZoomOut size={16} /></button>
+                <button onClick={resetZoom} aria-label="Reset zoom to fit"
+                  style={{
+                    minWidth: '56px', height: '44px', padding: '0 10px', borderRadius: '100px',
+                    background: 'none', border: 'none', color: 'rgba(242,237,232,0.65)',
+                    fontFamily: 'var(--font-body)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.04em',
+                    cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '5px',
+                  }}
+                >{zoom === 1 ? <><Maximize2 size={12} /> FIT</> : `${Math.round(zoom * 100)}%`}</button>
+                <button onClick={zoomIn} disabled={zoom >= MAX_ZOOM} aria-label="Zoom in"
+                  style={{
+                    width: '44px', height: '44px', borderRadius: '50%', background: 'none', border: 'none',
+                    color: zoom >= MAX_ZOOM ? '#3a3a3a' : '#f2ede8', cursor: zoom >= MAX_ZOOM ? 'default' : 'pointer',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'color 0.2s',
+                  }}
+                ><ZoomIn size={16} /></button>
+              </div>
 
               {/* Progress bar (bottom of image) */}
               <div style={{
@@ -257,17 +359,6 @@ export default function ProjectModal({ project, onClose }) {
                 />
               </div>
 
-              {/* Hint */}
-              <div style={{
-                position: 'absolute', bottom: '24px', left: '50%', transform: 'translateX(-50%)',
-                background: 'rgba(8,8,8,0.6)', backdropFilter: 'blur(8px)',
-                borderRadius: '100px', padding: '6px 14px',
-                fontFamily: 'var(--font-body)', fontSize: '10px', fontWeight: 600, color: 'rgba(242,237,232,0.4)',
-                letterSpacing: '0.08em', pointerEvents: 'none', textTransform: 'uppercase',
-                border: '1px solid rgba(242,237,232,0.05)',
-              }}>
-                Drag to slide ↔
-              </div>
             </div>
 
             {/* Thumbnail Strip (Bottom) */}
