@@ -80,7 +80,7 @@
 .adm .modal-box header { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
 @container (max-width:720px) {
   .adm .split { grid-template-columns:minmax(0,1fr); }
-  .adm .list { position:static; max-height:300px; }
+  .adm .list { position:static; max-height:520px; }
   .adm .pair { grid-template-columns:minmax(0,1fr); }
   .adm .pair-head { display:none; }
 }
@@ -119,3 +119,31 @@
 .adm .results { overflow-y:auto; max-height:36vh; }
 .adm .results b { font-weight:400; margin-right:auto; }
 .adm .warn-list { color:#f0c674; padding-left:16px; margin:8px 0; }
+.adm .list ul { min-height:180px; flex:1; }
+.adm .projects.over { border-color:var(--gold); border-style:dashed; }
+.adm .search.grow input { flex:1; }
+.adm .bulk { min-height:36px; margin-bottom:10px; }
+.adm .project-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; list-style:none; }
+.adm .project-grid li { position:relative; display:flex; flex-direction:column; background:var(--bg); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+.adm .project-grid li.on { border-color:var(--gold); box-shadow:0 0 0 1px var(--gold); }
+.adm .project-grid li.off .cover { opacity:.45; }
+.adm .project-grid li > input { position:absolute; top:8px; left:8px; }
+.adm .project-grid .cover { border:0; padding:0; height:120px; background:var(--panel); color:var(--muted); }
+.adm .project-grid .cover img { width:100%; height:120px; object-fit:cover; display:block; }
+.adm .project-grid .meta { flex:1; display:flex; flex-direction:column; gap:2px; text-align:left; padding:8px 10px; border:0; background:none; }
+.adm .project-grid small { color:var(--muted); font-size:11px; }
+.adm .project-grid small.todo, .adm .warn-line { color:#f0c674; }
+.adm .project-grid small.done { color:var(--green); }
+.adm .project-grid .quick { display:flex; justify-content:space-between; border-top:1px solid var(--line); padding:2px 4px; }
+.adm .project-grid .quick .icon { min-width:26px; height:28px; }
+.adm .btn.danger { color:var(--red); }
+.adm .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin:10px 0 16px; }
+.adm .tabs button { background:none; border:0; border-bottom:2px solid transparent; padding:8px 14px; color:var(--muted); }
+.adm .tabs button.on { color:var(--text); border-bottom-color:var(--gold); }
+.adm .item-head { flex-wrap:wrap; }
+.adm button.chip-a { cursor:pointer; }
+.adm select.category { width:auto; max-width:220px; }
+/* The site's global scrollbar is 3px; the dashboard needs one that is easy to grab. */
+.adm ::-webkit-scrollbar { width:12px; height:12px; }
+.adm ::-webkit-scrollbar-track { background:var(--bg); }
+.adm ::-webkit-scrollbar-thumb { background:var(--gold); border-radius:10px; border:2px solid var(--bg); min-height:40px; }

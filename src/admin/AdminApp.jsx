@@ -8,6 +8,7 @@ import { DesignEditor, FormEditor, HeroMediaEditor, ListEditor, SeoEditor } from
 import Preview from './Preview';
 import { BackupCard, HistoryCard, PublishDialog } from './Publish';
 import MediaPage from './MediaPage';
+import ProjectsPage from './ProjectsPage';
 import HealthPage from './HealthPage';
 import StyleBuilder from './StyleBuilder';
 import { FindReplace, Palette as CommandPalette } from './Commands';
@@ -30,7 +31,7 @@ export default function AdminApp() {
   const [showPreview, setShowPreview] = useState(() => window.innerWidth > 1300);
   const [publishing, setPublishing] = useState(false);
   const [dialog, setDialog] = useState('');
-  const [target, setTarget] = useState({ index: 0, jump: 0 });
+  const [target, setTarget] = useState({ index: null, jump: 0 });
   const state = history.present;
 
   const edit = useCallback((change, key) => dispatch({ type: 'edit', change, key, at: Date.now() }), []);
@@ -57,7 +58,7 @@ export default function AdminApp() {
     return () => clearTimeout(t);
   }, [state, ready, history.changed]);
 
-  const goTo = useCallback((key, index = 0) => {
+  const goTo = useCallback((key, index = null) => {
     setPage(key);
     setTarget(t => ({ index, jump: t.jump + 1 }));
   }, []);
@@ -109,7 +110,7 @@ export default function AdminApp() {
       <nav aria-label="Admin sections">
         <strong>Studio</strong>
         {PAGES.map(([key, label, Icon]) => (
-          <button key={key} className={page === key ? 'on' : ''} aria-label={label} aria-current={page === key ? 'page' : undefined} onClick={() => setPage(key)}>
+          <button key={key} className={page === key ? 'on' : ''} aria-label={label} aria-current={page === key ? 'page' : undefined} onClick={() => goTo(key)}>
             <Icon size={16} /><span>{label}</span>
           </button>
         ))}
@@ -134,7 +135,8 @@ export default function AdminApp() {
           <main>
             {['profile', 'hero', 'contact', 'text'].includes(page) && <FormEditor key={page} name={page} {...props} />}
             {page === 'hero' && <HeroMediaEditor {...props} />}
-            {['projects', 'experience', 'services', 'reviews'].includes(page) && <ListEditor key={`${page}-${target.jump}`} name={page} start={target.index} {...props} />}
+            {page === 'projects' && <ProjectsPage key={target.jump} start={target.index} {...props} />}
+            {['experience', 'services', 'reviews'].includes(page) && <ListEditor key={`${page}-${target.jump}`} name={page} start={target.index ?? 0} {...props} />}
             {page === 'media' && <MediaPage {...props} />}
             {page === 'design' && (<>
               <StyleGallery {...props} />

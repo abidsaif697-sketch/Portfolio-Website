@@ -79,9 +79,9 @@ html[dir="rtl"] body { letter-spacing: 0 !important; }
 html[dir="rtl"] .section-label { letter-spacing: 0.05em; }
 
 /* ─── Scrollbar ─────────────────────────────────── */
-::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar { width: 12px; height: 12px; }
 ::-webkit-scrollbar-track { background: var(--bg-dark); }
-::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; border: 2px solid var(--bg-dark); min-height: 40px; }
 
 /* ─── Lenis ─────────────────────────────────────── */
 html.lenis { height: auto; }

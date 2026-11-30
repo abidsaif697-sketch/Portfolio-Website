@@ -88,7 +88,7 @@ export function ImageInput({ value, onChange, library, accept, label = 'Upload i
   );
 }
 
-function GalleryInput({ value = [], onChange, library }) {
+export function GalleryInput({ value = [], onChange, library, cover, onCover }) {
   const [status, upload] = useUpload(urls => onChange([...value, ...urls]));
   const [picking, setPicking] = useState(false);
   const dragged = useRef(null);
@@ -102,6 +102,11 @@ function GalleryInput({ value = [], onChange, library }) {
             onDrop={e => { e.preventDefault(); if (dragged.current !== null) onChange(move(value, dragged.current, i)); }}>
             <img src={src} alt={`Screen ${i + 1}`} loading="lazy" />
             <figcaption>
+              {onCover && (
+                <button type="button" className="icon" aria-label={`Use screen ${i + 1} as cover`} title="Use as cover" aria-pressed={cover === src} onClick={() => onCover(src)}>
+                  <Star size={12} fill={cover === src ? 'currentColor' : 'none'} />
+                </button>
+              )}
               <button type="button" className="icon" aria-label="Move earlier" disabled={i === 0} onClick={() => onChange(move(value, i, i - 1))}><ArrowLeft size={12} /></button>
               <button type="button" className="icon danger" aria-label="Remove screen" onClick={() => onChange(value.filter((_, j) => j !== i))}><Trash2 size={12} /></button>
               <button type="button" className="icon" aria-label="Move later" disabled={i === value.length - 1} onClick={() => onChange(move(value, i, i + 1))}><ArrowRight size={12} /></button>

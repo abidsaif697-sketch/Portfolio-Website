@@ -12,6 +12,7 @@ import { STYLE_GUIDES, contrast } from '../src/data/styleGuides.js';
 import { deliver, formProblem, mailtoUrl } from '../src/data/delivery.js';
 import { findText, replaceText } from '../src/admin/search.js';
 import { colorWarnings, score } from '../src/admin/health.js';
+import { missingParts, fillArabic, titleFromFile } from '../src/admin/projectTools.js';
 import { parseRich, parseRows, visibleProjects } from '../src/data/siteModel.js';
 
 const list = () => [{ id: '01', title: 'A' }, { id: '02', title: 'B' }];
@@ -207,4 +208,15 @@ test('shape settings and custom fonts are emitted safely', () => {
 test('health flags low contrast and never scores below zero', () => {
   assert.ok(colorWarnings({ text: '#777777', bg: '#777777' }).length > 0);
   assert.equal(score([{ weight: 500 }]), 0);
+});
+
+test('project helpers report gaps and fill only empty Arabic fields', () => {
+  const en = { title: 'T', category: 'C', desc: 'D', image: '/a.png', tags: ['x'] };
+  const ar = { title: 'ع', category: '', desc: '', tags: [] };
+  assert.deepEqual(missingParts(en, ar), ['Arabic text']);
+  const out = fillArabic({ en: { projects: [en] }, ar: { projects: [ar] } }, 0);
+  assert.equal(out.ar.projects[0].title, 'ع');
+  assert.equal(out.ar.projects[0].category, 'C');
+  assert.deepEqual(missingParts(en, out.ar.projects[0]), []);
+  assert.equal(titleFromFile('metrash_app-design (2).png'), 'Metrash App Design');
 });
