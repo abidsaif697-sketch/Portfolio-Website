@@ -26,9 +26,15 @@ export async function publishFromDisk(root, { content, files = [] }, branch = 'm
   if (await git('rev-parse', '--abbrev-ref', 'HEAD') !== branch) throw new Error(`Switch the project to the "${branch}" branch first.`);
   await git('fetch', 'origin', branch);
   const [behind, ahead] = (await git('rev-list', '--left-right', '--count', `origin/${branch}...HEAD`)).split(/\s+/).map(Number);
-  if (behind) throw new Error('GitHub has newer changes. Run "git pull" in the project, then publish again.');
   // A push sends every local commit, so never publish on top of unpushed work.
   if (ahead) throw new Error('This computer has commits that are not on GitHub yet. Push or remove them first.');
+  if (behind) {
+    // Pulling newer content and then writing this draft over it would silently lose it.
+    if (await git('diff', '--name-only', `HEAD..origin/${branch}`, '--', CONTENT)) {
+      throw new Error('Content was published from somewhere else. Back up your draft, run "git pull", then restore or redo your changes.');
+    }
+    await git('merge', '--ff-only', `origin/${branch}`);
+  }
 
   const paths = [CONTENT];
   for (const file of files) {

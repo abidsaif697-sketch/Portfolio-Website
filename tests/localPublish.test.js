@@ -58,3 +58,20 @@ test('only this computer may call the publish endpoint', () => {
   assert.ok(!isLocalRequest({ ...good, host: 'evil.test', origin: 'http://evil.test' }));
   assert.ok(!isLocalRequest({ ...good, 'x-local-publish': undefined }));
 });
+
+test('pulls newer code but refuses to overwrite content published elsewhere', async t => {
+  const { root, remote } = sandbox(t);
+  const other = `${root}-other`;
+  git(path.dirname(root), 'clone', remote, other);
+  git(other, 'config', 'user.email', 'other@example.test');
+  git(other, 'config', 'user.name', 'Other');
+  writeFileSync(path.join(other, 'code.js'), 'newer\n');
+  git(other, 'commit', '-am', 'code');
+  git(other, 'push', 'origin', 'main');
+  assert.equal((await publishFromDisk(root, { content })).uploads, 0);
+  git(other, 'pull', 'origin', 'main');
+  writeFileSync(path.join(other, 'src/data/published.json'), '{"x":1}\n');
+  git(other, 'commit', '-am', 'content');
+  git(other, 'push', 'origin', 'main');
+  await assert.rejects(publishFromDisk(root, { content }), /somewhere else/);
+});

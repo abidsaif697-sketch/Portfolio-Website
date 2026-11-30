@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useMemo, useReducer, useState } from 'react';
-import { Briefcase, ExternalLink, Activity, Command, Eye, FolderOpen, Replace, Image, Layers, LogOut, Mail, MessageSquare, Palette, Redo2, Rocket, Search, Settings, Type, Undo2, User, Wrench } from 'lucide-react';
+import { Fragment, useCallback, useEffect, useMemo, useReducer, useState } from 'react';
+import { Briefcase, ExternalLink, Activity, Command, House, Languages, Eye, FolderOpen, Replace, Image, Layers, LogOut, Mail, MessageSquare, Palette, Redo2, Rocket, Search, Settings, Type, Undo2, User, Wrench } from 'lucide-react';
 import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
 import { mapStrings, validateState } from '../data/siteModel';
 import { clearDraft, loadDraft, saveDraft } from './storage';
@@ -8,6 +8,12 @@ import { DesignEditor, FormEditor, HeroMediaEditor, ListEditor, SeoEditor } from
 import Preview from './Preview';
 import { BackupCard, HistoryCard, PublishDialog } from './Publish';
 import MediaPage from './MediaPage';
+import HomePage from './HomePage';
+import ArabicPage from './ArabicPage';
+import InlineEditor from './InlineEditor';
+import { useQuickPublish } from './QuickPublish';
+import { summarizeChanges } from './review';
+import { locateImage, locateText } from './locate';
 import ProjectsPage from './ProjectsPage';
 import HealthPage from './HealthPage';
 import StyleBuilder from './StyleBuilder';
@@ -16,12 +22,15 @@ import StyleGallery from './StyleGallery';
 import { signOut } from './auth';
 import './admin.css';
 
-const PAGES = [
-  ['profile', 'Profile', User], ['hero', 'Hero', Image], ['projects', 'Projects', Layers], ['experience', 'Experience', Briefcase],
-  ['services', 'Services', Wrench], ['reviews', 'Reviews', MessageSquare], ['contact', 'Contact', Mail], ['text', 'Page text', Type],
-  ['media', 'Media', FolderOpen], ['design', 'Design', Palette],
-  ['seo', 'SEO', Search], ['health', 'Health', Activity], ['settings', 'History', Settings],
+const GROUPS = [
+  ['', [['home', 'Home', House]]],
+  ['Content', [['projects', 'Projects', Layers], ['experience', 'Experience', Briefcase], ['services', 'Services', Wrench], ['reviews', 'Reviews', MessageSquare]]],
+  ['Page', [['hero', 'Hero', Image], ['profile', 'Profile', User], ['contact', 'Contact', Mail], ['text', 'Page text', Type], ['arabic', 'Arabic helper', Languages]]],
+  ['Look', [['design', 'Design', Palette], ['media', 'Media', FolderOpen]]],
+  ['Tools', [['seo', 'SEO', Search], ['health', 'Health', Activity], ['settings', 'History', Settings]]],
 ];
+const PAGES = GROUPS.flatMap(([, pages]) => pages);
+const IS_LOCAL = import.meta.env.DEV && ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
 // Which part of the site the preview scrolls to for each page.
 const SECTION_OF = {
@@ -32,7 +41,9 @@ export default function AdminApp() {
   const [history, dispatch] = useReducer(historyReducer, PUBLISHED_STATE, initHistory);
   const [ready, setReady] = useState(false);
   const [saved, setSaved] = useState('');
-  const [page, setPage] = useState('profile');
+  const [page, setPage] = useState('home');
+  const [baseline, setBaseline] = useState(PUBLISHED_STATE);
+  const [selection, setSelection] = useState(null);
   const [showPreview, setShowPreview] = useState(() => window.innerWidth > 1300);
   const [publishing, setPublishing] = useState(false);
   const [dialog, setDialog] = useState('');
@@ -90,6 +101,22 @@ export default function AdminApp() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
+  const changes = useMemo(() => summarizeChanges(baseline, state), [baseline, state]);
+  const published = useCallback(sent => { setBaseline(sent); setSaved('Published'); }, []);
+  const [publishNow, toast] = useQuickPublish(state, published);
+  // From this computer one click publishes; elsewhere the dialog asks for a token.
+  const startPublish = IS_LOCAL ? publishNow : () => setPublishing(true);
+
+  const onPick = useCallback(({ texts, src, lang }) => {
+    for (const text of texts) {
+      const paths = locateText(state, text, lang);
+      if (paths.length) { setSelection({ kind: 'text', paths }); return; }
+    }
+    const images = src ? locateImage(state, src, lang) : [];
+    if (images.length) setSelection({ kind: 'image', paths: images });
+    else setSaved('That part cannot be edited from the page');
+  }, [state]);
+
   const library = useMemo(() => {
     const found = new Set();
     mapStrings(state, s => { if (/^data:image|\.(jpe?g|png|webp)$/i.test(s)) found.add(s); return s; });
@@ -114,10 +141,15 @@ export default function AdminApp() {
     <div className="adm">
       <nav aria-label="Admin sections">
         <strong>Studio</strong>
-        {PAGES.map(([key, label, Icon]) => (
-          <button key={key} className={page === key ? 'on' : ''} aria-label={label} aria-current={page === key ? 'page' : undefined} onClick={() => goTo(key)}>
-            <Icon size={16} /><span>{label}</span>
-          </button>
+        {GROUPS.map(([group, pages]) => (
+          <Fragment key={group || 'top'}>
+            {group && <small>{group}</small>}
+            {pages.map(([key, label, Icon]) => (
+              <button key={key} className={page === key ? 'on' : ''} aria-label={label} aria-current={page === key ? 'page' : undefined} onClick={() => goTo(key)}>
+                <Icon size={16} /><span>{label}</span>
+              </button>
+            ))}
+          </Fragment>
         ))}
         <button aria-label="Log out" onClick={logout}><LogOut size={16} /><span>Log out</span></button>
         <a href={BASE} aria-label="View site"><ExternalLink size={16} /><span>View site</span></a>
@@ -133,11 +165,13 @@ export default function AdminApp() {
           <button className="icon" aria-label="Find and replace" title="Find and replace (Ctrl+Shift+F)" onClick={() => setDialog('find')}><Replace size={16} /></button>
           <button className={`btn${showPreview ? ' on' : ''}`} aria-pressed={showPreview} onClick={() => setShowPreview(v => !v)}><Eye size={14} /> Preview</button>
           <button className="btn" onClick={logout}><LogOut size={14} /> Log out</button>
-          <button className="btn primary" onClick={() => setPublishing(true)}><Rocket size={14} /> Publish</button>
+          <button className="btn primary" onClick={startPublish}><Rocket size={14} /> Publish{changes.length > 0 && <em className="count">{changes.length}</em>}</button>
         </header>
 
         <div className={`panes${showPreview ? ' with-preview' : ''}`}>
           <main>
+            {page === 'home' && <HomePage state={state} changes={changes} goTo={goTo} onPublish={startPublish} />}
+            {page === 'arabic' && <ArabicPage state={state} edit={edit} />}
             {['profile', 'hero', 'contact', 'text'].includes(page) && <FormEditor key={page} name={page} {...props} />}
             {page === 'hero' && <HeroMediaEditor {...props} />}
             {page === 'projects' && <ProjectsPage key={target.jump} start={target.index} {...props} />}
@@ -155,14 +189,20 @@ export default function AdminApp() {
               <BackupCard state={state} edit={edit} onDiscard={discard} />
             </>)}
           </main>
-          {showPreview && <Preview state={state} section={SECTION_OF[page]} />}
+          {showPreview && (
+            <div className="preview-wrap">
+              <Preview state={state} section={SECTION_OF[page]} onPick={onPick} />
+              {selection && <InlineEditor {...props} selection={selection} onClose={() => setSelection(null)} />}
+            </div>
+          )}
         </div>
       </div>
 
+      {toast}
       {dialog === 'palette' && (
         <CommandPalette state={state} pages={PAGES} goTo={goTo} onClose={() => setDialog('')} actions={[
           { label: 'Undo', run: () => dispatch({ type: 'undo' }) }, { label: 'Redo', run: () => dispatch({ type: 'redo' }) },
-          { label: 'Publish', run: () => setPublishing(true) }, { label: 'Show or hide preview', run: () => setShowPreview(v => !v) },
+          { label: 'Publish', run: startPublish }, { label: 'Show or hide preview', run: () => setShowPreview(v => !v) },
           { label: 'Find and replace', run: () => setDialog('find') },
         ]} />
       )}

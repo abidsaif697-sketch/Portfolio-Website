@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Monitor, Moon, RotateCw, Smartphone, Sun, Tablet } from 'lucide-react';
+import { Monitor, Moon, Pencil, RotateCw, Smartphone, Sun, Tablet } from 'lucide-react';
 import { BASE } from '../data/siteState';
 
 const DEVICES = { desktop: [1440, Monitor, 900], tablet: [820, Tablet, 1180], mobile: [390, Smartphone, 844] };
 
-export default function Preview({ state, section }) {
+export default function Preview({ state, section, onPick }) {
   const frame = useRef(null);
   const stage = useRef(null);
   const [device, setDevice] = useState('desktop');
@@ -12,6 +12,21 @@ export default function Preview({ state, section }) {
   const [light, setLight] = useState(false);
   const [size, setSize] = useState({ width: 800, height: 600 });
   const [version, setVersion] = useState(0);
+  const [editing, setEditing] = useState(false);
+
+  const sendEditing = useCallback(() => {
+    frame.current?.contentWindow?.postMessage({ type: 'preview-edit', on: editing }, window.location.origin);
+  }, [editing]);
+  useEffect(() => { sendEditing(); }, [sendEditing]);
+
+  useEffect(() => {
+    const onMessage = e => {
+      if (e.source !== frame.current?.contentWindow || e.origin !== window.location.origin || e.data?.type !== 'preview-pick') return;
+      onPick({ texts: e.data.texts, src: e.data.src, lang });
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [onPick, lang]);
 
   const send = useCallback(() => {
     frame.current?.contentWindow?.postMessage({ type: 'preview-state', state, lang, light }, window.location.origin);
@@ -27,11 +42,11 @@ export default function Preview({ state, section }) {
 
   useEffect(() => {
     const onReady = e => {
-      if (e.source === frame.current?.contentWindow && e.origin === window.location.origin && e.data?.type === 'preview-ready') { send(); setTimeout(scroll, 800); }
+      if (e.source === frame.current?.contentWindow && e.origin === window.location.origin && e.data?.type === 'preview-ready') { send(); sendEditing(); setTimeout(scroll, 800); }
     };
     window.addEventListener('message', onReady);
     return () => window.removeEventListener('message', onReady);
-  }, [send, scroll]);
+  }, [send, scroll, sendEditing]);
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setSize({ width: entry.contentRect.width, height: entry.contentRect.height }));
@@ -45,6 +60,9 @@ export default function Preview({ state, section }) {
   return (
     <div className="preview">
       <div className="toolbar">
+        <button className={`btn${editing ? ' primary' : ''}`} aria-pressed={editing} onClick={() => setEditing(v => !v)}>
+          <Pencil size={13} /> {editing ? 'Click anything to edit' : 'Edit on page'}
+        </button>
         {Object.entries(DEVICES).map(([key, [, Icon]]) => (
           <button key={key} className={`icon${device === key ? ' on' : ''}`} aria-label={`${key} preview`} aria-pressed={device === key} onClick={() => setDevice(key)}><Icon size={16} /></button>
         ))}

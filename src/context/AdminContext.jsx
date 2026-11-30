@@ -12,6 +12,7 @@ const isPreview = () => window.parent !== window && new URLSearchParams(window.l
 export function AdminProvider({ children }) {
   const [state, setState] = useState(PUBLISHED_STATE);
   const { setLang } = useLanguage();
+  const [editing, setEditing] = useState(false);
 
   useEffect(() => {
     if (!isPreview()) return undefined;
@@ -25,6 +26,7 @@ export function AdminProvider({ children }) {
         else window.scrollTo(0, top);
         return;
       }
+      if (e.data?.type === 'preview-edit') { setEditing(!!e.data.on); return; }
       if (e.data?.type !== 'preview-state') return;
       setState(e.data.state);
       setLang(e.data.lang);
@@ -34,6 +36,40 @@ export function AdminProvider({ children }) {
     window.parent.postMessage({ type: 'preview-ready' }, window.location.origin);
     return () => window.removeEventListener('message', onMessage);
   }, [setLang]);
+
+  useEffect(() => {
+    if (!editing) return undefined;
+    const style = document.createElement('style');
+    style.textContent = '*{cursor:pointer!important} .edit-hover{outline:2px dashed #4da3ff!important;outline-offset:2px}';
+    document.head.appendChild(style);
+    let hovered = null;
+    const over = e => {
+      hovered?.classList.remove('edit-hover');
+      hovered = e.target;
+      hovered.classList?.add('edit-hover');
+    };
+    // Capture phase, so links and buttons do not act while editing.
+    const click = e => {
+      e.preventDefault();
+      e.stopPropagation();
+      const images = document.elementsFromPoint(e.clientX, e.clientY).filter(el => el.tagName === 'IMG' || el.tagName === 'VIDEO');
+      const texts = [];
+      for (let el = e.target, depth = 0; el && el !== document.body && depth < 5; el = el.parentElement, depth += 1) {
+        const text = el.textContent?.trim();
+        if (text && text.length < 1500) texts.push(text);
+      }
+      const src = images.map(el => el.currentSrc || el.getAttribute('src') || el.querySelector('source')?.getAttribute('src')).filter(Boolean)[0];
+      window.parent.postMessage({ type: 'preview-pick', texts, src }, window.location.origin);
+    };
+    document.addEventListener('mouseover', over, true);
+    document.addEventListener('click', click, true);
+    return () => {
+      hovered?.classList.remove('edit-hover');
+      style.remove();
+      document.removeEventListener('mouseover', over, true);
+      document.removeEventListener('click', click, true);
+    };
+  }, [editing]);
 
   // The built-in fonts already come from index.css.
   const fonts = [...new Set([state.theme.displayFont, state.theme.bodyFont])]

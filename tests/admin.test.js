@@ -13,6 +13,7 @@ import { deliver, formProblem, mailtoUrl } from '../src/data/delivery.js';
 import { findText, replaceText } from '../src/admin/search.js';
 import { colorWarnings, score } from '../src/admin/health.js';
 import { missingParts, fillArabic, titleFromFile } from '../src/admin/projectTools.js';
+import { locateText, locateImage, mirrorPath, arabicGaps } from '../src/admin/locate.js';
 import { parseRich, parseRows, visibleProjects } from '../src/data/siteModel.js';
 
 const list = () => [{ id: '01', title: 'A' }, { id: '02', title: 'B' }];
@@ -219,4 +220,13 @@ test('project helpers report gaps and fill only empty Arabic fields', () => {
   assert.equal(out.ar.projects[0].category, 'C');
   assert.deepEqual(missingParts(en, out.ar.projects[0]), []);
   assert.equal(titleFromFile('metrash_app-design (2).png'), 'Metrash App Design');
+});
+
+test('clicked text and images map back to their fields', () => {
+  const s = { en: { text: { workHeading: 'Projects that\n*define* work' }, projects: [{ title: 'P', image: '/B/a.png' }] }, ar: { text: { workHeading: '' }, projects: [{ title: 'P', image: '/B/a.png' }] }, reviews: { en: [], ar: [] } };
+  assert.deepEqual(locateText(s, 'PROJECTS THATDEFINE WORK', 'en'), [['en', 'text', 'workHeading']]);
+  assert.deepEqual(locateImage(s, 'http://localhost/B/a.png', 'en'), [['en', 'projects', 0, 'image']]);
+  assert.deepEqual(mirrorPath(['reviews', 'en', 0, 'text'], 'ar'), ['reviews', 'ar', 0, 'text']);
+  const gaps = arabicGaps(s);
+  assert.deepEqual(gaps.map(g => [g.path.at(-1), g.missing]), [['workHeading', true], ['title', false]]);
 });
