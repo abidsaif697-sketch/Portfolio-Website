@@ -1,1 +1,2445 @@
-{}
+{
+  "en": {
+    "nav": {
+      "name": "Abid Saif",
+      "subtitle": "UI/UX · Creative Director",
+      "availableText": "Available for Work",
+      "available": true
+    },
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "asset:hero.jpg"
+      },
+      "bio": "Certified UI/UX Designer from the California Institute of Arts with 8+ years of experience crafting intuitive interfaces and award-winning brand experiences.",
+      "roles": [
+        "UI/UX Designer",
+        "Product Designer",
+        "Creative Director",
+        "UX Researcher",
+        "Design Specialist"
+      ],
+      "ctaPrimary": "View My Work",
+      "ctaSecondary": "Behance Portfolio →",
+      "behanceUrl": "https://www.behance.net/asaif",
+      "location": "Doha, Qatar · Available Worldwide",
+      "yearsExp": "8+"
+    },
+    "projects": [
+      {
+        "id": "01",
+        "category": "Social Media Campaign",
+        "title": "Prime Campaign 2024",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "A full social media campaign built around one core creative concept, extended across a coordinated set of posts, stories, and promotional assets.",
+        "tags": [
+          "Social Media",
+          "Campaign",
+          "Art Direction"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+        "screens": [
+          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
+          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
+          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
+          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
+          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
+          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
+        ]
+      },
+      {
+        "id": "02",
+        "category": "Branding & Social Media",
+        "title": "Kulud Social Media Rebranding",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2024",
+        "desc": "Refreshed the social media visual identity for Kulud Pharmacy, introducing a new grid system, colour language, and post templates used across all channels.",
+        "tags": [
+          "Branding",
+          "Social Media",
+          "Design System"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+        "screens": [
+          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
+          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
+        ]
+      },
+      {
+        "id": "03",
+        "category": "Social Media Design",
+        "title": "Social Media Campaigns 2024",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "A collection of standalone campaign concepts and post series designed for different clients and product launches throughout the year.",
+        "tags": [
+          "Social Media",
+          "Campaign"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+        "screens": [
+          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
+          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
+          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
+          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
+          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
+          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
+          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
+        ]
+      },
+      {
+        "id": "04",
+        "category": "Arabic Ad Design",
+        "title": "Arabic Social Media Ads",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "Arabic-first ad creative for social platforms, balancing bilingual typography and layout for right-to-left audiences.",
+        "tags": [
+          "Social Media",
+          "Arabic Typography",
+          "Ads"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+        "screens": [
+          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
+        ]
+      },
+      {
+        "id": "05",
+        "category": "Healthcare Social Media",
+        "title": "Kulud Pharmacy Social Media",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2023–Now",
+        "desc": "Ongoing social media design support for Kulud Pharmacy — a healthcare brand with 100+ branches across Qatar — covering promotions, health-awareness posts, and seasonal campaigns.",
+        "tags": [
+          "Social Media",
+          "Healthcare",
+          "Branding"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+        "screens": [
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
+        ]
+      },
+      {
+        "id": "06",
+        "category": "Corporate Social Media",
+        "title": "Atlantis BPO Social Media",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "Social media visuals for Atlantis BPO, positioning the brand's outsourcing services through clean, corporate-friendly design.",
+        "tags": [
+          "Social Media",
+          "Corporate"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+        "screens": [
+          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
+        ]
+      },
+      {
+        "id": "07",
+        "category": "App Marketing",
+        "title": "Marcha App Social Media",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "Launch-focused social media creative for the Marcha app, introducing the product and its core booking features to a new audience.",
+        "tags": [
+          "Social Media",
+          "App Marketing"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+        "screens": [
+          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
+        ]
+      },
+      {
+        "id": "08",
+        "category": "Concept Project (Unofficial)",
+        "title": "Nokia Concept Promotional Designs",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "A self-directed concept project reimagining promotional creative for Nokia, exploring product-photography-style compositions and bold typography.",
+        "tags": [
+          "Concept",
+          "Art Direction"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+        "screens": [
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
+        ]
+      },
+      {
+        "id": "09",
+        "category": "Concept Project (Unofficial)",
+        "title": "Design Challenge — Famous Brands",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "A personal design exercise reworking the social media presence of well-known global brands, used to explore new layout and branding ideas.",
+        "tags": [
+          "Concept",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+        "screens": [
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
+        ]
+      },
+      {
+        "id": "10",
+        "category": "Social Media Design",
+        "title": "Webber Naturals Social Media",
+        "company": "Webber Naturals",
+        "year": "2023",
+        "desc": "Social media post design for Webber Naturals, translating a wellness and supplements brand into clean, product-led visuals.",
+        "tags": [
+          "Social Media",
+          "Wellness"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+        "screens": [
+          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
+        ]
+      },
+      {
+        "id": "11",
+        "category": "Social Media Design",
+        "title": "Rk Organics Social Media",
+        "company": "Rk Organics · Collaboration",
+        "year": "2023",
+        "desc": "Social media visual design for Rk Organics, created in collaboration with another designer on the account.",
+        "tags": [
+          "Social Media",
+          "Collaboration"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
+        "screens": [
+          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
+        ]
+      },
+      {
+        "id": "12",
+        "category": "Real Estate Social Media",
+        "title": "Khuld Builders Social Media",
+        "company": "Khuld Builders & Developers · Pakistan",
+        "year": "2021–2022",
+        "desc": "Social media design system for Khuld Builders & Developers, supporting their real estate campaigns with consistent post templates and brand visuals.",
+        "tags": [
+          "Social Media",
+          "Real Estate",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+        "screens": [
+          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
+        ]
+      },
+      {
+        "id": "13",
+        "category": "UI/UX Design",
+        "title": "Style Guide — Revivee EV Charger App",
+        "company": "Revivee · Personal Project",
+        "year": "2023",
+        "desc": "A complete UI style guide for Revivee, an EV charger-sharing app — covering the colour system, typography, iconography, and component patterns used across the product.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Style Guide"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+        "screens": [
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
+        ]
+      },
+      {
+        "id": "14",
+        "category": "UI/UX Design",
+        "title": "RideSharing App UI/UX Design",
+        "company": "QIDMS International · Qatar",
+        "year": "2023",
+        "desc": "UI/UX design for a ride-sharing app, covering key user flows and screen design in collaboration with QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Mobility"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+        "screens": [
+          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
+        ]
+      },
+      {
+        "id": "15",
+        "category": "Social Media Design",
+        "title": "Khaalis Social Media Designs",
+        "company": "Khaalis · Saudi Arabia",
+        "year": "2023",
+        "desc": "Social media post design for Khaalis, a Saudi Arabian brand, tailored for the local market and audience.",
+        "tags": [
+          "Social Media",
+          "Arabic Market",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+        "screens": [
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
+        ]
+      },
+      {
+        "id": "16",
+        "category": "UI/UX Design",
+        "title": "Resumee — Resume Builder App",
+        "company": "QIDMS International · Qatar",
+        "year": "2023",
+        "desc": "UI/UX design for Resumee, a professional resume-building app, developed in collaboration with QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Figma"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+        "screens": [
+          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
+        ]
+      },
+      {
+        "id": "17",
+        "category": "Infographic Design",
+        "title": "Meat Cuts Chart",
+        "company": "QIDMS International · Qatar",
+        "year": "2020",
+        "desc": "An informational chart illustrating meat cuts, designed for clear visual reference and educational use.",
+        "tags": [
+          "Infographic",
+          "Illustration"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+        "screens": [
+          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
+          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "id": "01",
+        "role": "Lead Graphic Design Specialist",
+        "company": "International Medical Company",
+        "sub": "Kulud Pharmacy · Qatar",
+        "period": "2023 – Present",
+        "accent": "#c9a96e",
+        "current": true,
+        "desc": "Leading UI/UX improvements and full brand strategy revamps for one of Qatar's largest pharmacy chains, covering 100+ branches across the country.",
+        "highlights": [
+          "Improved Kulud App UI/UX — complete redesign from research to delivery",
+          "Revamped full branding strategy across print & digital touchpoints",
+          "Designed web and app banners for all 100+ branches",
+          "Achieved 60% growth in online presence through design strategy"
+        ],
+        "tools": [
+          "Figma",
+          "Photoshop 2024",
+          "Illustrator 2024",
+          "After Effects 2024",
+          "Adobe Firefly 2024"
+        ]
+      },
+      {
+        "id": "02",
+        "role": "Lead UI/UX Designer",
+        "company": "Atlantis Tech",
+        "sub": "USA · Remote",
+        "period": "2022 – 2023",
+        "accent": "#6e9e8f",
+        "current": false,
+        "desc": "Led UI/UX design for multiple simultaneous software products — from a revenue cycle management system to an AI chat app — working with cross-functional teams across time zones.",
+        "highlights": [
+          "Atlantis RCM — web-based revenue cycle management system",
+          "Tri Link Wireless Internet Services platform",
+          "RAI AI Relation Chat App — iOS & Android",
+          "Marcha App — iOS & Android ride/service booking platform"
+        ],
+        "tools": [
+          "Figma",
+          "Adobe XD",
+          "Photoshop",
+          "Illustrator"
+        ]
+      },
+      {
+        "id": "03",
+        "role": "Lead Graphic Design Specialist",
+        "company": "Khuld Builders & Developers",
+        "sub": "Real Estate · Pakistan",
+        "period": "2021 – 2022",
+        "accent": "#d4826a",
+        "current": false,
+        "desc": "Led the creative direction for a real estate developer, producing outdoor campaigns, digital marketing materials, and websites that drove sales results.",
+        "highlights": [
+          "Led outdoor & digital campaign design end-to-end",
+          "Designed websites and full marketing material suites",
+          "Collaborated directly with sales teams on creative briefs",
+          "Managed and mentored a team of junior designers"
+        ],
+        "tools": [
+          "Illustrator",
+          "Photoshop",
+          "InDesign",
+          "Figma"
+        ]
+      },
+      {
+        "id": "04",
+        "role": "Lead Graphic Design Specialist",
+        "company": "RAMC Events",
+        "sub": "Events & Marketing · Pakistan",
+        "period": "2019 – 2021",
+        "accent": "#c9a96e",
+        "current": false,
+        "desc": "Led large-scale design campaigns for Capital Smart City — one of Pakistan's most high-profile real estate projects.",
+        "highlights": [
+          "Led full creative campaigns for Capital Smart City (Islamabad & Lahore)",
+          "Designed all marketing and branding materials for events",
+          "Coordinated design workflow with key stakeholders",
+          "Managed design team output and quality standards"
+        ],
+        "tools": [
+          "Illustrator",
+          "Photoshop",
+          "InDesign"
+        ]
+      },
+      {
+        "id": "05",
+        "role": "UI/UX Designer",
+        "company": "Halfur Tech",
+        "sub": "Tech Startup · Pakistan",
+        "period": "2018 – 2019",
+        "accent": "#6e9e8f",
+        "current": false,
+        "desc": "Kicked off my career building mobile and web apps, including \"Bfare\" — a ride-sharing app designed to compete with Careem, Uber, and Didi in the Australian market.",
+        "highlights": [
+          "Designed \"Bfare\" ride-sharing app for the Australian market",
+          "Competed at feature parity with Careem, Uber, and Didi",
+          "Created intuitive UX across complex multi-role flows (driver/rider)",
+          "Led and managed the UI/UX team workflow"
+        ],
+        "tools": [
+          "Adobe XD",
+          "Photoshop",
+          "Illustrator"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "number": "01",
+        "title": "UI/UX Design",
+        "accent": "#c9a96e",
+        "desc": "Creating intuitive, user-centered interfaces for mobile and web products. From wireframes and user flows through to high-fidelity prototypes and design systems.",
+        "tags": [
+          "Wireframing",
+          "Prototyping",
+          "User Research",
+          "Design Systems",
+          "Figma"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Product Design",
+        "accent": "#6e9e8f",
+        "desc": "End-to-end product thinking — from defining the problem and mapping user journeys to shipping pixel-perfect interfaces that scale.",
+        "tags": [
+          "Product Strategy",
+          "UX Research",
+          "Interaction Design",
+          "User Testing"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Brand Identity & Branding",
+        "accent": "#d4826a",
+        "desc": "Building cohesive visual identities that communicate a brand's soul — logos, typography, colour systems, brand guidelines, and everything in between.",
+        "tags": [
+          "Logo Design",
+          "Brand Guidelines",
+          "Visual Identity",
+          "Print",
+          "Illustration"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "Creative Direction",
+        "accent": "#c9a96e",
+        "desc": "Leading the creative vision across campaigns, shoots, and editorial projects. I guide concepts from ideation to final output.",
+        "tags": [
+          "Campaign Design",
+          "Art Direction",
+          "Stakeholder Management",
+          "Team Leadership"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "Social Media & Marketing Design",
+        "accent": "#6e9e8f",
+        "desc": "Designing high-performing visual content for digital marketing — social media posts, animated banners, web ads, and campaign assets.",
+        "tags": [
+          "Social Media",
+          "Digital Marketing",
+          "Motion Graphics",
+          "After Effects",
+          "Firefly"
+        ]
+      }
+    ],
+    "contact": {
+      "email": "abidsayf67@gmail.com",
+      "phone": "+974 77697169",
+      "behance": "https://www.behance.net/asaif",
+      "linkedin": "https://linkedin.com/in/abid-saif-2137b5156",
+      "facebook": "https://facebook.com/themercurytech",
+      "youtube": "https://youtube.com/@channel/UCAABDtm19JTD-wW1QIvYMsA",
+      "location": "Doha, Qatar",
+      "availability": "Available worldwide",
+      "heading": "Have a project in mind?",
+      "subtext": "Currently available for new projects and collaborations. Whether it's a brand identity, a product design, or a creative campaign — let's make it happen.",
+      "formMode": "mailto",
+      "formKey": "",
+      "formEndpoint": ""
+    },
+    "text": {
+      "navWork": "Work",
+      "navExperience": "Experience",
+      "navAbout": "About",
+      "navContact": "Contact",
+      "hireMe": "Hire Me",
+      "footerBlurb": "Certified UI/UX designer based in",
+      "workLabel": "— Selected Work",
+      "workHeading": "Projects that\n*define* the work.",
+      "workIntro": "A curated selection spanning branding, digital, editorial, motion, and packaging.",
+      "workAll": "All Projects",
+      "viewProject": "View Project",
+      "experienceLabel": "— Work Experience",
+      "experienceHeading": "8 years of\n*leading design.*",
+      "highlightsTitle": "Key Highlights",
+      "toolsTitle": "Tools Used",
+      "aboutLabel": "— About Me",
+      "aboutHeading": "Turning ideas into\n*experiences*\nthat connect.",
+      "aboutFirst": "I'm *Abid Saif*, a certified UI/UX designer with a specialization from the *California Institute of Arts, USA*. With 8+ years of experience, I create intuitive interfaces that deliver seamless user experiences.",
+      "aboutSecond": "From mobile apps to full brand strategies, I stay updated with the latest design trends — currently based in *Doha, Qatar*.",
+      "educationTitle": "Education",
+      "degree": "Bachelor's in Computer Science",
+      "school": "Hazara University Mansehra · July 2014 – January 2018",
+      "disciplines": [
+        "UI/UX Design",
+        "Product Design",
+        "Creative Direction",
+        "Branding & Identity",
+        "UX Research",
+        "Motion Graphics",
+        "Social Media Marketing",
+        "Product Management",
+        "Design Systems"
+      ],
+      "stats": "8+ | Years of Experience\n5 | Companies Led\n100+ | Projects Delivered\n4 | Certifications",
+      "softwareTitle": "Tools & Software",
+      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly",
+      "certsTitle": "Certifications",
+      "certs": "2023 | Specialization in UI/UX Designing | California Institute of Arts, USA\n2023 | Principles of UX/UI Design | Meta\n2023 | Agile with Atlassian Jira | Atlassian\n2023 | Software Processes & Agile Practices | Atlassian",
+      "servicesLabel": "— What I Do",
+      "servicesHeading": "Where strategy\nmeets *craft.*",
+      "reviewsLabel": "— Client Reviews",
+      "reviewsHeading": "Trust built\nthrough *results.*",
+      "reviewsSummary": "Based on 58 Google reviews",
+      "contactLabel": "— Get In Touch",
+      "contactHeading": "Have a\n*project*\nin mind?",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "portfolioLabel": "Portfolio",
+      "locationLabel": "Based in",
+      "formName": "Your Name",
+      "formNameHint": "Full name",
+      "formProject": "Project Type",
+      "formProjectHint": "e.g. UI/UX Design, Branding, Campaign…",
+      "formMessage": "Message",
+      "formMessageHint": "Tell me about your project, timeline, and budget…",
+      "formSend": "Send Message →",
+      "formSending": "Sending…",
+      "formSentTitle": "Message sent!",
+      "formSentText": "Abid will get back to you within 24 hours.",
+      "formOpenedTitle": "Almost done",
+      "formOpenedText": "Your email app should now be open. Press send there to deliver the message.",
+      "formFailed": "The message could not be sent. Please email directly:"
+    }
+  },
+  "ar": {
+    "nav": {
+      "name": "عابد سيف",
+      "subtitle": "مصمم UI/UX · مدير إبداعي",
+      "availableText": "متاح للعمل",
+      "available": true
+    },
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "asset:hero.jpg"
+      },
+      "bio": "مصمم UI/UX معتمد من معهد كاليفورنيا للفنون مع أكثر من 8 سنوات من الخبرة في تصميم واجهات مستخدم بديهية وتجارب علامات تجارية حائزة على جوائز.",
+      "roles": [
+        "مصمم UI/UX",
+        "مصمم منتجات",
+        "مدير إبداعي",
+        "باحث تجربة المستخدم",
+        "متخصص تصميم"
+      ],
+      "ctaPrimary": "عرض أعمالي",
+      "ctaSecondary": "← معرض بيهانس",
+      "behanceUrl": "https://www.behance.net/asaif",
+      "location": "الدوحة، قطر · متاح عالمياً",
+      "yearsExp": "8+"
+    },
+    "projects": [
+      {
+        "id": "01",
+        "category": "حملة وسائل تواصل اجتماعي",
+        "title": "حملة برايم 2024",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "حملة كاملة على وسائل التواصل الاجتماعي مبنية على فكرة إبداعية واحدة، امتدت عبر مجموعة متكاملة من المنشورات والقصص والمواد الترويجية.",
+        "tags": [
+          "Social Media",
+          "Campaign",
+          "Art Direction"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+        "screens": [
+          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
+          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
+          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
+          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
+          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
+          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
+        ]
+      },
+      {
+        "id": "02",
+        "category": "هوية بصرية ووسائل تواصل",
+        "title": "إعادة تصميم هوية كلود على وسائل التواصل",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2024",
+        "desc": "تحديث الهوية البصرية لحسابات كلود للصيدليات على وسائل التواصل، بإدخال نظام شبكي جديد ولغة ألوان وقوالب منشورات جديدة تُستخدم عبر جميع القنوات.",
+        "tags": [
+          "Branding",
+          "Social Media",
+          "Design System"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+        "screens": [
+          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
+          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
+        ]
+      },
+      {
+        "id": "03",
+        "category": "تصميم وسائل تواصل",
+        "title": "حملات وسائل التواصل 2024",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "مجموعة من الحملات المستقلة وسلاسل المنشورات المصممة لعملاء مختلفين وإطلاقات منتجات على مدار العام.",
+        "tags": [
+          "Social Media",
+          "Campaign"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+        "screens": [
+          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
+          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
+          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
+          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
+          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
+          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
+          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
+        ]
+      },
+      {
+        "id": "04",
+        "category": "تصميم إعلانات عربية",
+        "title": "إعلانات عربية لوسائل التواصل",
+        "company": "abid saif · Freelance",
+        "year": "2024",
+        "desc": "تصاميم إعلانية باللغة العربية أولاً لمنصات التواصل الاجتماعي، مع مراعاة التوازن بين الطباعة والتخطيط ثنائي اللغة للجمهور من اليمين إلى اليسار.",
+        "tags": [
+          "Social Media",
+          "Arabic Typography",
+          "Ads"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+        "screens": [
+          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
+        ]
+      },
+      {
+        "id": "05",
+        "category": "وسائل تواصل صحية",
+        "title": "وسائل التواصل لصيدليات كلود",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2023–Now",
+        "desc": "دعم تصميم مستمر لحسابات كلود للصيدليات على وسائل التواصل الاجتماعي — علامة صحية بأكثر من 100 فرع في قطر — يغطي العروض ومنشورات التوعية الصحية والحملات الموسمية.",
+        "tags": [
+          "Social Media",
+          "Healthcare",
+          "Branding"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+        "screens": [
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
+        ]
+      },
+      {
+        "id": "06",
+        "category": "وسائل تواصل مؤسسية",
+        "title": "وسائل التواصل لأتلانتس BPO",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "تصاميم لوسائل التواصل الاجتماعي لشركة أتلانتس BPO، لإبراز خدمات التعهيد الخاصة بالعلامة التجارية بأسلوب مؤسسي أنيق.",
+        "tags": [
+          "Social Media",
+          "Corporate"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+        "screens": [
+          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
+        ]
+      },
+      {
+        "id": "07",
+        "category": "تسويق تطبيقات",
+        "title": "وسائل التواصل لتطبيق مارشا",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "تصاميم لإطلاق تطبيق Marcha على وسائل التواصل الاجتماعي، لتعريف الجمهور الجديد بالمنتج وميزات الحجز الأساسية فيه.",
+        "tags": [
+          "Social Media",
+          "App Marketing"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+        "screens": [
+          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
+        ]
+      },
+      {
+        "id": "08",
+        "category": "مشروع مفاهيمي (غير رسمي)",
+        "title": "تصاميم ترويجية مفاهيمية لنوكيا",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "مشروع مفاهيمي شخصي لإعادة تخيل التصاميم الترويجية لنوكيا، باستكشاف تكوينات بأسلوب تصوير المنتجات وطباعة جريئة.",
+        "tags": [
+          "Concept",
+          "Art Direction"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+        "screens": [
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
+        ]
+      },
+      {
+        "id": "09",
+        "category": "مشروع مفاهيمي (غير رسمي)",
+        "title": "تحدي تصميم — علامات تجارية شهيرة",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "تمرين تصميم شخصي لإعادة صياغة الحضور الرقمي لعلامات تجارية عالمية معروفة على وسائل التواصل، لاستكشاف أفكار جديدة في التخطيط والهوية البصرية.",
+        "tags": [
+          "Concept",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+        "screens": [
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
+        ]
+      },
+      {
+        "id": "10",
+        "category": "تصميم وسائل تواصل",
+        "title": "وسائل التواصل لـ Webber Naturals",
+        "company": "Webber Naturals",
+        "year": "2023",
+        "desc": "تصميم منشورات لوسائل التواصل الاجتماعي لعلامة Webber Naturals، بترجمة هوية علامة المكملات الغذائية إلى تصاميم بصرية نظيفة تركز على المنتج.",
+        "tags": [
+          "Social Media",
+          "Wellness"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+        "screens": [
+          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
+        ]
+      },
+      {
+        "id": "11",
+        "category": "تصميم وسائل تواصل",
+        "title": "وسائل التواصل لـ Rk Organics",
+        "company": "Rk Organics · Collaboration",
+        "year": "2023",
+        "desc": "تصميم بصري لوسائل التواصل الاجتماعي لعلامة Rk Organics، بالتعاون مع مصمم آخر على الحساب.",
+        "tags": [
+          "Social Media",
+          "Collaboration"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
+        "screens": [
+          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
+        ]
+      },
+      {
+        "id": "12",
+        "category": "وسائل تواصل عقارية",
+        "title": "وسائل التواصل لخلد للإنشاءات",
+        "company": "Khuld Builders & Developers · Pakistan",
+        "year": "2021–2022",
+        "desc": "نظام تصميم لوسائل التواصل الاجتماعي لشركة خلد للإنشاءات والتطوير، لدعم حملاتها العقارية بقوالب منشورات وهوية بصرية متسقة.",
+        "tags": [
+          "Social Media",
+          "Real Estate",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+        "screens": [
+          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
+        ]
+      },
+      {
+        "id": "13",
+        "category": "تصميم UI/UX",
+        "title": "دليل الأسلوب — تطبيق Revivee لشحن السيارات الكهربائية",
+        "company": "Revivee · مشروع شخصي",
+        "year": "2023",
+        "desc": "دليل تصميم كامل لواجهة تطبيق Revivee لمشاركة شواحن السيارات الكهربائية — يغطي نظام الألوان والطباعة والأيقونات وأنماط المكونات المستخدمة عبر المنتج.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "دليل الأسلوب"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+        "screens": [
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
+        ]
+      },
+      {
+        "id": "14",
+        "category": "تصميم UI/UX",
+        "title": "تصميم واجهة تطبيق مشاركة الركوب",
+        "company": "QIDMS International · قطر",
+        "year": "2023",
+        "desc": "تصميم واجهة وتجربة مستخدم لتطبيق مشاركة ركوب، يغطي رحلات المستخدم الأساسية وتصميم الشاشات بالتعاون مع QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "تنقل"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+        "screens": [
+          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
+        ]
+      },
+      {
+        "id": "15",
+        "category": "تصميم وسائل تواصل",
+        "title": "تصاميم وسائل التواصل لخالص",
+        "company": "Khaalis · السعودية",
+        "year": "2023",
+        "desc": "تصميم منشورات وسائل التواصل الاجتماعي لعلامة خالص السعودية، مصممة خصيصاً للسوق والجمهور المحلي.",
+        "tags": [
+          "وسائل التواصل",
+          "السوق العربي",
+          "هوية بصرية"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+        "screens": [
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
+        ]
+      },
+      {
+        "id": "16",
+        "category": "تصميم UI/UX",
+        "title": "Resumee — تطبيق بناء السيرة الذاتية",
+        "company": "QIDMS International · قطر",
+        "year": "2023",
+        "desc": "تصميم واجهة وتجربة مستخدم لتطبيق Resumee لبناء السير الذاتية الاحترافية، بالتعاون مع QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "Figma"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+        "screens": [
+          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
+        ]
+      },
+      {
+        "id": "17",
+        "category": "تصميم إنفوجرافيك",
+        "title": "مخطط قطع اللحوم",
+        "company": "QIDMS International · قطر",
+        "year": "2020",
+        "desc": "مخطط معلوماتي يوضح قطع اللحوم المختلفة، مصمم لمرجعية بصرية واضحة واستخدام تعليمي.",
+        "tags": [
+          "إنفوجرافيك",
+          "رسوم توضيحية"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+        "screens": [
+          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
+          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "id": "01",
+        "role": "اختصاصي تصميم جرافيك رئيسي",
+        "company": "الشركة الطبية الدولية",
+        "sub": "صيدليات كلود · قطر",
+        "period": "2023 – الحاضر",
+        "accent": "#c9a96e",
+        "current": true,
+        "desc": "قيادة تحسينات UI/UX واستراتيجيات العلامة التجارية لإحدى أكبر سلاسل الصيدليات في قطر بأكثر من 100 فرع.",
+        "highlights": [
+          "إعادة تصميم تطبيق كلود كلياً من البحث حتى التسليم",
+          "تجديد استراتيجية العلامة التجارية عبر نقاط الاتصال الرقمية والمطبوعة",
+          "تصميم البانرات لجميع الفروع",
+          "تحقيق نمو 60٪ في الحضور الرقمي"
+        ],
+        "tools": [
+          "Figma",
+          "Photoshop 2024",
+          "Illustrator 2024",
+          "After Effects 2024",
+          "Adobe Firefly 2024"
+        ]
+      },
+      {
+        "id": "02",
+        "role": "مصمم UI/UX رئيسي",
+        "company": "أتلانتس تك",
+        "sub": "الولايات المتحدة · عن بُعد",
+        "period": "2022 – 2023",
+        "accent": "#6e9e8f",
+        "current": false,
+        "desc": "قيادة تصميم UI/UX لمنتجات برمجية متعددة متزامنة والعمل مع فرق متعددة الوظائف عبر المناطق الزمنية.",
+        "highlights": [
+          "Atlantis RCM — نظام إدارة دورة الإيرادات",
+          "منصة Tri Link لخدمات الإنترنت اللاسلكي",
+          "تطبيق RAI للمحادثة بالذكاء الاصطناعي",
+          "تطبيق Marcha للحجز"
+        ],
+        "tools": [
+          "Figma",
+          "Adobe XD",
+          "Photoshop",
+          "Illustrator"
+        ]
+      },
+      {
+        "id": "03",
+        "role": "اختصاصي تصميم جرافيك رئيسي",
+        "company": "خلد للإنشاءات والتطوير",
+        "sub": "عقارات · باكستان",
+        "period": "2021 – 2022",
+        "accent": "#d4826a",
+        "current": false,
+        "desc": "قيادة التوجيه الإبداعي لمطور عقاري وإنتاج حملات خارجية ومواد تسويقية ومواقع إلكترونية.",
+        "highlights": [
+          "قيادة تصميم الحملات الخارجية والرقمية",
+          "تصميم المواقع والمواد التسويقية الكاملة",
+          "التعاون مع فرق المبيعات",
+          "إدارة وتوجيه المصممين"
+        ],
+        "tools": [
+          "Illustrator",
+          "Photoshop",
+          "InDesign",
+          "Figma"
+        ]
+      },
+      {
+        "id": "04",
+        "role": "اختصاصي تصميم جرافيك رئيسي",
+        "company": "RAMC للفعاليات",
+        "sub": "فعاليات وتسويق · باكستان",
+        "period": "2019 – 2021",
+        "accent": "#c9a96e",
+        "current": false,
+        "desc": "قيادة حملات تصميم واسعة النطاق للمدينة الذكية العاصمة — أحد أبرز مشاريع العقارات في باكستان.",
+        "highlights": [
+          "قيادة الحملات الإبداعية في إسلام آباد ولاهور",
+          "تصميم مواد التسويق والعلامة التجارية",
+          "تنسيق سير عمل التصميم",
+          "إدارة معايير جودة فريق التصميم"
+        ],
+        "tools": [
+          "Illustrator",
+          "Photoshop",
+          "InDesign"
+        ]
+      },
+      {
+        "id": "05",
+        "role": "مصمم UI/UX",
+        "company": "هالفر تك",
+        "sub": "شركة ناشئة · باكستان",
+        "period": "2018 – 2019",
+        "accent": "#6e9e8f",
+        "current": false,
+        "desc": "بدأت مسيرتي المهنية ببناء تطبيقات جوال وويب بما في ذلك \"Bfare\" — تطبيق مشاركة الرحلات للسوق الأسترالي.",
+        "highlights": [
+          "تصميم تطبيق Bfare للسوق الأسترالي",
+          "منافسة كريم وأوبر وديدي",
+          "إنشاء تجربة مستخدم سهلة لتدفقات متعددة الأدوار",
+          "قيادة وإدارة فريق UI/UX"
+        ],
+        "tools": [
+          "Adobe XD",
+          "Photoshop",
+          "Illustrator"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "number": "01",
+        "title": "تصميم UI/UX",
+        "accent": "#c9a96e",
+        "desc": "إنشاء واجهات بديهية تتمحور حول المستخدم للمنتجات الجوال والويب. من الإطارات السلكية وتدفقات المستخدم إلى النماذج الأولية عالية الدقة وأنظمة التصميم.",
+        "tags": [
+          "إطارات سلكية",
+          "نماذج أولية",
+          "بحث UX",
+          "أنظمة تصميم",
+          "Figma"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "تصميم المنتجات",
+        "accent": "#6e9e8f",
+        "desc": "تفكير متكامل في المنتج — من تعريف المشكلة ورسم خرائط رحلات المستخدم إلى تقديم واجهات مصقولة بدقة.",
+        "tags": [
+          "استراتيجية المنتج",
+          "بحث UX",
+          "تصميم التفاعل",
+          "اختبار المستخدم"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "هوية العلامة التجارية",
+        "accent": "#d4826a",
+        "desc": "بناء هويات بصرية متماسكة تعكس روح العلامة التجارية — شعارات وطباعة وأنظمة ألوان وإرشادات العلامة التجارية.",
+        "tags": [
+          "تصميم الشعار",
+          "إرشادات العلامة",
+          "هوية بصرية",
+          "طباعة",
+          "رسوم توضيحية"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "الإدارة الإبداعية",
+        "accent": "#c9a96e",
+        "desc": "قيادة الرؤية الإبداعية عبر الحملات والمشاريع التحريرية. أوجه المفاهيم من التفكير حتى المخرج النهائي.",
+        "tags": [
+          "تصميم الحملات",
+          "توجيه فني",
+          "إدارة أصحاب المصلحة",
+          "قيادة الفريق"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "تصميم وسائل التواصل والتسويق",
+        "accent": "#6e9e8f",
+        "desc": "تصميم محتوى بصري عالي الأداء للتسويق الرقمي — منشورات وسائل التواصل والبانرات المتحركة وأصول الحملات.",
+        "tags": [
+          "وسائل التواصل",
+          "التسويق الرقمي",
+          "موشن جرافيك",
+          "After Effects",
+          "Firefly"
+        ]
+      }
+    ],
+    "contact": {
+      "email": "abidsayf67@gmail.com",
+      "phone": "+974 77697169",
+      "behance": "https://www.behance.net/asaif",
+      "linkedin": "https://linkedin.com/in/abid-saif-2137b5156",
+      "facebook": "https://facebook.com/themercurytech",
+      "youtube": "https://youtube.com/@channel/UCAABDtm19JTD-wW1QIvYMsA",
+      "location": "الدوحة، قطر",
+      "availability": "متاح عالمياً",
+      "heading": "هل لديك مشروع؟",
+      "subtext": "متاح حالياً لمشاريع وتعاونات جديدة. سواء كانت هوية بصرية أو تصميم منتج أو حملة إبداعية — دعنا نصنعها معاً.",
+      "formMode": "mailto",
+      "formKey": "",
+      "formEndpoint": ""
+    },
+    "text": {
+      "navWork": "أعمالي",
+      "navExperience": "خبراتي",
+      "navAbout": "عني",
+      "navContact": "تواصل",
+      "hireMe": "وظفني",
+      "footerBlurb": "مصمم UI/UX معتمد، مقيم في",
+      "workLabel": "— أعمال مختارة",
+      "workHeading": "مشاريع تحدد\n*معايير* العمل.",
+      "workIntro": "مجموعة مختارة تشمل العلامات التجارية، الرقمية، التحرير، الموشن جرافيك، والتغليف.",
+      "workAll": "جميع المشاريع",
+      "viewProject": "عرض المشروع",
+      "experienceLabel": "— الخبرات المهنية",
+      "experienceHeading": "٨ سنوات من\n*قيادة التصميم.*",
+      "highlightsTitle": "أبرز الإنجازات",
+      "toolsTitle": "الأدوات المستخدمة",
+      "aboutLabel": "— عني",
+      "aboutHeading": "تحويل الأفكار إلى\n*تجارب*\nتترك أثراً.",
+      "aboutFirst": "أنا *عابد سيف*، مصمم UI/UX معتمد من *معهد كاليفورنيا للفنون، الولايات المتحدة*. بخبرة تتجاوز 8 سنوات في تصميم واجهات مستخدم بديهية تقدم تجارب سلسة.",
+      "aboutSecond": "من تطبيقات الجوال إلى استراتيجيات العلامة التجارية الكاملة، أبقى على اطلاع بأحدث اتجاهات التصميم — ومقيم حالياً في *الدوحة، قطر*.",
+      "educationTitle": "التعليم",
+      "degree": "بكالوريوس في علوم الحاسب",
+      "school": "جامعة هزارة مانسهرا · يوليو 2014 – يناير 2018",
+      "disciplines": [
+        "تصميم UI/UX",
+        "تصميم المنتجات",
+        "الإدارة الإبداعية",
+        "هوية العلامة التجارية",
+        "بحث تجربة المستخدم",
+        "موشن جرافيك",
+        "التسويق الرقمي",
+        "إدارة المنتج",
+        "أنظمة التصميم"
+      ],
+      "stats": "8+ | سنوات الخبرة\n5 | شركات قادها\n100+ | مشروع مُنجز\n4 | شهادات مهنية",
+      "softwareTitle": "الأدوات والبرامج",
+      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly",
+      "certsTitle": "الشهادات المهنية",
+      "certs": "2023 | تخصص في تصميم UI/UX | معهد كاليفورنيا للفنون، الولايات المتحدة\n2023 | مبادئ تصميم UX/UI | ميتا\n2023 | أجايل مع Atlassian Jira | أتلاسيان\n2023 | عمليات البرمجيات وممارسات أجايل | أتلاسيان",
+      "servicesLabel": "— ما أقدمه",
+      "servicesHeading": "حيث تلتقي الاستراتيجية\nبـ*الحرفية.*",
+      "reviewsLabel": "— ماذا يقول العملاء",
+      "reviewsHeading": "الثقة تُبنى\nبـ*النتائج.*",
+      "reviewsSummary": "مبني على 58 تقييمات Google",
+      "contactLabel": "— تواصل معي",
+      "contactHeading": "هل لديك\n*مشروع*\nفي الذهن؟",
+      "emailLabel": "بريد إلكتروني",
+      "phoneLabel": "هاتف",
+      "portfolioLabel": "معرض الأعمال",
+      "locationLabel": "الموقع",
+      "formName": "الاسم",
+      "formNameHint": "الاسم الكامل",
+      "formProject": "نوع المشروع",
+      "formProjectHint": "مثال: UI/UX، هوية بصرية...",
+      "formMessage": "رسالتك",
+      "formMessageHint": "أخبرني عن مشروعك والجدول الزمني…",
+      "formSend": "إرسال الرسالة ←",
+      "formSending": "جارٍ الإرسال…",
+      "formSentTitle": "تم إرسال الرسالة!",
+      "formSentText": "سيرد عليك عابد خلال 24 ساعة.",
+      "formOpenedTitle": "خطوة أخيرة",
+      "formOpenedText": "يُفترض أن تطبيق البريد قد فُتح. اضغط إرسال هناك لتصل رسالتك.",
+      "formFailed": "تعذر إرسال الرسالة. راسلني مباشرة:"
+    }
+  },
+  "savedStyles": [],
+  "reviews": {
+    "en": [
+      {
+        "id": 1,
+        "name": "James Karimi",
+        "role": "Marketing Director",
+        "avatar": "JK",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "Delivered the project on time and the quality is outstanding."
+      },
+      {
+        "id": 2,
+        "name": "Yara",
+        "role": "Product Owner",
+        "avatar": "Y",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Working with Abid on our RCM platform was a game-changer. He handled complex multi-role dashboards with ease and delivered a polished, intuitive product."
+      },
+      {
+        "id": 3,
+        "name": "Uma",
+        "role": "Brand Manager",
+        "avatar": "U",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "2 months ago",
+        "text": "From outdoor campaign visuals to the full website redesign, Abid delivered consistently high-quality work."
+      },
+      {
+        "id": 4,
+        "name": "Ivan",
+        "role": "Manager",
+        "avatar": "I",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "The UI/UX work exceeded our expectations. Highly recommended!"
+      },
+      {
+        "id": 5,
+        "name": "Uma",
+        "role": "Director",
+        "avatar": "U",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "3 months ago",
+        "text": "Working with Abid on our RCM platform was a game-changer. He handled complex multi-role dashboards with ease and delivered a polished, intuitive product."
+      },
+      {
+        "id": 6,
+        "name": "Oliver Chen",
+        "role": "Product Owner",
+        "avatar": "OC",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "The UI/UX work exceeded our expectations. Highly recommended!"
+      },
+      {
+        "id": 7,
+        "name": "Ivan",
+        "role": "Brand Manager",
+        "avatar": "I",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "9 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 8,
+        "name": "Sarah Mitchell",
+        "role": "Founder",
+        "avatar": "SM",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 9,
+        "name": "Yara",
+        "role": "Director",
+        "avatar": "Y",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "8 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 10,
+        "name": "Judy",
+        "role": "CEO",
+        "avatar": "J",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "9 months ago",
+        "text": "Great collaborator and problem solver. Delivered a beautiful app."
+      },
+      {
+        "id": 11,
+        "name": "Liam",
+        "role": "Director",
+        "avatar": "L",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Top-notch design skills and excellent communication."
+      },
+      {
+        "id": 12,
+        "name": "Oliver Chen",
+        "role": "Event Director",
+        "avatar": "OC",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 13,
+        "name": "Alice",
+        "role": "Product Owner",
+        "avatar": "A",
+        "color": "#FF5722",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "Very creative and understands user needs perfectly. Will hire again."
+      },
+      {
+        "id": 14,
+        "name": "Sarah Mitchell",
+        "role": "Brand Manager",
+        "avatar": "SM",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 15,
+        "name": "Charlie",
+        "role": "Event Director",
+        "avatar": "C",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 16,
+        "name": "Yara",
+        "role": "Director",
+        "avatar": "Y",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "7 months ago",
+        "text": "Delivered the project on time and the quality is outstanding."
+      },
+      {
+        "id": 17,
+        "name": "Noah",
+        "role": "Director",
+        "avatar": "N",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "7 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 18,
+        "name": "Marcus Adeyemi",
+        "role": "Event Director",
+        "avatar": "MA",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "2 months ago",
+        "text": "The UI/UX work exceeded our expectations. Highly recommended!"
+      },
+      {
+        "id": 19,
+        "name": "Victor",
+        "role": "Manager",
+        "avatar": "V",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 20,
+        "name": "Rachel",
+        "role": "Brand Manager",
+        "avatar": "R",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "10 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 21,
+        "name": "Kevin",
+        "role": "Event Director",
+        "avatar": "K",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "The UI/UX work exceeded our expectations. Highly recommended!"
+      },
+      {
+        "id": 22,
+        "name": "James Karimi",
+        "role": "Brand Manager",
+        "avatar": "JK",
+        "color": "#4285F4",
+        "rating": 4,
+        "date": "1 months ago",
+        "text": "Top-notch design skills and excellent communication."
+      },
+      {
+        "id": 23,
+        "name": "Victor",
+        "role": "Event Director",
+        "avatar": "V",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 24,
+        "name": "Eve",
+        "role": "CTO",
+        "avatar": "E",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "3 months ago",
+        "text": "Exceptional work on the AI Chat App. Abid nailed the onboarding experience and created an interaction design that felt natural."
+      },
+      {
+        "id": 25,
+        "name": "Yara",
+        "role": "CTO",
+        "avatar": "Y",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 26,
+        "name": "Uma",
+        "role": "CTO",
+        "avatar": "U",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "3 months ago",
+        "text": "Abid led our entire design team and set a new standard for how we approach product design."
+      },
+      {
+        "id": 27,
+        "name": "Fatima Al-Rashid",
+        "role": "Director",
+        "avatar": "FA",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "2 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 28,
+        "name": "Victor",
+        "role": "Marketing Director",
+        "avatar": "V",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "Great collaborator and problem solver. Delivered a beautiful app."
+      },
+      {
+        "id": 29,
+        "name": "Charlie",
+        "role": "Product Owner",
+        "avatar": "C",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "4 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 30,
+        "name": "Nadia Hussain",
+        "role": "CTO",
+        "avatar": "NH",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Brought fresh ideas to our product. The new design is fantastic."
+      },
+      {
+        "id": 31,
+        "name": "Oliver Chen",
+        "role": "Product Owner",
+        "avatar": "OC",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "10 months ago",
+        "text": "Exceptional work on the AI Chat App. Abid nailed the onboarding experience and created an interaction design that felt natural."
+      },
+      {
+        "id": 32,
+        "name": "Ivan",
+        "role": "Director",
+        "avatar": "I",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Exceptional work on the AI Chat App. Abid nailed the onboarding experience and created an interaction design that felt natural."
+      },
+      {
+        "id": 33,
+        "name": "Rachel",
+        "role": "Manager",
+        "avatar": "R",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "4 months ago",
+        "text": "Extremely talented designer. We love the new interface."
+      },
+      {
+        "id": 34,
+        "name": "Kevin",
+        "role": "Founder",
+        "avatar": "K",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "4 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 35,
+        "name": "Ivan",
+        "role": "Founder",
+        "avatar": "I",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "7 months ago",
+        "text": "From outdoor campaign visuals to the full website redesign, Abid delivered consistently high-quality work."
+      },
+      {
+        "id": 36,
+        "name": "Sam",
+        "role": "Brand Manager",
+        "avatar": "S",
+        "color": "#FBBC05",
+        "rating": 4,
+        "date": "7 months ago",
+        "text": "Brought fresh ideas to our product. The new design is fantastic."
+      },
+      {
+        "id": 37,
+        "name": "Olivia",
+        "role": "CTO",
+        "avatar": "O",
+        "color": "#00BCD4",
+        "rating": 4,
+        "date": "11 months ago",
+        "text": "Exceptional work on the AI Chat App. Abid nailed the onboarding experience and created an interaction design that felt natural."
+      },
+      {
+        "id": 38,
+        "name": "Judy",
+        "role": "CTO",
+        "avatar": "J",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "3 months ago",
+        "text": "Top-notch design skills and excellent communication."
+      },
+      {
+        "id": 39,
+        "name": "Sam",
+        "role": "CEO",
+        "avatar": "S",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "10 months ago",
+        "text": "Abid led the full redesign of our pharmacy app and brand touchpoints across 100+ branches. The results were remarkable."
+      },
+      {
+        "id": 40,
+        "name": "Frank",
+        "role": "Director",
+        "avatar": "F",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "10 months ago",
+        "text": "Great collaborator and problem solver. Delivered a beautiful app."
+      },
+      {
+        "id": 41,
+        "name": "Xander",
+        "role": "CEO",
+        "avatar": "X",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "10 months ago",
+        "text": "Delivered the project on time and the quality is outstanding."
+      },
+      {
+        "id": 42,
+        "name": "Quinn",
+        "role": "Brand Manager",
+        "avatar": "Q",
+        "color": "#4285F4",
+        "rating": 4,
+        "date": "9 months ago",
+        "text": "A true professional. The user experience has improved significantly."
+      },
+      {
+        "id": 43,
+        "name": "Xander",
+        "role": "CTO",
+        "avatar": "X",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "From outdoor campaign visuals to the full website redesign, Abid delivered consistently high-quality work."
+      },
+      {
+        "id": 44,
+        "name": "Ivan",
+        "role": "Product Owner",
+        "avatar": "I",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "1 months ago",
+        "text": "Exceptional work on the AI Chat App. Abid nailed the onboarding experience and created an interaction design that felt natural."
+      },
+      {
+        "id": 45,
+        "name": "Oliver Chen",
+        "role": "Brand Manager",
+        "avatar": "OC",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "2 months ago",
+        "text": "Top-notch design skills and excellent communication."
+      },
+      {
+        "id": 46,
+        "name": "Olivia",
+        "role": "CEO",
+        "avatar": "O",
+        "color": "#9C27B0",
+        "rating": 4,
+        "date": "9 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 47,
+        "name": "Olivia",
+        "role": "CEO",
+        "avatar": "O",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "4 months ago",
+        "text": "Great collaborator and problem solver. Delivered a beautiful app."
+      },
+      {
+        "id": 48,
+        "name": "Wendy",
+        "role": "Product Owner",
+        "avatar": "W",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "The UI/UX work exceeded our expectations. Highly recommended!"
+      },
+      {
+        "id": 49,
+        "name": "Rachel",
+        "role": "CEO",
+        "avatar": "R",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "8 months ago",
+        "text": "Abid completely transformed our brand identity. His attention to detail and ability to translate our vision into stunning visuals was beyond what we expected."
+      },
+      {
+        "id": 50,
+        "name": "Yara",
+        "role": "Product Owner",
+        "avatar": "Y",
+        "color": "#9C27B0",
+        "rating": 4,
+        "date": "8 months ago",
+        "text": "Abid led our entire design team and set a new standard for how we approach product design."
+      }
+    ],
+    "ar": [
+      {
+        "id": 1,
+        "name": "فاطمة الراشد",
+        "role": "مدير الفعاليات",
+        "avatar": "فا",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 3 أشهر",
+        "text": "حوّل عابد هوية علامتنا التجارية تماماً. اهتمامه بالتفاصيل وقدرته على ترجمة رؤيتنا إلى مرئيات رائعة تجاوز ما توقعناه."
+      },
+      {
+        "id": 2,
+        "name": "سارة ميتشل",
+        "role": "مدير منتج",
+        "avatar": "سم",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "التعاون مع عابد في منصة RCM كان نقطة تحول. تعامل مع لوحات تحكم معقدة متعددة الأدوار بسهولة وقدّم منتجاً متقناً وبديهياً."
+      },
+      {
+        "id": 3,
+        "name": "سمير",
+        "role": "مدير الفعاليات",
+        "avatar": "س",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "قاد عابد إعادة تصميم تطبيق الصيدلية الكاملة. النتائج كانت ملحوظة — ارتفاع 60٪ في التفاعل الرقمي."
+      },
+      {
+        "id": 4,
+        "name": "عمر",
+        "role": "مدير التسويق",
+        "avatar": "ع",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "من المرئيات الخارجية إلى إعادة تصميم الموقع الكامل، قدّم عابد عملاً عالي الجودة باستمرار."
+      },
+      {
+        "id": 5,
+        "name": "فاطمة الراشد",
+        "role": "مدير العلامة التجارية",
+        "avatar": "فا",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "جلب أفكاراً جديدة لمنتجنا. التصميم الجديد رائع."
+      },
+      {
+        "id": 6,
+        "name": "نادية حسين",
+        "role": "مسؤول",
+        "avatar": "نح",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 10 أشهر",
+        "text": "حوّل عابد هوية علامتنا التجارية تماماً. اهتمامه بالتفاصيل وقدرته على ترجمة رؤيتنا إلى مرئيات رائعة تجاوز ما توقعناه."
+      },
+      {
+        "id": 7,
+        "name": "ماجد",
+        "role": "مدير الفعاليات",
+        "avatar": "م",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 3 أشهر",
+        "text": "محترف حقيقي. تجربة المستخدم تحسنت بشكل كبير."
+      },
+      {
+        "id": 8,
+        "name": "علي",
+        "role": "مؤسس",
+        "avatar": "ع",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "منذ 11 أشهر",
+        "text": "مهارات تصميم عالية المستوى وتواصل ممتاز."
+      },
+      {
+        "id": 9,
+        "name": "هدى",
+        "role": "مدير منتج",
+        "avatar": "ه",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 11 أشهر",
+        "text": "حوّل عابد هوية علامتنا التجارية تماماً. اهتمامه بالتفاصيل وقدرته على ترجمة رؤيتنا إلى مرئيات رائعة تجاوز ما توقعناه."
+      },
+      {
+        "id": 10,
+        "name": "نادية حسين",
+        "role": "مدير الفعاليات",
+        "avatar": "نح",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 5 أشهر",
+        "text": "جلب أفكاراً جديدة لمنتجنا. التصميم الجديد رائع."
+      },
+      {
+        "id": 11,
+        "name": "هدى",
+        "role": "مدير منتج",
+        "avatar": "ه",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "عمل UI/UX فاق توقعاتنا. نوصي به بشدة!"
+      },
+      {
+        "id": 12,
+        "name": "ماجد",
+        "role": "مؤسس",
+        "avatar": "م",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 10 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 13,
+        "name": "سالم",
+        "role": "مؤسس",
+        "avatar": "س",
+        "color": "#FF5722",
+        "rating": 5,
+        "date": "منذ 4 أشهر",
+        "text": "انتقل التطبيق من مفهوم خام إلى منتج متكامل بفضل تفكير عابد في تجربة المستخدم."
+      },
+      {
+        "id": 14,
+        "name": "مريم",
+        "role": "مؤسس",
+        "avatar": "م",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "منذ 2 أشهر",
+        "text": "عمل استثنائي على تطبيق المحادثة. أتقن عابد تجربة التهيئة وأنشأ تصميم تفاعلي يبدو طبيعياً وجذاباً."
+      },
+      {
+        "id": 15,
+        "name": "سمير",
+        "role": "مدير",
+        "avatar": "س",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 9 أشهر",
+        "text": "انتقل التطبيق من مفهوم خام إلى منتج متكامل بفضل تفكير عابد في تجربة المستخدم."
+      },
+      {
+        "id": 16,
+        "name": "ماجد",
+        "role": "مؤسس",
+        "avatar": "م",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "متعاون رائع ويحل المشاكل. قدّم تطبيقاً جميلاً."
+      },
+      {
+        "id": 17,
+        "name": "دانيال توريس",
+        "role": "مسؤول",
+        "avatar": "دت",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "منذ 10 أشهر",
+        "text": "جلب أفكاراً جديدة لمنتجنا. التصميم الجديد رائع."
+      },
+      {
+        "id": 18,
+        "name": "نادية حسين",
+        "role": "مدير منتج",
+        "avatar": "نح",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "من المرئيات الخارجية إلى إعادة تصميم الموقع الكامل، قدّم عابد عملاً عالي الجودة باستمرار."
+      },
+      {
+        "id": 19,
+        "name": "سالم",
+        "role": "مدير العلامة التجارية",
+        "avatar": "س",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "منذ 11 أشهر",
+        "text": "جلب أفكاراً جديدة لمنتجنا. التصميم الجديد رائع."
+      },
+      {
+        "id": 20,
+        "name": "أحمد",
+        "role": "الرئيس التنفيذي",
+        "avatar": "أ",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "منذ 5 أشهر",
+        "text": "عمل UI/UX فاق توقعاتنا. نوصي به بشدة!"
+      },
+      {
+        "id": 21,
+        "name": "خالد",
+        "role": "مسؤول",
+        "avatar": "خ",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "منذ 6 أشهر",
+        "text": "قاد عابد فريق التصميم بأكمله ووضع معياراً جديداً لكيفية تعاملنا مع تصميم المنتج."
+      },
+      {
+        "id": 22,
+        "name": "طارق",
+        "role": "مدير الفعاليات",
+        "avatar": "ط",
+        "color": "#4285F4",
+        "rating": 4,
+        "date": "منذ 1 أشهر",
+        "text": "حوّل عابد هوية علامتنا التجارية تماماً. اهتمامه بالتفاصيل وقدرته على ترجمة رؤيتنا إلى مرئيات رائعة تجاوز ما توقعناه."
+      },
+      {
+        "id": 23,
+        "name": "حسن",
+        "role": "مدير منتج",
+        "avatar": "ح",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "متعاون رائع ويحل المشاكل. قدّم تطبيقاً جميلاً."
+      },
+      {
+        "id": 24,
+        "name": "أوليفر تشن",
+        "role": "مدير",
+        "avatar": "أت",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "منذ 5 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 25,
+        "name": "ماركوس أديمي",
+        "role": "مؤسس",
+        "avatar": "مأ",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 2 أشهر",
+        "text": "من المرئيات الخارجية إلى إعادة تصميم الموقع الكامل، قدّم عابد عملاً عالي الجودة باستمرار."
+      },
+      {
+        "id": 26,
+        "name": "أحمد",
+        "role": "مدير التسويق",
+        "avatar": "أ",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "منذ 7 أشهر",
+        "text": "قاد عابد فريق التصميم بأكمله ووضع معياراً جديداً لكيفية تعاملنا مع تصميم المنتج."
+      },
+      {
+        "id": 27,
+        "name": "سالم",
+        "role": "مدير",
+        "avatar": "س",
+        "color": "#FF5722",
+        "rating": 4,
+        "date": "منذ 8 أشهر",
+        "text": "متعاون رائع ويحل المشاكل. قدّم تطبيقاً جميلاً."
+      },
+      {
+        "id": 28,
+        "name": "سمير",
+        "role": "مؤسس",
+        "avatar": "س",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "منذ 2 أشهر",
+        "text": "جلب أفكاراً جديدة لمنتجنا. التصميم الجديد رائع."
+      },
+      {
+        "id": 29,
+        "name": "ماجد",
+        "role": "مدير التسويق",
+        "avatar": "م",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "كانت الحملة ضخمة في الحجم وتعامل معها عابد ببراعة. أصحاب المصلحة لدينا كانوا مذهولين."
+      },
+      {
+        "id": 30,
+        "name": "علي",
+        "role": "مؤسس",
+        "avatar": "ع",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "منذ 7 أشهر",
+        "text": "انتقل التطبيق من مفهوم خام إلى منتج متكامل بفضل تفكير عابد في تجربة المستخدم."
+      },
+      {
+        "id": 31,
+        "name": "ليلى قريشي",
+        "role": "المدير التقني",
+        "avatar": "لق",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 1 أشهر",
+        "text": "سلّم المشروع في الوقت المحدد والجودة ممتازة."
+      },
+      {
+        "id": 32,
+        "name": "علي",
+        "role": "مدير العلامة التجارية",
+        "avatar": "ع",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "منذ 1 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 33,
+        "name": "خالد",
+        "role": "المدير التقني",
+        "avatar": "خ",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 3 أشهر",
+        "text": "متعاون رائع ويحل المشاكل. قدّم تطبيقاً جميلاً."
+      },
+      {
+        "id": 34,
+        "name": "جيمس كاريمي",
+        "role": "مدير العلامة التجارية",
+        "avatar": "جك",
+        "color": "#9C27B0",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "من المرئيات الخارجية إلى إعادة تصميم الموقع الكامل، قدّم عابد عملاً عالي الجودة باستمرار."
+      },
+      {
+        "id": 35,
+        "name": "طارق",
+        "role": "مدير منتج",
+        "avatar": "ط",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 5 أشهر",
+        "text": "التعاون مع عابد في منصة RCM كان نقطة تحول. تعامل مع لوحات تحكم معقدة متعددة الأدوار بسهولة وقدّم منتجاً متقناً وبديهياً."
+      },
+      {
+        "id": 36,
+        "name": "نادية حسين",
+        "role": "مدير الفعاليات",
+        "avatar": "نح",
+        "color": "#FBBC05",
+        "rating": 4,
+        "date": "منذ 4 أشهر",
+        "text": "من المرئيات الخارجية إلى إعادة تصميم الموقع الكامل، قدّم عابد عملاً عالي الجودة باستمرار."
+      },
+      {
+        "id": 37,
+        "name": "عبدالله",
+        "role": "الرئيس التنفيذي",
+        "avatar": "ع",
+        "color": "#00BCD4",
+        "rating": 4,
+        "date": "منذ 11 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 38,
+        "name": "نادية حسين",
+        "role": "مؤسس",
+        "avatar": "نح",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 1 أشهر",
+        "text": "اهتمام كبير بالتفاصيل ومحترف جداً في العمل."
+      },
+      {
+        "id": 39,
+        "name": "أحمد",
+        "role": "الرئيس التنفيذي",
+        "avatar": "أ",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 9 أشهر",
+        "text": "التعاون مع عابد في منصة RCM كان نقطة تحول. تعامل مع لوحات تحكم معقدة متعددة الأدوار بسهولة وقدّم منتجاً متقناً وبديهياً."
+      },
+      {
+        "id": 40,
+        "name": "عبدالله",
+        "role": "مدير التسويق",
+        "avatar": "ع",
+        "color": "#4285F4",
+        "rating": 5,
+        "date": "منذ 1 أشهر",
+        "text": "مهارات تصميم عالية المستوى وتواصل ممتاز."
+      },
+      {
+        "id": 41,
+        "name": "سالم",
+        "role": "الرئيس التنفيذي",
+        "avatar": "س",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 10 أشهر",
+        "text": "قاد عابد إعادة تصميم تطبيق الصيدلية الكاملة. النتائج كانت ملحوظة — ارتفاع 60٪ في التفاعل الرقمي."
+      },
+      {
+        "id": 42,
+        "name": "عبدالله",
+        "role": "مدير الفعاليات",
+        "avatar": "ع",
+        "color": "#4285F4",
+        "rating": 4,
+        "date": "منذ 8 أشهر",
+        "text": "عمل UI/UX فاق توقعاتنا. نوصي به بشدة!"
+      },
+      {
+        "id": 43,
+        "name": "سمير",
+        "role": "مسؤول",
+        "avatar": "س",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "اهتمام كبير بالتفاصيل ومحترف جداً في العمل."
+      },
+      {
+        "id": 44,
+        "name": "نادية حسين",
+        "role": "مدير",
+        "avatar": "نح",
+        "color": "#607D8B",
+        "rating": 5,
+        "date": "منذ 5 أشهر",
+        "text": "التعاون مع عابد في منصة RCM كان نقطة تحول. تعامل مع لوحات تحكم معقدة متعددة الأدوار بسهولة وقدّم منتجاً متقناً وبديهياً."
+      },
+      {
+        "id": 45,
+        "name": "ماجد",
+        "role": "مؤسس",
+        "avatar": "م",
+        "color": "#00BCD4",
+        "rating": 5,
+        "date": "منذ 9 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 46,
+        "name": "دانيال توريس",
+        "role": "مدير التسويق",
+        "avatar": "دت",
+        "color": "#9C27B0",
+        "rating": 4,
+        "date": "منذ 6 أشهر",
+        "text": "مهارات تصميم عالية المستوى وتواصل ممتاز."
+      },
+      {
+        "id": 47,
+        "name": "طارق",
+        "role": "مدير التسويق",
+        "avatar": "ط",
+        "color": "#EA4335",
+        "rating": 5,
+        "date": "منذ 10 أشهر",
+        "text": "محترف حقيقي. تجربة المستخدم تحسنت بشكل كبير."
+      },
+      {
+        "id": 48,
+        "name": "ليلى قريشي",
+        "role": "مدير العلامة التجارية",
+        "avatar": "لق",
+        "color": "#FBBC05",
+        "rating": 5,
+        "date": "منذ 8 أشهر",
+        "text": "قاد عابد فريق التصميم بأكمله ووضع معياراً جديداً لكيفية تعاملنا مع تصميم المنتج."
+      },
+      {
+        "id": 49,
+        "name": "أحمد",
+        "role": "مدير منتج",
+        "avatar": "أ",
+        "color": "#34A853",
+        "rating": 5,
+        "date": "منذ 7 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      },
+      {
+        "id": 50,
+        "name": "ماجد",
+        "role": "مدير العلامة التجارية",
+        "avatar": "م",
+        "color": "#9C27B0",
+        "rating": 4,
+        "date": "منذ 7 أشهر",
+        "text": "عابد مصمم استثنائي. حوّل رؤيتنا إلى واقع."
+      }
+    ]
+  },
+  "theme": {
+    "accent": "#c9a96e",
+    "accentLight": "#9c7a3f",
+    "accent2": "#6e9e8f",
+    "accent3": "#d4826a",
+    "displayFont": "Poppins",
+    "bodyFont": "Inter"
+  },
+  "seo": {
+    "title": "",
+    "description": ""
+  },
+  "sections": [
+    {
+      "id": "work",
+      "visible": true
+    },
+    {
+      "id": "experience",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "visible": true
+    },
+    {
+      "id": "services",
+      "visible": true
+    },
+    {
+      "id": "testimonials",
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "visible": true
+    }
+  ]
+}
