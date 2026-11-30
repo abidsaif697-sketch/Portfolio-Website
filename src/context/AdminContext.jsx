@@ -16,7 +16,16 @@ export function AdminProvider({ children }) {
   useEffect(() => {
     if (!isPreview()) return undefined;
     const onMessage = e => {
-      if (e.origin !== window.location.origin || e.source !== window.parent || e.data?.type !== 'preview-state') return;
+      if (e.origin !== window.location.origin || e.source !== window.parent) return;
+      if (e.data?.type === 'preview-scroll') {
+        const target = e.data.section === 'top' ? document.body : document.getElementById(e.data.section);
+        if (!target) return;
+        const top = e.data.section === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY;
+        if (window.__lenis) window.__lenis.scrollTo(top, { immediate: true, force: true });
+        else window.scrollTo(0, top);
+        return;
+      }
+      if (e.data?.type !== 'preview-state') return;
       setState(e.data.state);
       setLang(e.data.lang);
       document.documentElement.classList.toggle('light', e.data.light);

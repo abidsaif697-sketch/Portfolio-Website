@@ -4,7 +4,7 @@ import { BASE } from '../data/siteState';
 
 const DEVICES = { desktop: [1440, Monitor, 900], tablet: [820, Tablet, 1180], mobile: [390, Smartphone, 844] };
 
-export default function Preview({ state }) {
+export default function Preview({ state, section }) {
   const frame = useRef(null);
   const stage = useRef(null);
   const [device, setDevice] = useState('desktop');
@@ -19,13 +19,19 @@ export default function Preview({ state }) {
 
   useEffect(() => { const t = setTimeout(send, 250); return () => clearTimeout(t); }, [send]);
 
+  // Only a page change scrolls the preview, so typing never makes it jump.
+  const scroll = useCallback(() => {
+    if (section) frame.current?.contentWindow?.postMessage({ type: 'preview-scroll', section }, window.location.origin);
+  }, [section]);
+  useEffect(() => { const t = setTimeout(scroll, 400); return () => clearTimeout(t); }, [scroll, device]);
+
   useEffect(() => {
     const onReady = e => {
-      if (e.source === frame.current?.contentWindow && e.origin === window.location.origin && e.data?.type === 'preview-ready') send();
+      if (e.source === frame.current?.contentWindow && e.origin === window.location.origin && e.data?.type === 'preview-ready') { send(); setTimeout(scroll, 800); }
     };
     window.addEventListener('message', onReady);
     return () => window.removeEventListener('message', onReady);
-  }, [send]);
+  }, [send, scroll]);
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setSize({ width: entry.contentRect.width, height: entry.contentRect.height }));

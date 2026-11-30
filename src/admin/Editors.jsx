@@ -1,9 +1,8 @@
-import { Fragment, useRef, useState } from 'react';
-import { ArrowDown, ArrowUp, Copy, Eye, EyeOff, GripVertical, ImagePlus, Plus, Search, Trash2 } from 'lucide-react';
+import { Fragment, useState } from 'react';
+import { ArrowDown, ArrowLeft, ArrowUp, ChevronLeft, ChevronRight, Copy, Eye, EyeOff, GripVertical, Plus, Search, Trash2 } from 'lucide-react';
 import { Field, ImageInput, Slider } from './fields';
 import { FORMS, LISTS } from './schema';
-import { addItem, duplicateItem, getList, moveItem, removeItem, removeMany, setItemField, setMany } from './listOps';
-import { prepareUpload } from './storage';
+import { addItem, duplicateItem, getList, moveItem, removeItem, removeMany, setItemField } from './listOps';
 import { move, setIn } from '../data/siteModel';
 
 export function FormEditor({ name, state, edit }) {
@@ -59,123 +58,84 @@ export function HeroMediaEditor({ state, edit, library }) {
   );
 }
 
-export function ListEditor({ name, state, edit, library, start = 0 }) {
+export function ListEditor({ name, state, edit, library, start = null }) {
   const config = LISTS[name];
   const items = getList(state, name, 'en');
   const arItems = getList(state, name, 'ar');
-  const [selected, setSelected] = useState(start);
+  const [current, setCurrent] = useState(start);
   const [query, setQuery] = useState('');
-  const [dragged, setDragged] = useState(null);
-  const [filter, setFilter] = useState('');
   const [checked, setChecked] = useState(() => new Set());
-  const [importing, setImporting] = useState('');
-  const files = useRef(null);
-  const isProjects = name === 'projects';
-  const index = Math.max(0, Math.min(selected, items.length - 1));
+  const [dragged, setDragged] = useState(null);
   const needle = query.trim().toLowerCase();
-  const searchable = (key, v) => (['image', 'screens'].includes(key) ? undefined : v);
   const visible = items.map((item, i) => ({ item, i }))
-    .filter(({ item, i }) => !needle || JSON.stringify([item, arItems[i]], searchable).toLowerCase().includes(needle))
-    .filter(({ item }) => !filter || (filter === ':hidden' ? item.hidden : filter === ':featured' ? item.featured : item.category === filter));
-  const categories = isProjects ? [...new Set(items.map(i => i.category).filter(Boolean))].sort() : [];
+    .filter(({ item, i }) => !needle || JSON.stringify([item, arItems[i]]).toLowerCase().includes(needle));
 
-  const toggleCheck = i => setChecked(current => {
-    const next = new Set(current);
+  const toggle = i => setChecked(selected => {
+    const next = new Set(selected);
     if (!next.delete(i)) next.add(i);
     return next;
   });
   // Indexes shift after any structural change, so the selection is cleared.
   const bulk = change => { edit(change); setChecked(new Set()); };
-
-  const createFromImages = async chosen => {
-    if (!chosen.length) return;
-    const urls = [];
-    const failed = [];
-    for (const [i, file] of chosen.entries()) {
-      setImporting(`Processing ${i + 1} of ${chosen.length}…`);
-      try { urls.push(await prepareUpload(file)); } catch (e) { failed.push(`${file.name}: ${e.message}`); }
-    }
-    if (urls.length) {
-      // Added hidden so a half-finished project cannot be published by accident.
-      edit(s => addItem(s, name, { ...config.blank, image: urls[0], screens: urls, hidden: true }));
-      setQuery('');
-      setFilter('');
-      setSelected(items.length);
-    }
-    setImporting(failed.length ? `Skipped ${failed.length}: ${failed.slice(0, 3).join(' | ')}` : '');
-  };
+  const open = i => { setCurrent(i); setChecked(new Set()); };
   const reorder = (from, to) => {
-    if (to < 0 || to >= items.length) return;
-    bulk(s => moveItem(s, name, from, to));
-    setSelected(to);
+    if (to >= 0 && to < items.length) bulk(s => moveItem(s, name, from, to));
   };
+  const add = () => { bulk(s => addItem(s, name, config.blank)); setQuery(''); setCurrent(items.length); };
+
+  if (current !== null && items[current]) {
+    const item = items[current];
+    return (
+      <section className="card">
+        <header className="item-head">
+          <button className="btn ghost" onClick={() => open(null)}><ArrowLeft size={14} /> All {config.title.toLowerCase()}</button>
+          <h3>{config.label(item)}</h3>
+          <button className="icon" aria-label="Previous" disabled={current === 0} onClick={() => open(current - 1)}><ChevronLeft size={16} /></button>
+          <span className="hint">{current + 1} / {items.length}</span>
+          <button className="icon" aria-label="Next" disabled={current === items.length - 1} onClick={() => open(current + 1)}><ChevronRight size={16} /></button>
+          <button className="icon" aria-label="Duplicate" onClick={() => { bulk(s => duplicateItem(s, name, current)); setCurrent(current + 1); }}><Copy size={15} /></button>
+          <button className="icon danger" aria-label="Delete" title="Delete (undo with Ctrl+Z)" onClick={() => { bulk(s => removeItem(s, name, current)); setCurrent(null); }}><Trash2 size={15} /></button>
+        </header>
+        <div className="pair-head"><span>English</span><span>العربية</span></div>
+        {config.fields.map(field => (
+          <Field key={`${current}-${item.id}-${field.key}`} field={field} library={library}
+            en={item[field.key]} ar={arItems[current]?.[field.key]}
+            onChange={(lang, value) => edit(s => setItemField(s, name, current, lang, field, value), `${name}.${current}.${field.key}.${lang}`)} />
+        ))}
+      </section>
+    );
+  }
 
   return (
-    <div className="split">
-      <aside className="card list">
-        <div className="search"><Search size={14} /><input aria-label={`Search ${config.title}`} placeholder="Search" value={query} onChange={e => setQuery(e.target.value)} /></div>
-        {isProjects && (
-          <select aria-label="Filter projects" value={filter} onChange={e => { setFilter(e.target.value); setChecked(new Set()); }}>
-            <option value="">All projects ({items.length})</option>
-            <option value=":featured">Featured</option>
-            <option value=":hidden">Hidden</option>
-            {categories.map(c => <option key={c}>{c}</option>)}
-          </select>
-        )}
-        <div className="row">
-          <button className="btn ghost" onClick={() => setChecked(new Set(visible.map(v => v.i)))}>Select all</button>
-          {checked.size > 0 && (<>
-            {isProjects && (<>
-              <button className="btn" onClick={() => bulk(s => setMany(s, name, checked, { hidden: true }))}>Hide</button>
-              <button className="btn" onClick={() => bulk(s => setMany(s, name, checked, { hidden: false }))}>Show</button>
-              <button className="btn" onClick={() => bulk(s => setMany(s, name, checked, { featured: true }))}>Feature</button>
-              <button className="btn" onClick={() => bulk(s => setMany(s, name, checked, { featured: false }))}>Unfeature</button>
-            </>)}
-            <button className="icon danger" aria-label={`Delete ${checked.size} selected`} onClick={() => bulk(s => removeMany(s, name, checked))}><Trash2 size={15} /></button>
-            <button className="btn ghost" onClick={() => setChecked(new Set())}>Clear ({checked.size})</button>
-          </>)}
-        </div>
-        <ul>
-          {visible.map(({ item, i }) => (
-            <li key={item.id ?? i} className={i === index ? 'on' : ''} draggable={!needle && !filter}
-              onDragStart={() => setDragged(i)} onDragOver={e => e.preventDefault()} onDragEnd={() => setDragged(null)}
-              onDrop={e => { e.preventDefault(); if (dragged !== null) reorder(dragged, i); setDragged(null); }}>
-              <input type="checkbox" aria-label={`Select ${config.label(item)}`} checked={checked.has(i)} onChange={() => toggleCheck(i)} />
-              <GripVertical size={14} className="grip" />
-              {config.thumb && (config.thumb(item) ? <img src={config.thumb(item)} alt="" loading="lazy" /> : <span className="no-thumb" />)}
-              <button className="pick" onClick={() => setSelected(i)}><b>{config.label(item)}</b><span>{item.hidden ? 'Hidden · ' : ''}{item.featured ? '★ ' : ''}{config.meta(item)}</span></button>
-            </li>
-          ))}
-        </ul>
-        <button className="btn primary" onClick={() => { bulk(s => addItem(s, name, config.blank)); setQuery(''); setFilter(''); setSelected(items.length); }}>
-          <Plus size={14} /> Add {config.one}
-        </button>
-        {isProjects && (<>
-          <button className="btn" disabled={importing.startsWith('Processing')} onClick={() => files.current.click()}><ImagePlus size={14} /> New from images</button>
-          <input ref={files} type="file" hidden multiple accept="image/jpeg,image/png,image/webp"
-            onChange={e => { createFromImages(Array.from(e.target.files)); e.target.value = ''; }} />
-          {importing && <p className="hint" role="status">{importing}</p>}
+    <section className="card">
+      <div className="row">
+        <button className="btn primary" onClick={add}><Plus size={14} /> Add {config.one}</button>
+        <span className="search grow"><Search size={14} /><input aria-label={`Search ${config.title}`} placeholder="Search" value={query}
+          onChange={e => { setQuery(e.target.value); setChecked(new Set()); }} /></span>
+      </div>
+      <div className="row bulk">
+        <button className="btn ghost" onClick={() => setChecked(new Set(visible.map(v => v.i)))}>Select all</button>
+        {checked.size > 0 && (<>
+          <button className="btn danger" onClick={() => bulk(s => removeMany(s, name, checked))}><Trash2 size={14} /> Delete {checked.size}</button>
+          <button className="btn ghost" onClick={() => setChecked(new Set())}>Clear</button>
         </>)}
-      </aside>
-
-      {items[index] ? (
-        <section className="card">
-          <header className="item-head">
-            <h3>{config.label(items[index])}</h3>
-            <button className="icon" aria-label="Move up" disabled={index === 0} onClick={() => reorder(index, index - 1)}><ArrowUp size={15} /></button>
-            <button className="icon" aria-label="Move down" disabled={index === items.length - 1} onClick={() => reorder(index, index + 1)}><ArrowDown size={15} /></button>
-            <button className="icon" aria-label="Duplicate" onClick={() => { bulk(s => duplicateItem(s, name, index)); setSelected(index + 1); }}><Copy size={15} /></button>
-            <button className="icon danger" aria-label="Delete" title="Delete (undo with Ctrl+Z)" onClick={() => bulk(s => removeItem(s, name, index))}><Trash2 size={15} /></button>
-          </header>
-          <div className="pair-head"><span>English</span><span>العربية</span></div>
-          {config.fields.map(field => (
-            <Field key={`${index}-${items[index].id}-${field.key}`} field={field} library={library}
-              en={items[index][field.key]} ar={arItems[index]?.[field.key]}
-              onChange={(lang, value) => edit(s => setItemField(s, name, index, lang, field, value), `${name}.${index}.${field.key}.${lang}`)} />
-          ))}
-        </section>
-      ) : <section className="card">Nothing here yet.</section>}
-    </div>
+      </div>
+      <ul className="rows">
+        {visible.map(({ item, i }) => (
+          <li key={item.id ?? i} className={checked.has(i) ? 'on' : ''} draggable={!needle}
+            onDragStart={() => setDragged(i)} onDragOver={e => e.preventDefault()} onDragEnd={() => setDragged(null)}
+            onDrop={e => { e.preventDefault(); if (dragged !== null) reorder(dragged, i); setDragged(null); }}>
+            <input type="checkbox" aria-label={`Select ${config.label(item)}`} checked={checked.has(i)} onChange={() => toggle(i)} />
+            <GripVertical size={14} className="grip" />
+            <button className="pick" onClick={() => open(i)}><b>{config.label(item)}</b><span>{config.meta(item)}</span></button>
+            <button className="icon" aria-label="Move up" disabled={!!needle || i === 0} onClick={() => reorder(i, i - 1)}><ArrowUp size={14} /></button>
+            <button className="icon" aria-label="Move down" disabled={!!needle || i === items.length - 1} onClick={() => reorder(i, i + 1)}><ArrowDown size={14} /></button>
+            <button className="btn" onClick={() => open(i)}>Edit</button>
+          </li>
+        ))}
+      </ul>
+      {!visible.length && <p className="hint">Nothing matches.</p>}
+    </section>
   );
 }
 

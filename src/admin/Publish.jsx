@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Download, Upload, X } from 'lucide-react';
-import { listVersions, loadVersion, publish } from './github';
+import { listVersions, loadVersion, publish, publishLocal } from './github';
 import { findWarnings, summarizeChanges } from './review';
 import { mediaUsage, isVideo } from './media';
 import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
@@ -13,6 +13,9 @@ const DEFAULT_REPO = { owner: 'abidsaif697-sketch', repo: 'Portfolio-Website', b
 function readRepo() {
   try { return { ...DEFAULT_REPO, ...JSON.parse(localStorage.getItem(REPO_KEY)) }; } catch { return DEFAULT_REPO; }
 }
+
+// The dev server on this computer can publish without a token.
+const IS_LOCAL = import.meta.env.DEV && ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
 const readToken = () => localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY) || '';
 
@@ -107,6 +110,16 @@ export function PublishDialog({ state, onPublished, onClose }) {
 
   const submit = async e => {
     e.preventDefault();
+    if (IS_LOCAL) {
+      setStatus({ busy: true, step: 'Publishing from this computer…', error: '', result: null });
+      try {
+        setStatus({ busy: false, step: '', error: '', result: await publishLocal(state, BASE) });
+        onPublished();
+      } catch (error) {
+        setStatus({ busy: false, step: '', error: error.message, result: null });
+      }
+      return;
+    }
     localStorage.setItem(REPO_KEY, JSON.stringify(repo));
     localStorage.removeItem(TOKEN_KEY);
     sessionStorage.removeItem(TOKEN_KEY);
@@ -129,6 +142,8 @@ export function PublishDialog({ state, onPublished, onClose }) {
       <form className="modal-box" onSubmit={submit}>
         <header><h3>Publish to your website</h3><button type="button" className="icon" aria-label="Close" disabled={status.busy} onClick={onClose}><X size={16} /></button></header>
         <Review state={state} />
+        {IS_LOCAL && <p className="ok">No token needed: this computer publishes with its own GitHub sign-in.</p>}
+        {!IS_LOCAL && (<>
         {['owner', 'repo', 'branch'].map(key => (
           <div className="field" key={key}><label htmlFor={`gh-${key}`}>{key}</label>
             <input id={`gh-${key}`} required value={repo[key]} onChange={e => setRepo({ ...repo, [key]: e.target.value.trim() })} /></div>
@@ -144,8 +159,9 @@ export function PublishDialog({ state, onPublished, onClose }) {
           <label className="row hint"><input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} /> Remember token on this computer</label>
           <p className="hint">Create a fine-grained token at github.com/settings/tokens for this repository only, with “Contents: Read and write”. It is sent only to api.github.com. Publishing replaces the live content with this draft.</p>
         </>)}
+        </>)}
         {status.error && <p className="error" role="alert">{status.error}</p>}
-        {status.result && <p className="ok" role="status">Published ({status.result.uploads} new files). The site updates after GitHub finishes deploying. <a href={status.result.url} target="_blank" rel="noreferrer">View commit</a></p>}
+        {status.result && <p className="ok" role="status">{status.result.unchanged ? 'Nothing new to publish.' : `Published (${status.result.uploads} new files). The site updates after GitHub finishes deploying.`}{status.result.url && <> <a href={status.result.url} target="_blank" rel="noreferrer">View commit</a></>}</p>}
         <button className="btn primary" disabled={status.busy}>{status.busy ? status.step : 'Publish now'}</button>
       </form>
     </div>

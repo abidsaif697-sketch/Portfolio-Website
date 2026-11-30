@@ -23,6 +23,11 @@ const PAGES = [
   ['seo', 'SEO', Search], ['health', 'Health', Activity], ['settings', 'History', Settings],
 ];
 
+// Which part of the site the preview scrolls to for each page.
+const SECTION_OF = {
+  profile: 'top', hero: 'top', projects: 'work', experience: 'experience', services: 'services', reviews: 'testimonials', contact: 'contact',
+};
+
 export default function AdminApp() {
   const [history, dispatch] = useReducer(historyReducer, PUBLISHED_STATE, initHistory);
   const [ready, setReady] = useState(false);
@@ -136,7 +141,7 @@ export default function AdminApp() {
             {['profile', 'hero', 'contact', 'text'].includes(page) && <FormEditor key={page} name={page} {...props} />}
             {page === 'hero' && <HeroMediaEditor {...props} />}
             {page === 'projects' && <ProjectsPage key={target.jump} start={target.index} {...props} />}
-            {['experience', 'services', 'reviews'].includes(page) && <ListEditor key={`${page}-${target.jump}`} name={page} start={target.index ?? 0} {...props} />}
+            {['experience', 'services', 'reviews'].includes(page) && <ListEditor key={`${page}-${target.jump}`} name={page} start={target.index} {...props} />}
             {page === 'media' && <MediaPage {...props} />}
             {page === 'design' && (<>
               <StyleGallery {...props} />
@@ -150,7 +155,7 @@ export default function AdminApp() {
               <BackupCard state={state} edit={edit} onDiscard={discard} />
             </>)}
           </main>
-          {showPreview && <Preview state={state} />}
+          {showPreview && <Preview state={state} section={SECTION_OF[page]} />}
         </div>
       </div>
 

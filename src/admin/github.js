@@ -46,6 +46,19 @@ export async function extractUploads(state) {
   };
 }
 
+/** On localhost the dev server commits with this computer's git sign-in. */
+export async function publishLocal(draft, base) {
+  const { state, files } = await extractUploads(toAssets(draft, base));
+  const res = await fetch(`${base}__publish`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Local-Publish': '1' },
+    body: JSON.stringify({ content: state, files }),
+  });
+  const reply = await res.json().catch(() => ({ error: 'The local server did not answer. Restart it and try again.' }));
+  if (!res.ok || reply.error) throw new Error(reply.error || 'Publishing failed.');
+  return reply;
+}
+
 export async function publish(settings, draft, base, onStep) {
   const api = client(settings);
   const branch = settings.branch.split('/').map(encodeURIComponent).join('/');
