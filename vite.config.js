@@ -7,5 +7,7 @@ export default defineConfig({
   server: {
     port: 5173,
     open: true,
+    // .zingle holds ~65k files; watching it freezes the dev server
+    watch: { ignored: ['**/.zingle/**'] },
   },
 })

@@ -1,12 +1,11 @@
-import { useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { LanguageProvider } from './context/LanguageContext';
 import { AdminProvider } from './context/AdminContext';
 import { useLanguage } from './hooks/useLanguage';
 import { useLocale } from './hooks/useLocale';
 import { useBreakpoint } from './hooks/useBreakpoint';
-import AdminLogin from './components/admin/AdminLogin';
-import AdminPanel from './components/admin/AdminPanel';
+import { useAdmin } from './hooks/useAdmin';
 import SmoothScroll from './components/SmoothScroll';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
@@ -17,7 +16,12 @@ import ServicesSection from './components/ServicesSection';
 import TestimonialsSection from './components/TestimonialsSection';
 import ContactSection from './components/ContactSection';
 import Cursor from './components/Cursor';
-import Preloader from './components/Preloader';
+
+const AdminApp = lazy(() => import('./admin/AdminApp'));
+const SECTIONS = {
+  work: WorkSection, experience: ExperienceSection, about: AboutSection,
+  services: ServicesSection, testimonials: TestimonialsSection, contact: ContactSection,
+};
 
 /* ── Footer ─────────────────────────────────────────── */
 function Footer() {
@@ -27,6 +31,8 @@ function Footer() {
   const pages = lang === 'ar'
     ? [{ l: 'أعمالي', h: '#work' }, { l: 'خبراتي', h: '#experience' }, { l: 'عني', h: '#about' }, { l: 'خدماتي', h: '#services' }, { l: 'التقييمات', h: '#testimonials' }, { l: 'تواصل', h: '#contact' }]
     : [{ l: 'Work', h: '#work' }, { l: 'Experience', h: '#experience' }, { l: 'About', h: '#about' }, { l: 'Services', h: '#services' }, { l: 'Reviews', h: '#testimonials' }, { l: 'Contact', h: '#contact' }];
+  const { sections } = useAdmin();
+  const hidden = sections.filter(x => !x.visible).map(x => `#${x.id}`);
   const socials = [
     { label: 'Behance',  href: content.contact.behance },
     { label: 'LinkedIn', href: content.contact.linkedin },
@@ -41,13 +47,13 @@ function Footer() {
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '26px', letterSpacing: '-0.04em', color: 'var(--text-light)', marginBottom: '6px' }}>{content.nav.name}</div>
           <div style={{ fontFamily: 'var(--font-body)', fontSize: '12px', fontWeight: 500, letterSpacing: '0.1em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '18px' }}>{content.nav.subtitle}</div>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.75, color: 'var(--text-muted)', maxWidth: '280px', marginBottom: '20px' }}>
-            Certified UI/UX designer based in {content.contact.location}. {content.contact.availability}.
+            {content.text.footerBlurb} {content.contact.location}. {content.contact.availability}.
           </p>
           <a href={`mailto:${content.contact.email}`} style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--accent)', letterSpacing: '0.02em' }}>{content.contact.email}</a>
         </div>
         <div>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '20px' }}>{lang === 'ar' ? 'روابط' : 'Navigation'}</p>
-          {pages.map(({ l, h }) => (<a key={l} href={h} style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.target.style.color = 'var(--text-light)'} onMouseLeave={e => e.target.style.color = 'var(--text-muted)'}>{l}</a>))}
+          {pages.filter(({ h }) => !hidden.includes(h)).map(({ l, h }) => (<a key={l} href={h} style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.target.style.color = 'var(--text-light)'} onMouseLeave={e => e.target.style.color = 'var(--text-muted)'}>{l}</a>))}
         </div>
         <div>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '20px' }}>Connect</p>
@@ -72,13 +78,16 @@ function Footer() {
 function PortfolioApp() {
   const { lang } = useLanguage();
   const content = useLocale();
+  const { sections, seo } = useAdmin();
+  const title = (lang === 'en' && seo.title) || `${content.nav.name} | ${content.nav.subtitle}`;
+  const description = (lang === 'en' && seo.description) || content.hero.bio;
 
   return (
     <>
       <Helmet>
         <html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} />
-        <title>{content.nav.name} | {content.nav.subtitle}</title>
-        <meta name="description" content={content.hero.bio} />
+        <title>{title}</title>
+        <meta name="description" content={description} />
         <meta name="theme-color" content="#080808" />
       </Helmet>
       <SmoothScroll>
@@ -86,30 +95,39 @@ function PortfolioApp() {
         <Navigation />
         <main style={{ position: 'relative', zIndex: 1 }}>
           <Hero />
-          <WorkSection />
-          <ExperienceSection />
-          <AboutSection />
-          <ServicesSection />
-          <TestimonialsSection />
-          <ContactSection />
+          {sections.filter(x => x.visible).map(({ id }) => {
+            const Section = SECTIONS[id];
+            return <Section key={id} />;
+          })}
           <Footer />
         </main>
-        {/* Admin UI */}
-        <AdminLogin />
-        <AdminPanel />
       </SmoothScroll>
     </>
   );
 }
 
 /* ── Root ─────────────────────────────────────────────── */
+const isAdminRoute = () => window.location.hash === '#admin';
+
 export default function App() {
-  const [loading, setLoading] = useState(false); // Disabled preloader to fix slow load time
+  const [admin] = useState(isAdminRoute);
+
+  useEffect(() => {
+    // Entering or leaving the editor reloads, so each side starts clean.
+    const onHash = () => { if (isAdminRoute() !== admin) window.location.reload(); };
+    const onKey = e => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') window.location.hash = 'admin';
+    };
+    window.addEventListener('hashchange', onHash);
+    window.addEventListener('keydown', onKey);
+    return () => { window.removeEventListener('hashchange', onHash); window.removeEventListener('keydown', onKey); };
+  }, [admin]);
+
+  if (admin) return <Suspense fallback={null}><AdminApp /></Suspense>;
 
   return (
     <LanguageProvider>
       <AdminProvider>
-        {loading && <Preloader onComplete={() => setLoading(false)} />}
         <PortfolioApp />
       </AdminProvider>
     </LanguageProvider>

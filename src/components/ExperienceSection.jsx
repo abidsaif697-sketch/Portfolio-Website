@@ -1,10 +1,17 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { useLocale } from '../hooks/useLocale';
-import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
+import Rich from './Rich';
+
+// Data stores accent as a literal hex matching one of the three theme accents.
+// Route text usage through the CSS variable so it stays theme-aware, since the
+// literal hex values were only ever tuned for dark-mode contrast.
+const ACCENT_VAR = { '#c9a96e': 'var(--accent)', '#6e9e8f': 'var(--accent-2)', '#d4826a': 'var(--accent-3)' };
+const accentText = hex => ACCENT_VAR[hex] || hex;
 
 function TimelineCard({ job, index, jobsCount }) {
+  const labels = useLocale().text;
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-5% 0px' });
   const [expanded, setExpanded] = useState(index === 0);
@@ -49,7 +56,7 @@ function TimelineCard({ job, index, jobsCount }) {
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px', flexWrap: 'wrap' }}>
               <span style={{
                 fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700,
-                letterSpacing: '0.15em', color: job.accent, textTransform: 'uppercase',
+                letterSpacing: '0.15em', color: accentText(job.accent), textTransform: 'uppercase',
                 background: job.accent + '18', border: `1px solid ${job.accent}44`,
                 padding: '4px 12px', borderRadius: '100px',
               }}>{job.period}</span>
@@ -87,18 +94,18 @@ function TimelineCard({ job, index, jobsCount }) {
           <div style={{ padding: isMobile ? '0 20px 24px' : '0 32px 32px', borderTop: '1px solid var(--border)', paddingTop: '24px' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '15px', lineHeight: 1.8, color: 'var(--text-muted)', marginBottom: '24px' }}>{job.desc}</p>
             <div style={{ marginBottom: '24px' }}>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: job.accent, textTransform: 'uppercase', marginBottom: '14px' }}>Key Highlights</p>
+              <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: accentText(job.accent), textTransform: 'uppercase', marginBottom: '14px' }}>{labels.highlightsTitle}</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 {job.highlights.map((h, i) => (
                   <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
-                    <span style={{ color: job.accent, flexShrink: 0, marginTop: '2px' }}>✦</span>
+                    <span style={{ color: accentText(job.accent), flexShrink: 0, marginTop: '2px' }}>✦</span>
                     <span style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.65, color: 'rgba(var(--text-rgb),0.75)' }}>{h}</span>
                   </div>
                 ))}
               </div>
             </div>
             <div>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: job.accent, textTransform: 'uppercase', marginBottom: '12px' }}>Tools Used</p>
+              <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: accentText(job.accent), textTransform: 'uppercase', marginBottom: '12px' }}>{labels.toolsTitle}</p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                 {job.tools.map(t => <span key={t} className="chip">{t}</span>)}
               </div>
@@ -116,7 +123,7 @@ export default function ExperienceSection() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const yParallax = useTransform(scrollYProgress, [0, 1], ['20%', '-20%']);
   const content = useLocale();
-  const { lang } = useLanguage();
+  const t = content.text;
   const { isMobile, isTablet } = useBreakpoint();
   const jobs = content.experience;
 
@@ -143,15 +150,13 @@ export default function ExperienceSection() {
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
           style={{ marginBottom: '72px' }}
         >
-          <p className="section-label">{lang === 'ar' ? '— الخبرات المهنية' : '— Work Experience'}</p>
+          <p className="section-label">{t.experienceLabel}</p>
           <h2 style={{
             fontFamily: 'var(--font-display)', fontWeight: 900,
             fontSize: isMobile ? 'clamp(36px, 10vw, 60px)' : 'clamp(42px, 6vw, 84px)',
             lineHeight: 1.0, letterSpacing: '-0.04em', color: 'var(--text-light)',
           }}>
-            {lang === 'ar'
-              ? (<>٨ سنوات من<br /><span style={{ color: 'var(--accent)' }}>قيادة التصميم.</span></>)
-              : (<>8 years of<br /><span style={{ color: 'var(--accent)' }}>leading design.</span></>)}
+            <Rich text={t.experienceHeading} mark={{ color: 'var(--accent)' }} />
           </h2>
         </motion.div>
 

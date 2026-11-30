@@ -20,9 +20,9 @@ export default function Hero() {
   const opacity    = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
 
   const heroMedia = {
-    type: 'video', src: '/gorilla_video.mp4',
+    type: 'image', src: `${import.meta.env.BASE_URL}hero.jpg`,
     scale: 1, posX: 50, posY: 50,
-    brightness: 100, contrast: 100, blur: 0, overlayStrength: 52,
+    brightness: 125, contrast: 100, blur: 0, overlayStrength: 28,
     ...(content.hero.media || {}),
   };
 
@@ -108,7 +108,7 @@ export default function Hero() {
           style={{
             display: 'flex', flexWrap: 'wrap', gap: '8px',
             marginBottom: isMobile ? '24px' : '36px',
-            maxWidth: isMobile ? '100%' : '700px',
+            maxWidth: isMobile ? '100%' : 'min(700px, 34vw)',
           }}
         >
           {content.hero.roles.map((r, i) => (
@@ -135,8 +135,9 @@ export default function Hero() {
             fontFamily: 'var(--font-body)',
             fontSize: isMobile ? '14px' : '16px',
             lineHeight: 1.78,
-            color: 'rgba(var(--text-rgb),0.58)',
-            maxWidth: isMobile ? '100%' : '480px',
+            color: 'rgba(var(--text-rgb),0.9)',
+            textShadow: '0 1px 8px rgba(var(--bg-dark-rgb),0.9)',
+            maxWidth: isMobile ? '100%' : 'min(480px, 34vw)',
             marginBottom: isMobile ? '36px' : '52px',
           }}
         />
@@ -150,7 +151,7 @@ export default function Hero() {
         >
           <Magnetic scale={isMobile ? 1 : 1.1}>
             <motion.a href="#work"
-              whileHover={{ scale: 1.05, background: '#b8975a' }}
+              whileHover={{ scale: 1.05, background: 'var(--accent)' }}
               whileTap={{ scale: 0.97 }}
               style={{
                 background: 'var(--accent)', color: '#080808',
@@ -208,7 +209,7 @@ export default function Hero() {
             position: 'absolute', right: isTablet ? '24px' : '60px', bottom: '60px', zIndex: 3,
             width: isTablet ? '90px' : '112px', height: isTablet ? '90px' : '112px',
             borderRadius: '50%',
-            border: '1px solid rgba(201,169,110,0.4)',
+            border: '1px solid color-mix(in srgb, var(--accent) 40%, transparent)',
             display: 'flex', flexDirection: 'column',
             alignItems: 'center', justifyContent: 'center', gap: '2px',
           }}

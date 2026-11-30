@@ -4,9 +4,12 @@ import { useLocale } from '../hooks/useLocale';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import ProjectModal from './ProjectModal';
+import Rich from './Rich';
+import { visibleProjects } from '../data/siteModel';
 
 /* ─── SLIDE CARD ─────────────────────────────────── */
 function SlideCard({ slide, isActive, onClick, onViewProject }) {
+  const viewLabel = useLocale().text.viewProject;
   const { lang } = useLanguage();
   const { isMobile } = useBreakpoint();
   const cardRef = useRef(null);
@@ -100,7 +103,7 @@ function SlideCard({ slide, isActive, onClick, onViewProject }) {
                   color: slide.accent, letterSpacing: '0.02em', cursor: 'pointer',
                   borderBottom: `1px solid ${slide.accent}44`, paddingBottom: '2px',
                 }}
-              >{lang === 'ar' ? 'عرض المشروع' : 'View Project'} <span style={{ fontSize: '16px' }}>{lang === 'ar' ? '←' : '→'}</span></div>
+              >{viewLabel} <span style={{ fontSize: '16px' }}>{lang === 'ar' ? '←' : '→'}</span></div>
             </motion.div>
           )}
         </div>
@@ -245,9 +248,10 @@ export default function WorkSection() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-5% 0px' });
   const content = useLocale();
+  const t = content.text;
   const { lang } = useLanguage();
   const { isMobile, isTablet } = useBreakpoint();
-  const slides = content.projects;
+  const slides = visibleProjects(content.projects);
   const [modalProject, setModalProject] = useState(null);
 
   const sidePad = isMobile ? '20px' : isTablet ? '40px' : '80px';
@@ -268,26 +272,22 @@ export default function WorkSection() {
         }}
       >
         <div>
-          <p className="section-label">{lang === 'ar' ? '— أعمال مختارة' : '— Selected Work'}</p>
+          <p className="section-label">{t.workLabel}</p>
           <h2 style={{
             fontFamily: 'var(--font-display)', fontSize: 'clamp(38px, 6vw, 88px)',
             fontWeight: 900, lineHeight: 1.0, color: 'var(--text-light)', letterSpacing: '-0.03em',
           }}>
-            {lang === 'ar' ? (
-              <>مشاريع تحدد<br /><span style={{ color: 'var(--bg-dark)', textShadow: '-1px -1px 0 var(--text-light), 1px -1px 0 var(--text-light), -1px 1px 0 var(--text-light), 1px 1px 0 var(--text-light)' }}>معايير</span>{' '}العمل.</>
-            ) : (
-              <>Projects that<br /><span style={{ WebkitTextStroke: '1.5px var(--text-light)', color: 'transparent' }}>define</span>{' '}the work.</>
-            )}
+            <Rich text={t.workHeading} mark={{ WebkitTextStroke: '1.5px var(--text-light)', color: 'transparent' }} />
           </h2>
         </div>
 
         {!isMobile && (
           <div style={{ paddingBottom: '8px', textAlign: 'right' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', color: 'var(--text-muted)', lineHeight: 1.7, maxWidth: '280px', marginBottom: '20px' }}>
-              {lang === 'ar' ? 'مجموعة مختارة تشمل العلامات التجارية، الرقمية، التحرير، الموشن جرافيك، والتغليف.' : 'A curated selection spanning branding, digital, editorial, motion, and packaging.'}
+              {t.workIntro}
             </p>
             <a href="#" style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 600, color: 'var(--accent)', letterSpacing: '0.04em', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              {lang === 'ar' ? 'جميع المشاريع ←' : 'All projects →'}
+              {t.workAll} {lang === 'ar' ? '←' : '→'}
             </a>
           </div>
         )}
@@ -300,7 +300,7 @@ export default function WorkSection() {
       <div style={{ padding: `0 ${sidePad}` }}>
         <div style={{ marginTop: isMobile ? '60px' : '100px', marginBottom: '32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <h3 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '22px' : '28px', fontWeight: 800, color: 'var(--text-light)', letterSpacing: '-0.02em' }}>
-            {lang === 'ar' ? 'جميع المشاريع' : 'All Projects'}
+            {t.workAll}
           </h3>
           <span style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)' }}>
             {slides.length} {lang === 'ar' ? 'مشاريع' : 'projects'}

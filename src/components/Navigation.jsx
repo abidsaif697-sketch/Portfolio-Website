@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
 import { Sun, Moon, Volume2, VolumeX } from 'lucide-react';
 import { useLocale } from '../hooks/useLocale';
+import { useAdmin } from '../hooks/useAdmin';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Magnetic from './Magnetic';
@@ -45,9 +46,14 @@ export default function Navigation() {
 
   const toggleTheme = () => setTheme(t => t === 'dark' ? 'light' : 'dark');
 
-  const links = lang === 'ar'
-    ? [{ label: 'أعمالي', href: '#work' }, { label: 'خبراتي', href: '#experience' }, { label: 'عني', href: '#about' }, { label: 'تواصل', href: '#contact' }]
-    : [{ label: 'Work', href: '#work' }, { label: 'Experience', href: '#experience' }, { label: 'About', href: '#about' }, { label: 'Contact', href: '#contact' }];
+  const { sections } = useAdmin();
+  const hidden = sections.filter(x => !x.visible).map(x => `#${x.id}`);
+  const t = content.text;
+  const allLinks = [
+    { label: t.navWork, href: '#work' }, { label: t.navExperience, href: '#experience' },
+    { label: t.navAbout, href: '#about' }, { label: t.navContact, href: '#contact' },
+  ];
+  const links = allLinks.filter(({ href }) => !hidden.includes(href));
 
   const navBg       = scrolled ? (theme === 'light' ? 'rgba(var(--text-rgb),0.96)' : 'rgba(var(--bg-dark-rgb),0.96)') : 'transparent';
   const borderColor = scrolled ? 'var(--border-h)' : 'transparent';
@@ -89,7 +95,7 @@ export default function Navigation() {
         {/* Desktop: Available pill (center) */}
         {!isSmall && content.nav.available && (
           <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.7 }}
-            style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.32)', padding: '8px 18px 8px 8px', borderRadius: '100px', whiteSpace: 'nowrap' }}>
+            style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'color-mix(in srgb, var(--accent) 12%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 32%, transparent)', padding: '8px 18px 8px 8px', borderRadius: '100px', whiteSpace: 'nowrap' }}>
             <div style={{ width: '26px', height: '26px', borderRadius: '50%', background: 'var(--accent)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '12px', fontWeight: 900, color: '#080808' }}>A</div>
             <span style={{ fontFamily: 'var(--font-body)', fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', color: 'var(--accent)', textTransform: 'uppercase' }}>{content.nav.availableText}</span>
           </motion.div>
@@ -123,7 +129,7 @@ export default function Navigation() {
                 <motion.button onClick={toggleTheme}
                   aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
                   whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-                  style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
+                  style={{ display: 'flex', background: 'color-mix(in srgb, var(--accent) 8%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 25%, transparent)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
                 >
                   {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
                 </motion.button>
@@ -132,13 +138,13 @@ export default function Navigation() {
               <Magnetic scale={1.05}>
                 <motion.button onClick={() => setLang(lang === 'en' ? 'ar' : 'en')}
                   whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-                  style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '100px', padding: 0, cursor: 'pointer', overflow: 'hidden' }}
+                  style={{ display: 'flex', background: 'color-mix(in srgb, var(--accent) 8%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 25%, transparent)', borderRadius: '100px', padding: 0, cursor: 'pointer', overflow: 'hidden' }}
                 >
                   {['en', 'ar'].map((l) => (
                     <span key={l} style={{
                       padding: '6px 13px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700,
                       background: lang === l ? 'var(--accent)' : 'transparent',
-                      color: lang === l ? '#080808' : 'rgba(201,169,110,0.6)',
+                      color: lang === l ? '#080808' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
                       transition: 'all 0.25s ease', letterSpacing: '0.04em',
                     }}>{l.toUpperCase()}</span>
                   ))}
@@ -148,9 +154,9 @@ export default function Navigation() {
 
             <Magnetic scale={1.05}>
               <motion.a href={`mailto:${content.contact?.email || 'abidsayf67@gmail.com'}`}
-                whileHover={{ scale: 1.05, background: '#b8975a' }} whileTap={{ scale: 0.97 }}
+                whileHover={{ scale: 1.05, background: 'var(--accent)' }} whileTap={{ scale: 0.97 }}
                 style={{ background: 'var(--accent)', color: '#080808', padding: '12px 28px', fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 800, cursor: 'pointer', borderRadius: '100px', transition: 'all 0.3s ease', display: 'inline-block', marginLeft: '8px', whiteSpace: 'nowrap', textDecoration: 'none' }}
-              >{lang === 'ar' ? 'وظفني' : 'Hire Me'}</motion.a>
+              >{t.hireMe}</motion.a>
             </Magnetic>
           </div>
         )}
@@ -162,7 +168,7 @@ export default function Navigation() {
             <motion.button onClick={toggleTheme}
               aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
               whileTap={{ scale: 0.95 }}
-              style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
+              style={{ display: 'flex', background: 'color-mix(in srgb, var(--accent) 8%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 25%, transparent)', borderRadius: '50%', width: '44px', height: '44px', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: 'var(--accent)' }}
             >
               {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
             </motion.button>
@@ -170,13 +176,13 @@ export default function Navigation() {
             {/* Lang toggle */}
             <motion.button onClick={() => setLang(lang === 'en' ? 'ar' : 'en')}
               whileTap={{ scale: 0.95 }}
-              style={{ display: 'flex', background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)', borderRadius: '100px', padding: 0, cursor: 'pointer', overflow: 'hidden' }}
+              style={{ display: 'flex', background: 'color-mix(in srgb, var(--accent) 8%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 25%, transparent)', borderRadius: '100px', padding: 0, cursor: 'pointer', overflow: 'hidden' }}
             >
               {['en', 'ar'].map((l) => (
                 <span key={l} style={{
                   padding: '6px 11px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700,
                   background: lang === l ? 'var(--accent)' : 'transparent',
-                  color: lang === l ? '#080808' : 'rgba(201,169,110,0.6)',
+                  color: lang === l ? '#080808' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
                   transition: 'all 0.25s ease',
                 }}>{l.toUpperCase()}</span>
               ))}
@@ -189,7 +195,7 @@ export default function Navigation() {
               style={{
                 display: 'flex', flexDirection: 'column', justifyContent: 'center',
                 alignItems: 'center', gap: '5px',
-                background: 'rgba(201,169,110,0.08)', border: '1px solid rgba(201,169,110,0.25)',
+                background: 'color-mix(in srgb, var(--accent) 8%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 25%, transparent)',
                 borderRadius: '10px', width: '44px', height: '44px',
                 cursor: 'pointer', padding: '10px',
               }}
@@ -282,7 +288,7 @@ export default function Navigation() {
                 }}
                 onClick={() => setMenuOpen(false)}
               >
-                {lang === 'ar' ? 'وظفني ✦' : 'Hire Me ✦'}
+                {t.hireMe} ✦
               </a>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>

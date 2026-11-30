@@ -42,6 +42,8 @@ html.light {
   --border:     rgba(var(--text-rgb),0.14);
   --border-h:   rgba(var(--text-rgb),0.28);
   --accent:     #9c7a3f;        /* deepened gold -- #b8975a only hit ~2.9:1 against white, this is ~4:1 */
+  --accent-2:   #4f7a6d;        /* deepened sage -- dark-mode #6e9e8f only hit ~3:1 against white, this is ~4.8:1 */
+  --accent-3:   #a85a42;        /* deepened terracotta -- dark-mode #d4826a only hit ~2.9:1 against white, this is ~5:1 */
 }
 
 /* ─── Theme specific visibility ─────────────────── */
@@ -99,7 +101,7 @@ html.lenis { height: auto; }
 }
 .cursor-ring {
   width: 36px; height: 36px; border-radius: 50%;
-  border: 1px solid rgba(201,169,110,0.5);
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
   position: fixed; top: 0; left: 0;
   pointer-events: none; z-index: 9998;
   transform: translate(-50%, -50%);

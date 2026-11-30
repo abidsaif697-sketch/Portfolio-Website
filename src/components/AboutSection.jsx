@@ -1,55 +1,13 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import { GraduationCap, Wrench, Award } from 'lucide-react';
-import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
+import Rich from './Rich';
+import { useLocale } from '../hooks/useLocale';
+import { parseRows } from '../data/siteModel';
 
 const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.1 } } };
 const fadeUp  = { hidden: { y: 40, opacity: 0 }, visible: { y: 0, opacity: 1, transition: { duration: 0.8, ease: [0.16,1,0.3,1] } } };
-
-const statsEn = [
-  { value: '8+',  label: 'Years of Experience' },
-  { value: '5',   label: 'Companies Led' },
-  { value: '100+', label: 'Projects Delivered' },
-  { value: '4',   label: 'Certifications' },
-];
-const statsAr = [
-  { value: '8+',  label: 'سنوات الخبرة' },
-  { value: '5',   label: 'شركات قادها' },
-  { value: '100+', label: 'مشروع مُنجز' },
-  { value: '4',   label: 'شهادات مهنية' },
-];
-
-const disciplinesEn = [
-  'UI/UX Design', 'Product Design', 'Creative Direction',
-  'Branding & Identity', 'UX Research', 'Motion Graphics',
-  'Social Media Marketing', 'Product Management', 'Design Systems',
-];
-const disciplinesAr = [
-  'تصميم UI/UX', 'تصميم المنتجات', 'الإدارة الإبداعية',
-  'هوية العلامة التجارية', 'بحث تجربة المستخدم', 'موشن جرافيك',
-  'التسويق الرقمي', 'إدارة المنتج', 'أنظمة التصميم',
-];
-
-const tools = [
-  { name: 'Figma', icon: '🎨' }, { name: 'Adobe XD', icon: '🖌️' },
-  { name: 'Photoshop', icon: '🖼️' }, { name: 'Illustrator', icon: '✏️' },
-  { name: 'InDesign', icon: '📰' }, { name: 'After Effects', icon: '🎬' },
-  { name: 'Adobe Firefly', icon: '🔥' },
-];
-
-const certsEn = [
-  { title: 'Specialization in UI/UX Designing', org: 'California Institute of Arts, USA', year: '2023' },
-  { title: 'Principles of UX/UI Design', org: 'Meta', year: '2023' },
-  { title: 'Agile with Atlassian Jira', org: 'Atlassian', year: '2023' },
-  { title: 'Software Processes & Agile Practices', org: 'Atlassian', year: '2023' },
-];
-const certsAr = [
-  { title: 'تخصص في تصميم UI/UX', org: 'معهد كاليفورنيا للفنون، الولايات المتحدة', year: '2023' },
-  { title: 'مبادئ تصميم UX/UI', org: 'ميتا', year: '2023' },
-  { title: 'أجايل مع Atlassian Jira', org: 'أتلاسيان', year: '2023' },
-  { title: 'عمليات البرمجيات وممارسات أجايل', org: 'أتلاسيان', year: '2023' },
-];
 
 export default function AboutSection() {
   const ref = useRef(null);
@@ -57,11 +15,12 @@ export default function AboutSection() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const yParallax = useTransform(scrollYProgress, [0, 1], ['-15%', '15%']);
 
-  const { lang } = useLanguage();
   const { isMobile, isTablet } = useBreakpoint();
-  const stats = lang === 'ar' ? statsAr : statsEn;
-  const disciplines = lang === 'ar' ? disciplinesAr : disciplinesEn;
-  const certs = lang === 'ar' ? certsAr : certsEn;
+  const t = useLocale().text;
+  const stats = parseRows(t.stats, ['value', 'label']);
+  const disciplines = t.disciplines;
+  const tools = parseRows(t.software, ['icon', 'name']);
+  const certs = parseRows(t.certs, ['year', 'title', 'org']);
 
   const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
 
@@ -92,7 +51,7 @@ export default function AboutSection() {
         animate={inView ? 'visible' : 'hidden'}
         style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1 }}
       >
-        <motion.p variants={fadeUp} className="section-label">{lang === 'ar' ? '— عني' : '— About Me'}</motion.p>
+        <motion.p variants={fadeUp} className="section-label">{t.aboutLabel}</motion.p>
 
         {/* Two-column top → single column on mobile */}
         <div style={{
@@ -106,28 +65,18 @@ export default function AboutSection() {
             fontSize: isMobile ? 'clamp(32px, 9vw, 52px)' : 'clamp(36px, 4.5vw, 68px)',
             lineHeight: 1.05, letterSpacing: '-0.035em', color: 'var(--text-light)',
           }}>
-            {lang === 'ar'
-              ? (<>تحويل الأفكار إلى<br /><span style={{ color: 'var(--bg-mid)', textShadow: '-1px -1px 0 var(--text-light), 1px -1px 0 var(--text-light), -1px 1px 0 var(--text-light), 1px 1px 0 var(--text-light)' }}>تجارب</span><br />تترك أثراً.</>)
-              : (<>Turning ideas into<br /><span style={{ WebkitTextStroke: '1.5px var(--text-light)', color: 'transparent' }}>experiences</span><br />that connect.</>)}
+            <Rich text={t.aboutHeading} outlineFill="var(--bg-mid)" mark={{ WebkitTextStroke: '1.5px var(--text-light)', color: 'transparent' }} />
           </motion.h2>
 
           <motion.div variants={fadeUp} style={{ paddingTop: '6px' }}>
-            {lang === 'ar' ? (
-              <>
-                <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '24px' }}>أنا <strong style={{ color: 'var(--text-light)', fontWeight: 600 }}>عابد سيف</strong>، مصمم UI/UX معتمد من <strong style={{ color: 'var(--accent)', fontWeight: 600 }}>معهد كاليفورنيا للفنون، الولايات المتحدة</strong>. بخبرة تتجاوز 8 سنوات في تصميم واجهات مستخدم بديهية تقدم تجارب سلسة.</p>
-                <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '36px' }}>من تطبيقات الجوال إلى استراتيجيات العلامة التجارية الكاملة، أبقى على اطلاع بأحدث اتجاهات التصميم — ومقيم حالياً في <strong style={{ color: 'var(--text-light)', fontWeight: 500 }}>الدوحة، قطر</strong>.</p>
-              </>
-            ) : (
-              <>
-                <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '24px' }}>I'm <strong style={{ color: 'var(--text-light)', fontWeight: 600 }}>Abid Saif</strong>, a certified UI/UX designer with a specialization from the <strong style={{ color: 'var(--accent)', fontWeight: 600 }}>California Institute of Arts, USA</strong>. With 8+ years of experience, I create intuitive interfaces that deliver seamless user experiences.</p>
-                <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '36px' }}>From mobile apps to full brand strategies, I stay updated with the latest design trends — currently based in <strong style={{ color: 'var(--text-light)', fontWeight: 500 }}>Doha, Qatar</strong>.</p>
-              </>
-            )}
+            <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '24px' }}><Rich text={t.aboutFirst} as="strong" mark={{ color: 'var(--text-light)', fontWeight: 600 }} /></p>
+            <p style={{ fontFamily: 'var(--font-body)', fontSize: isMobile ? '15px' : '17px', lineHeight: 1.85, color: 'var(--text-muted)', marginBottom: '36px' }}><Rich text={t.aboutSecond} as="strong" mark={{ color: 'var(--text-light)', fontWeight: 600 }} /></p>
+            
 
-            <div style={{ padding: '20px 24px', borderRadius: '10px', border: '1px solid var(--border)', background: 'rgba(201,169,110,0.06)', marginBottom: '28px' }}>
-              <p style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '8px' }}><GraduationCap size={14} /> {lang === 'ar' ? 'التعليم' : 'Education'}</p>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '15px', fontWeight: 700, color: 'var(--text-light)', marginBottom: '4px' }}>{lang === 'ar' ? 'بكالوريوس في علوم الحاسب' : "Bachelor's in Computer Science"}</p>
-              <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)' }}>{lang === 'ar' ? 'جامعة هزارة مانسهرا · يوليو 2014 – يناير 2018' : 'Hazara University Mansehra · July 2014 – January 2018'}</p>
+            <div style={{ padding: '20px 24px', borderRadius: '10px', border: '1px solid var(--border)', background: 'color-mix(in srgb, var(--accent) 6%, transparent)', marginBottom: '28px' }}>
+              <p style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '8px' }}><GraduationCap size={14} /> {t.educationTitle}</p>
+              <p style={{ fontFamily: 'var(--font-display)', fontSize: '15px', fontWeight: 700, color: 'var(--text-light)', marginBottom: '4px' }}>{t.degree}</p>
+              <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)' }}>{t.school}</p>
             </div>
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
@@ -159,7 +108,7 @@ export default function AboutSection() {
 
         {/* Tools */}
         <motion.div variants={fadeUp}>
-          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Wrench size={14} /> {lang === 'ar' ? 'الأدوات والبرامج' : 'Tools & Software'}</p>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Wrench size={14} /> {t.softwareTitle}</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '72px' }}>
             {tools.map(({ name, icon }) => (
               <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
@@ -173,10 +122,10 @@ export default function AboutSection() {
 
         {/* Certifications */}
         <motion.div variants={fadeUp}>
-          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Award size={14} /> {lang === 'ar' ? 'الشهادات المهنية' : 'Certifications'}</p>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Award size={14} /> {t.certsTitle}</p>
           <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(2, 1fr)', gap: '16px' }}>
             {certs.map((c, i) => (
-              <motion.div key={i} whileHover={{ borderColor: 'rgba(201,169,110,0.4)' }}
+              <motion.div key={i} whileHover={{ borderColor: 'color-mix(in srgb, var(--accent) 40%, transparent)' }}
                 style={{ padding: '24px 28px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', transition: 'border-color 0.3s ease' }}>
                 <div style={{ fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.15em', color: 'var(--accent)', marginBottom: '10px' }}>{c.year}</div>
                 <div style={{ fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 700, color: 'var(--text-light)', marginBottom: '6px', lineHeight: 1.3 }}>{c.title}</div>

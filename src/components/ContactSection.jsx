@@ -1,8 +1,9 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { useLocale } from '../hooks/useLocale';
-import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
+import Rich from './Rich';
+import { deliver } from '../data/delivery';
 
 const companies = [
   'Kulud Pharmacy', 'Atlantis Tech', 'Khuld Builders', 'RAMC Events', 'Halfur Tech',
@@ -13,11 +14,24 @@ export default function ContactSection() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-5% 0px' });
   const [form, setForm] = useState({ name: '', email: '', project: '', message: '' });
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState('idle');
+  const [trap, setTrap] = useState('');
   const content = useLocale();
-  const { lang } = useLanguage();
   const { isMobile, isTablet } = useBreakpoint();
   const c = content.contact;
+  const t = content.text;
+
+  const submit = async e => {
+    e.preventDefault();
+    // Bots fill every field, including the hidden one.
+    if (trap || status === 'sending') return;
+    setStatus('sending');
+    try {
+      setStatus(await deliver(c, form, url => { window.location.href = url; }));
+    } catch {
+      setStatus('failed');
+    }
+  };
 
   const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
 
@@ -65,7 +79,7 @@ export default function ContactSection() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="section-label">{lang === 'ar' ? '— تواصل معي' : '— Get In Touch'}</p>
+          <p className="section-label">{t.contactLabel}</p>
 
           {/* 2-col on desktop, 1-col on mobile/tablet */}
           <div style={{
@@ -83,20 +97,18 @@ export default function ContactSection() {
                 lineHeight: 0.95, letterSpacing: '-0.04em', color: 'var(--text-light)',
                 marginBottom: '36px',
               }}>
-                {lang === 'ar'
-                  ? (<>هل لديك<br /><span style={{ color: 'var(--accent)' }}>مشروع</span><br />في الذهن؟</>)
-                  : (<>Have a<br /><span style={{ color: 'var(--accent)' }}>project</span><br />in mind?</>)}
-              </h2>
+                <Rich text={t.contactHeading} mark={{ color: 'var(--accent)' }} />
+          </h2>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '16px', lineHeight: 1.8, color: 'var(--text-muted)', marginBottom: '48px', maxWidth: '380px' }}>
                 {c.subtext}
               </p>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '40px' }}>
                 {[
-                  { label: lang === 'ar' ? 'بريد إلكتروني' : 'Email',     value: c.email,            href: `mailto:${c.email}` },
-                  { label: lang === 'ar' ? 'هاتف'     : 'Phone',           value: c.phone,            href: `tel:${c.phone?.replace(/\s/g, '')}` },
-                  { label: lang === 'ar' ? 'معرض الأعمال' : 'Portfolio',   value: 'behance.net/asaif', href: c.behance },
-                  { label: lang === 'ar' ? 'الموقع'   : 'Based in',        value: c.location,         href: null },
+                  { label: t.emailLabel,     value: c.email,            href: `mailto:${c.email}` },
+                  { label: t.phoneLabel,           value: c.phone,            href: `tel:${c.phone?.replace(/\s/g, '')}` },
+                  { label: t.portfolioLabel,   value: 'behance.net/asaif', href: c.behance },
+                  { label: t.locationLabel,        value: c.location,         href: null },
                 ].map(({ label, value, href }) => (
                   <div key={label} style={{ display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
                     <span style={{
@@ -143,23 +155,23 @@ export default function ContactSection() {
 
             {/* Right: Form */}
             <div>
-              {sent ? (
+              {status === 'sent' || status === 'mailto' ? (
                 <motion.div
                   initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
                   style={{ border: '1px solid var(--accent)', borderRadius: '12px', padding: isMobile ? '48px 28px' : '64px 48px', textAlign: 'center' }}
                 >
                   <div style={{ fontSize: '40px', marginBottom: '20px' }}>✦</div>
-                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '28px', letterSpacing: '-0.03em', color: 'var(--text-light)', marginBottom: '12px' }}>Message sent!</h3>
-                  <p style={{ fontFamily: 'var(--font-body)', fontSize: '15px', color: 'var(--text-muted)' }}>Abid will get back to you within 24 hours.</p>
+                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '28px', letterSpacing: '-0.03em', color: 'var(--text-light)', marginBottom: '12px' }}>{status === 'sent' ? t.formSentTitle : t.formOpenedTitle}</h3>
+                  <p style={{ fontFamily: 'var(--font-body)', fontSize: '15px', color: 'var(--text-muted)' }}>{status === 'sent' ? t.formSentText : t.formOpenedText}</p>
                 </motion.div>
               ) : (
-                <form onSubmit={e => { e.preventDefault(); setSent(true); }}
+                <form onSubmit={submit}
                   style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}
                 >
                   {[
-                    { key: 'name',    label: lang === 'ar' ? 'الاسم' : 'Your Name',    type: 'text',  placeholder: lang === 'ar' ? 'الاسم الكامل' : 'Full name' },
-                    { key: 'email',   label: lang === 'ar' ? 'بريد إلكتروني' : 'Email', type: 'email', placeholder: 'your@email.com' },
-                    { key: 'project', label: lang === 'ar' ? 'نوع المشروع' : 'Project Type', type: 'text', placeholder: lang === 'ar' ? 'مثال: UI/UX، هوية بصرية...' : 'e.g. UI/UX Design, Branding, Campaign…' },
+                    { key: 'name',    label: t.formName,    type: 'text',  placeholder: t.formNameHint },
+                    { key: 'email',   label: t.emailLabel, type: 'email', placeholder: 'your@email.com' },
+                    { key: 'project', label: t.formProject, type: 'text', placeholder: t.formProjectHint },
                   ].map(({ key, label, type, placeholder }) => (
                     <div key={key} style={{ marginBottom: '8px' }}>
                       <label style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.18em', color: 'var(--accent)', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>{label}</label>
@@ -175,10 +187,10 @@ export default function ContactSection() {
 
                   <div style={{ marginTop: '8px' }}>
                     <label style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.18em', color: 'var(--accent)', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>
-                      {lang === 'ar' ? 'رسالتك' : 'Message'}
+                      {t.formMessage}
                     </label>
                     <textarea required
-                      placeholder={lang === 'ar' ? 'أخبرني عن مشروعك والجدول الزمني…' : 'Tell me about your project, timeline, and budget…'}
+                      placeholder={t.formMessageHint}
                       rows={4} value={form.message}
                       onChange={e => setForm({ ...form, message: e.target.value })}
                       style={{ ...inputStyle, resize: 'none', lineHeight: 1.7 }}
@@ -187,8 +199,17 @@ export default function ContactSection() {
                     />
                   </div>
 
-                  <motion.button type="submit"
-                    whileHover={{ scale: 1.03, background: '#b8975a' }}
+                  <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" value={trap}
+                    onChange={e => setTrap(e.target.value)} style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px' }} />
+
+                  {status === 'failed' && (
+                    <p role="alert" style={{ marginTop: '16px', fontFamily: 'var(--font-body)', fontSize: '14px', color: 'var(--text-light)' }}>
+                      {t.formFailed} <a href={`mailto:${c.email}`} style={{ color: 'var(--accent)' }}>{c.email}</a>
+                    </p>
+                  )}
+
+                  <motion.button type="submit" disabled={status === 'sending'}
+                    whileHover={{ scale: 1.03, background: 'var(--accent)' }}
                     whileTap={{ scale: 0.97 }}
                     style={{
                       marginTop: '36px',
@@ -200,7 +221,7 @@ export default function ContactSection() {
                       transition: 'background 0.3s ease',
                       textAlign: 'center',
                     }}
-                  >{lang === 'ar' ? 'إرسال الرسالة ←' : 'Send Message →'}</motion.button>
+                  >{status === 'sending' ? t.formSending : t.formSend}</motion.button>
                 </form>
               )}
             </div>

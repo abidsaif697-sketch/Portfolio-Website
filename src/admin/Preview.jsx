@@ -1,0 +1,58 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Monitor, Moon, RotateCw, Smartphone, Sun, Tablet } from 'lucide-react';
+import { BASE } from '../data/siteState';
+
+const DEVICES = { desktop: [1440, Monitor, 900], tablet: [820, Tablet, 1180], mobile: [390, Smartphone, 844] };
+
+export default function Preview({ state }) {
+  const frame = useRef(null);
+  const stage = useRef(null);
+  const [device, setDevice] = useState('desktop');
+  const [lang, setLang] = useState('en');
+  const [light, setLight] = useState(false);
+  const [size, setSize] = useState({ width: 800, height: 600 });
+  const [version, setVersion] = useState(0);
+
+  const send = useCallback(() => {
+    frame.current?.contentWindow?.postMessage({ type: 'preview-state', state, lang, light }, window.location.origin);
+  }, [state, lang, light]);
+
+  useEffect(() => { const t = setTimeout(send, 250); return () => clearTimeout(t); }, [send]);
+
+  useEffect(() => {
+    const onReady = e => {
+      if (e.source === frame.current?.contentWindow && e.origin === window.location.origin && e.data?.type === 'preview-ready') send();
+    };
+    window.addEventListener('message', onReady);
+    return () => window.removeEventListener('message', onReady);
+  }, [send]);
+
+  useEffect(() => {
+    const observer = new ResizeObserver(([entry]) => setSize({ width: entry.contentRect.width, height: entry.contentRect.height }));
+    observer.observe(stage.current);
+    return () => observer.disconnect();
+  }, []);
+
+  const [width, , height] = DEVICES[device];
+  const scale = Math.min(1, size.width / width, size.height / height) || 1;
+
+  return (
+    <div className="preview">
+      <div className="toolbar">
+        {Object.entries(DEVICES).map(([key, [, Icon]]) => (
+          <button key={key} className={`icon${device === key ? ' on' : ''}`} aria-label={`${key} preview`} aria-pressed={device === key} onClick={() => setDevice(key)}><Icon size={16} /></button>
+        ))}
+        <button className="btn ghost" aria-label="Switch preview language" onClick={() => setLang(lang === 'en' ? 'ar' : 'en')}>{lang === 'en' ? 'EN' : 'AR'}</button>
+        <button className="icon" aria-label="Switch preview theme" onClick={() => setLight(!light)}>{light ? <Sun size={16} /> : <Moon size={16} />}</button>
+        <button className="icon" aria-label="Reload preview" onClick={() => setVersion(v => v + 1)}><RotateCw size={15} /></button>
+        <span className="hint">{width} × {height}</span>
+      </div>
+      <div className="stage" ref={stage}>
+        <div style={{ width: width * scale, height: height * scale, margin: '0 auto', overflow: 'hidden' }}>
+          <iframe key={version} ref={frame} title="Site preview" src={`${BASE}?preview=1`}
+            style={{ width, height, transform: `scale(${scale})`, transformOrigin: '0 0', border: 0 }} />
+        </div>
+      </div>
+    </div>
+  );
+}

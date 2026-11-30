@@ -3,7 +3,7 @@ const BASE = import.meta.env.BASE_URL;
 export const DEFAULT_CONTENT = {
   nav: { name: 'Abid Saif', subtitle: 'UI/UX · Creative Director', availableText: 'Available for Work', available: true },
   hero: {
-    media: { type: 'video', src: `${BASE}gorilla_video.mp4` },
+    media: { type: 'image', src: `${BASE}hero.jpg` },
     bio: 'Certified UI/UX Designer from the California Institute of Arts with 8+ years of experience crafting intuitive interfaces and award-winning brand experiences.',
     roles: ['UI/UX Designer', 'Product Designer', 'Creative Director', 'UX Researcher', 'Design Specialist'],
     ctaPrimary: 'View My Work', ctaSecondary: 'Behance Portfolio →',
@@ -54,7 +54,7 @@ export const DEFAULT_CONTENT = {
 export const DEFAULT_CONTENT_AR = {
   nav: { name: 'عابد سيف', subtitle: 'مصمم UI/UX · مدير إبداعي', availableText: 'متاح للعمل', available: true },
   hero: {
-    media: { type: 'video', src: `${BASE}gorilla_video.mp4` },
+    media: { type: 'image', src: `${BASE}hero.jpg` },
     bio: 'مصمم UI/UX معتمد من معهد كاليفورنيا للفنون مع أكثر من 8 سنوات من الخبرة في تصميم واجهات مستخدم بديهية وتجارب علامات تجارية حائزة على جوائز.',
     roles: ['مصمم UI/UX', 'مصمم منتجات', 'مدير إبداعي', 'باحث تجربة المستخدم', 'متخصص تصميم'],
     ctaPrimary: 'عرض أعمالي', ctaSecondary: '← معرض بيهانس',

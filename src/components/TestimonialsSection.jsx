@@ -2,8 +2,10 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
+import Rich from './Rich';
+import { useLocale } from '../hooks/useLocale';
 
-import { REVIEWS_EN, REVIEWS_AR } from '../data/reviews';
+import { useAdmin } from '../hooks/useAdmin';
 
 /* ── Google Stars ─────────────────────────────────────────────── */
 function Stars({ count = 5 }) {
@@ -52,7 +54,7 @@ function ReviewCard({ review, cardWidth = 360 }) {
       flexShrink: 0,
     }}
       onMouseEnter={e => {
-        e.currentTarget.style.borderColor = 'rgba(201,169,110,0.35)';
+        e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--accent) 35%, transparent)';
         e.currentTarget.style.transform = 'translateY(-4px)';
       }}
       onMouseLeave={e => {
@@ -119,7 +121,7 @@ function ReviewCard({ review, cardWidth = 360 }) {
       <div style={{
         position: 'absolute', top: '22px', right: '58px',
         fontFamily: 'var(--font-serif)', fontSize: '72px',
-        color: 'rgba(201,169,110,0.06)',
+        color: 'color-mix(in srgb, var(--accent) 6%, transparent)',
         lineHeight: 1, pointerEvents: 'none', userSelect: 'none',
       }}>"</div>
     </div>
@@ -161,7 +163,8 @@ function MarqueeTrack({ reviews, direction = 1, speed = 35, cardWidth = 360 }) {
 }
 
 /* ── Summary Bar (Google rating badge) ──────────────────────── */
-function RatingSummary({ lang }) {
+function RatingSummary() {
+  const summary = useLocale().text.reviewsSummary;
   return (
     <div style={{
       display: 'inline-flex', alignItems: 'center', gap: '20px',
@@ -184,7 +187,7 @@ function RatingSummary({ lang }) {
           fontFamily: 'var(--font-body)', fontSize: '11px',
           color: 'var(--text-muted)',
         }}>
-          {lang === 'ar' ? 'مبني على 58 تقييمات Google' : 'Based on 58 Google reviews'}
+          {summary}
         </span>
       </div>
     </div>
@@ -198,7 +201,9 @@ export default function TestimonialsSection() {
   const { lang } = useLanguage();
   const { isMobile, isTablet } = useBreakpoint();
 
-  const reviews = lang === 'ar' ? REVIEWS_AR : REVIEWS_EN;
+  const allReviews = useAdmin().reviews;
+  const t = useLocale().text;
+  const reviews = lang === 'ar' ? allReviews.ar : allReviews.en;
   const mid = Math.ceil(reviews.length / 2);
   const row1 = reviews.slice(0, mid);
   const row2 = reviews.slice(mid);
@@ -238,7 +243,7 @@ export default function TestimonialsSection() {
           <div style={{ display: 'flex', alignItems: isMobile ? 'flex-start' : 'flex-end', justifyContent: 'space-between', flexDirection: isMobile ? 'column' : 'row', flexWrap: 'wrap', gap: '32px' }}>
             <div>
               <p className="section-label">
-                {lang === 'ar' ? '— ماذا يقول العملاء' : '— Client Reviews'}
+                {t.reviewsLabel}
               </p>
               <h2 style={{
                 fontFamily: 'var(--font-display)', fontWeight: 900,
@@ -246,17 +251,7 @@ export default function TestimonialsSection() {
                 lineHeight: 1.0, letterSpacing: '-0.04em',
                 color: 'var(--text-light)',
               }}>
-                {lang === 'ar' ? (
-                  <>
-                    الثقة تُبنى<br />
-                    بـ<span style={{ color: 'var(--accent)' }}>النتائج.</span>
-                  </>
-                ) : (
-                  <>
-                    Trust built<br />
-                    through <span style={{ color: 'var(--accent)' }}>results.</span>
-                  </>
-                )}
+                <Rich text={t.reviewsHeading} mark={{ color: 'var(--accent)' }} />
               </h2>
             </div>
             <motion.div
@@ -264,7 +259,7 @@ export default function TestimonialsSection() {
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             >
-              <RatingSummary lang={lang} />
+              <RatingSummary />
             </motion.div>
           </div>
         </motion.div>

@@ -1,8 +1,14 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import { useLocale } from '../hooks/useLocale';
-import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
+import Rich from './Rich';
+
+// Data stores accent as a literal hex matching one of the three theme accents.
+// Route text usage through the CSS variable so it stays theme-aware, since the
+// literal hex values were only ever tuned for dark-mode contrast.
+const ACCENT_VAR = { '#c9a96e': 'var(--accent)', '#6e9e8f': 'var(--accent-2)', '#d4826a': 'var(--accent-3)' };
+const accentText = hex => ACCENT_VAR[hex] || hex;
 
 function ServiceRow({ service, index }) {
   const ref = useRef(null);
@@ -31,7 +37,7 @@ function ServiceRow({ service, index }) {
         style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: '1px', background: service.accent, transformOrigin: 'left', transition: 'transform 0.5s var(--ease-expo)' }}
       />
 
-      <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '13px', color: service.accent, paddingTop: '6px', letterSpacing: '0.04em' }}>{service.number}</span>
+      <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '13px', color: accentText(service.accent), paddingTop: '6px', letterSpacing: '0.04em' }}>{service.number}</span>
 
       <div>
         <motion.h3
@@ -54,7 +60,7 @@ function ServiceRow({ service, index }) {
         <motion.span
           variants={{ hovered: { x: 6, opacity: 1 } }}
           initial={{ x: 0, opacity: 0.25 }}
-          style={{ fontSize: '22px', color: service.accent, paddingTop: '6px', transition: 'all 0.4s var(--ease-out)' }}
+          style={{ fontSize: '22px', color: accentText(service.accent), paddingTop: '6px', transition: 'all 0.4s var(--ease-out)' }}
         >↗</motion.span>
       )}
     </motion.div>
@@ -67,7 +73,7 @@ export default function ServicesSection() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const yParallax = useTransform(scrollYProgress, [0, 1], ['-20%', '20%']);
   const content = useLocale();
-  const { lang } = useLanguage();
+  const t = content.text;
   const { isMobile, isTablet } = useBreakpoint();
   const services = content.services;
 
@@ -90,16 +96,14 @@ export default function ServicesSection() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="section-label">{lang === 'ar' ? '— ما أقدمه' : '— What I Do'}</p>
+          <p className="section-label">{t.servicesLabel}</p>
           <h2 style={{
             fontFamily: 'var(--font-display)', fontWeight: 900,
             fontSize: isMobile ? 'clamp(36px, 10vw, 60px)' : 'clamp(42px, 6vw, 86px)',
             lineHeight: 1.0, letterSpacing: '-0.04em', color: 'var(--text-light)',
             marginBottom: isMobile ? '48px' : '80px',
           }}>
-            {lang === 'ar'
-              ? (<>حيث تلتقي الاستراتيجية<br />بـ<span style={{ color: 'var(--accent)' }}>الحرفية.</span></>)
-              : (<>Where strategy<br />meets <span style={{ color: 'var(--accent)' }}>craft.</span></>)}
+            <Rich text={t.servicesHeading} mark={{ color: 'var(--accent)' }} />
           </h2>
         </motion.div>
 
