@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useReducer, useState } from 'react';
-import { Briefcase, ExternalLink, Activity, Command, Eye, FolderOpen, Replace, Image, Layers, Mail, MessageSquare, Palette, Redo2, Rocket, Search, Settings, Type, Undo2, User, Wrench } from 'lucide-react';
+import { Briefcase, ExternalLink, Activity, Command, Eye, FolderOpen, Replace, Image, Layers, LogOut, Mail, MessageSquare, Palette, Redo2, Rocket, Search, Settings, Type, Undo2, User, Wrench } from 'lucide-react';
 import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
 import { mapStrings, validateState } from '../data/siteModel';
 import { clearDraft, loadDraft, saveDraft } from './storage';
@@ -12,6 +12,7 @@ import HealthPage from './HealthPage';
 import StyleBuilder from './StyleBuilder';
 import { FindReplace, Palette as CommandPalette } from './Commands';
 import StyleGallery from './StyleGallery';
+import { signOut } from './auth';
 import './admin.css';
 
 const PAGES = [
@@ -110,6 +111,7 @@ export default function AdminApp() {
             <Icon size={16} /><span>{label}</span>
           </button>
         ))}
+        <button aria-label="Log out" onClick={() => { signOut(); window.location.reload(); }}><LogOut size={16} /><span>Log out</span></button>
         <a href={BASE} aria-label="View site"><ExternalLink size={16} /><span>View site</span></a>
       </nav>
 

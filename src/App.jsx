@@ -6,6 +6,7 @@ import { useLanguage } from './hooks/useLanguage';
 import { useLocale } from './hooks/useLocale';
 import { useBreakpoint } from './hooks/useBreakpoint';
 import { useAdmin } from './hooks/useAdmin';
+import { Lock } from 'lucide-react';
 import SmoothScroll from './components/SmoothScroll';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
@@ -17,7 +18,7 @@ import TestimonialsSection from './components/TestimonialsSection';
 import ContactSection from './components/ContactSection';
 import Cursor from './components/Cursor';
 
-const AdminApp = lazy(() => import('./admin/AdminApp'));
+const AdminApp = lazy(() => import('./admin/Login'));
 const SECTIONS = {
   work: WorkSection, experience: ExperienceSection, about: AboutSection,
   services: ServicesSection, testimonials: TestimonialsSection, contact: ContactSection,
@@ -101,6 +102,13 @@ function PortfolioApp() {
           })}
           <Footer />
         </main>
+        {window.parent === window && (
+          <a href="#admin" aria-label="Admin login" title="Admin login" style={{
+            position: 'fixed', bottom: '32px', left: '32px', zIndex: 8000, width: '44px', height: '44px', borderRadius: '50%',
+            display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(var(--bg-dark-rgb),0.6)',
+            border: '1px solid var(--border-h)', color: 'var(--text-light)', backdropFilter: 'blur(8px)',
+          }}><Lock size={16} /></a>
+        )}
       </SmoothScroll>
     </>
   );
