@@ -93,8 +93,17 @@ export function HistoryCard({ edit }) {
 export function PublishDialog({ state, onPublished, onClose }) {
   const [repo, setRepo] = useState(readRepo);
   const [token, setToken] = useState(readToken);
-  const [remember, setRemember] = useState(() => !!localStorage.getItem(TOKEN_KEY));
+  // On by default, unless a token was deliberately kept for this tab only.
+  const [remember, setRemember] = useState(() => !sessionStorage.getItem(TOKEN_KEY));
+  const [stored, setStored] = useState(() => !!readToken());
   const [status, setStatus] = useState({ busy: false, step: '', error: '', result: null });
+
+  const forget = () => {
+    localStorage.removeItem(TOKEN_KEY);
+    sessionStorage.removeItem(TOKEN_KEY);
+    setToken('');
+    setStored(false);
+  };
 
   const submit = async e => {
     e.preventDefault();
@@ -106,8 +115,11 @@ export function PublishDialog({ state, onPublished, onClose }) {
     try {
       const result = await publish({ ...repo, token: token.trim() }, state, BASE, step => setStatus(s => ({ ...s, step })));
       setStatus({ busy: false, step: '', error: '', result });
+      setStored(true);
       onPublished();
     } catch (error) {
+      // A rejected token is useless, so forget it and ask again.
+      if (error.status === 401) forget();
       setStatus({ busy: false, step: '', error: error.message, result: null });
     }
   };
@@ -121,10 +133,17 @@ export function PublishDialog({ state, onPublished, onClose }) {
           <div className="field" key={key}><label htmlFor={`gh-${key}`}>{key}</label>
             <input id={`gh-${key}`} required value={repo[key]} onChange={e => setRepo({ ...repo, [key]: e.target.value.trim() })} /></div>
         ))}
-        <div className="field"><label htmlFor="gh-token">GitHub token</label>
-          <input id="gh-token" type="password" required autoComplete="off" value={token} onChange={e => setToken(e.target.value)} /></div>
-        <label className="row hint"><input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} /> Remember token on this computer</label>
-        <p className="hint">Create a fine-grained token at github.com/settings/tokens for this repository only, with “Contents: Read and write”. It is sent only to api.github.com. Publishing replaces the live content with this draft.</p>
+        {stored ? (
+          <div className="row">
+            <span className="ok">GitHub token saved in this browser.</span>
+            <button type="button" className="btn ghost" disabled={status.busy} onClick={forget}>Forget or change</button>
+          </div>
+        ) : (<>
+          <div className="field"><label htmlFor="gh-token">GitHub token</label>
+            <input id="gh-token" type="password" required autoComplete="off" value={token} onChange={e => setToken(e.target.value)} /></div>
+          <label className="row hint"><input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} /> Remember token on this computer</label>
+          <p className="hint">Create a fine-grained token at github.com/settings/tokens for this repository only, with “Contents: Read and write”. It is sent only to api.github.com. Publishing replaces the live content with this draft.</p>
+        </>)}
         {status.error && <p className="error" role="alert">{status.error}</p>}
         {status.result && <p className="ok" role="status">Published ({status.result.uploads} new files). The site updates after GitHub finishes deploying. <a href={status.result.url} target="_blank" rel="noreferrer">View commit</a></p>}
         <button className="btn primary" disabled={status.busy}>{status.busy ? status.step : 'Publish now'}</button>
