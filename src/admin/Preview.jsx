@@ -9,7 +9,8 @@ export default function Preview({ state, section, onPick }) {
   const stage = useRef(null);
   const [device, setDevice] = useState('desktop');
   const [lang, setLang] = useState('en');
-  const [light, setLight] = useState(false);
+  const [light, setLight] = useState(null); // null follows the style
+  const isLight = light ?? state.theme.mode === 'light';
   const [size, setSize] = useState({ width: 800, height: 600 });
   const [version, setVersion] = useState(0);
   const [editing, setEditing] = useState(false);
@@ -67,7 +68,7 @@ export default function Preview({ state, section, onPick }) {
           <button key={key} className={`icon${device === key ? ' on' : ''}`} aria-label={`${key} preview`} aria-pressed={device === key} onClick={() => setDevice(key)}><Icon size={16} /></button>
         ))}
         <button className="btn ghost" aria-label="Switch preview language" onClick={() => setLang(lang === 'en' ? 'ar' : 'en')}>{lang === 'en' ? 'EN' : 'AR'}</button>
-        <button className="icon" aria-label="Switch preview theme" onClick={() => setLight(!light)}>{light ? <Sun size={16} /> : <Moon size={16} />}</button>
+        <button className="icon" aria-label="Switch preview theme" onClick={() => setLight(!isLight)}>{isLight ? <Sun size={16} /> : <Moon size={16} />}</button>
         <button className="icon" aria-label="Reload preview" onClick={() => setVersion(v => v + 1)}><RotateCw size={15} /></button>
         <span className="hint">{width} × {height}</span>
       </div>

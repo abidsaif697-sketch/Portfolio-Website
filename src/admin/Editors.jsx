@@ -1,6 +1,6 @@
 import { Fragment, useState } from 'react';
 import { ArrowDown, ArrowLeft, ArrowUp, ChevronLeft, ChevronRight, Copy, Eye, EyeOff, GripVertical, Plus, Search, Trash2 } from 'lucide-react';
-import { Field, ImageInput, Slider } from './fields';
+import { Field } from './fields';
 import { FORMS, LISTS } from './schema';
 import { addItem, duplicateItem, getList, moveItem, removeItem, removeMany, setItemField } from './listOps';
 import { move, setIn } from '../data/siteModel';
@@ -21,39 +21,6 @@ export function FormEditor({ name, state, edit }) {
             )} />
         </Fragment>
       ))}
-    </section>
-  );
-}
-
-const HERO_SLIDERS = [
-  ['brightness', 'Brightness', 20, 180, 1, '%'], ['contrast', 'Contrast', 50, 200, 1, '%'], ['overlayStrength', 'Dark overlay', 0, 90, 1, '%'],
-  ['blur', 'Blur', 0, 20, 1, 'px'], ['scale', 'Zoom', 1, 2.5, 0.05, '×'], ['posX', 'Focus left ↔ right', 0, 100, 1, '%'], ['posY', 'Focus top ↕ bottom', 0, 100, 1, '%'],
-];
-// Matches the fallbacks in components/Hero.jsx.
-const HERO_DEFAULTS = { scale: 1, posX: 50, posY: 50, brightness: 125, contrast: 100, blur: 0, overlayStrength: 28 };
-
-export function HeroMediaEditor({ state, edit, library }) {
-  const media = { ...HERO_DEFAULTS, ...state.en.hero.media };
-  const set = (patch, key) => edit(s => ['en', 'ar'].reduce(
-    (n, l) => setIn(n, [l, 'hero', 'media'], { ...HERO_DEFAULTS, ...s.en.hero.media, ...patch }), s), key);
-  return (
-    <section className="card">
-      <h3>Background</h3>
-      <div className="pair">
-        <div>
-          <p className="hint">Image or video</p>
-          <ImageInput value={media.src} library={library} label="Upload media" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"
-            onChange={src => set({ src, type: /^data:video|\.(mp4|webm)$/i.test(src) ? 'video' : 'image' })} />
-        </div>
-        <div>
-          <p className="hint">Optional image for light theme</p>
-          <ImageInput value={media.lightSrc || ''} library={library} onChange={lightSrc => set({ lightSrc })} />
-        </div>
-      </div>
-      {HERO_SLIDERS.map(([key, label, min, max, step, unit]) => (
-        <Slider key={key} label={label} min={min} max={max} step={step} unit={unit} value={media[key]} onChange={v => set({ [key]: v }, `media.${key}`)} />
-      ))}
-      <button className="btn ghost" onClick={() => set(HERO_DEFAULTS)}>Reset adjustments</button>
     </section>
   );
 }
@@ -156,23 +123,6 @@ export function DesignEditor({ state, edit }) {
           </li>
         ))}
       </ul>
-    </section>
-  );
-}
-
-export function SeoEditor({ state, edit }) {
-  const title = state.seo.title || `${state.en.nav.name} | ${state.en.nav.subtitle}`;
-  const description = state.seo.description || state.en.hero.bio;
-  const set = (key, value) => edit(s => setIn(s, ['seo', key], value), `seo.${key}`);
-  return (
-    <section className="card">
-      <h3>Search and browser tab</h3>
-      <p className="hint">Applies to the English page. Leave blank to use your name and bio.</p>
-      <div className="field"><label htmlFor="seo-title">Page title<small>{title.length}/60</small></label>
-        <input id="seo-title" value={state.seo.title} placeholder={title} onChange={e => set('title', e.target.value)} /></div>
-      <div className="field"><label htmlFor="seo-desc">Description<small>{description.length}/160</small></label>
-        <textarea id="seo-desc" rows={3} value={state.seo.description} placeholder={description} onChange={e => set('description', e.target.value)} /></div>
-      <div className="serp"><b>{title}</b><p>{description.slice(0, 160)}{description.length > 160 ? '…' : ''}</p></div>
     </section>
   );
 }

@@ -123,11 +123,14 @@ export function GalleryInput({ value = [], onChange, library, cover, onCover }) 
 function TagsInput({ id, value = [], onChange, dir }) {
   const [text, setText] = useState('');
   const add = () => { if (text.trim()) { onChange([...value, text.trim()]); setText(''); } };
+  const dragged = useRef(null);
   return (
     <div dir={dir}>
       <div className="chips">
         {value.map((tag, i) => (
-          <span key={`${tag}-${i}`} className="chip-a">{tag}
+          <span key={`${tag}-${i}`} className="chip-a" draggable
+            onDragStart={() => { dragged.current = i; }} onDragEnd={() => { dragged.current = null; }} onDragOver={e => e.preventDefault()}
+            onDrop={e => { e.preventDefault(); if (dragged.current !== null) onChange(move(value, dragged.current, i)); }}>{tag}
             <button type="button" aria-label={`Remove ${tag}`} onClick={() => onChange(value.filter((_, j) => j !== i))}><X size={11} /></button>
           </span>
         ))}

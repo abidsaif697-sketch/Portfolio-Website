@@ -1,0 +1,109 @@
+import { useState } from 'react';
+import { ImageInput, Field, Slider } from './fields';
+import { FORMS } from './schema';
+import { setIn } from '../data/siteModel';
+
+// Matches the fallbacks in components/Hero.jsx.
+const DEFAULTS = { scale: 1, posX: 50, posY: 50, brightness: 125, contrast: 100, blur: 0, overlayStrength: 28 };
+const LOOKS = [
+  ['Original', DEFAULTS],
+  ['Bright', { brightness: 150, contrast: 105, blur: 0, overlayStrength: 12 }],
+  ['Cinematic', { brightness: 110, contrast: 125, blur: 0, overlayStrength: 40 }],
+  ['Moody', { brightness: 85, contrast: 115, blur: 0, overlayStrength: 55 }],
+  ['Soft focus', { brightness: 115, contrast: 95, blur: 3, overlayStrength: 35 }],
+];
+const SLIDERS = [
+  ['brightness', 'Brightness', 20, 180, 1, '%'], ['contrast', 'Contrast', 50, 200, 1, '%'], ['overlayStrength', 'Dark overlay', 0, 90, 1, '%'],
+  ['blur', 'Blur', 0, 20, 1, 'px'], ['scale', 'Zoom', 1, 2.5, 0.05, '×'],
+];
+const TEXT_KEYS = ['bio', 'roles', 'location', 'yearsExp'];
+const LINK_KEYS = ['ctaPrimary', 'ctaSecondary', 'behanceUrl'];
+const TABS = [['photo', 'Photo'], ['text', 'Text'], ['links', 'Buttons']];
+
+const clamp = value => Math.round(Math.min(100, Math.max(0, value)));
+const filterFor = m => `brightness(${m.brightness}%) contrast(${m.contrast}%) blur(${m.blur}px)`;
+
+/** Click or drag on the picture to choose what stays in view when it is cropped. */
+function FocalPoint({ media, onChange }) {
+  const pick = e => {
+    const box = e.currentTarget.getBoundingClientRect();
+    onChange({ posX: clamp(((e.clientX - box.left) / box.width) * 100), posY: clamp(((e.clientY - box.top) / box.height) * 100) });
+  };
+  const nudge = e => {
+    const step = { ArrowLeft: [-5, 0], ArrowRight: [5, 0], ArrowUp: [0, -5], ArrowDown: [0, 5] }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    onChange({ posX: clamp(media.posX + step[0]), posY: clamp(media.posY + step[1]) });
+  };
+  return (
+    <div className="focal" role="application" tabIndex={0} aria-label={`Focus point ${media.posX}% across, ${media.posY}% down. Use arrow keys to move.`}
+      onPointerDown={e => { e.currentTarget.setPointerCapture(e.pointerId); pick(e); }}
+      onPointerMove={e => { if (e.buttons === 1) pick(e); }} onKeyDown={nudge}>
+      {media.type === 'video'
+        ? <video src={media.src} muted loop autoPlay playsInline style={{ filter: filterFor(media) }} />
+        : <img src={media.src} alt="Hero background" draggable={false} style={{ filter: filterFor(media) }} />}
+      <i className="shade" style={{ opacity: media.overlayStrength / 100 }} />
+      <i className="dot" style={{ left: `${media.posX}%`, top: `${media.posY}%` }} />
+    </div>
+  );
+}
+
+export default function HeroPage({ state, edit, library }) {
+  const [tab, setTab] = useState('photo');
+  const media = { ...DEFAULTS, ...state.en.hero.media };
+  const set = (patch, key) => edit(s => ['en', 'ar'].reduce(
+    (next, lang) => setIn(next, [lang, 'hero', 'media'], { ...DEFAULTS, ...s.en.hero.media, ...patch }), s), key);
+  const upload = src => set({ src, type: /^data:video|\.(mp4|webm)$/i.test(src) ? 'video' : 'image' });
+  const isActive = look => Object.entries(look).every(([key, value]) => media[key] === value);
+
+  const rows = keys => FORMS.hero.fields.filter(f => keys.includes(f.key)).map(field => (
+    <Field key={field.key} field={field} en={state.en.hero[field.key]} ar={state.ar.hero[field.key]}
+      onChange={(lang, value) => edit(
+        s => (field.shared ? ['en', 'ar'] : [lang]).reduce((next, l) => setIn(next, [l, 'hero', field.key], value), s),
+        `hero.${field.key}.${lang}`,
+      )} />
+  ));
+
+  return (
+    <section className="card">
+      <div className="tabs" role="tablist">
+        {TABS.map(([key, label]) => <button key={key} role="tab" aria-selected={tab === key} className={tab === key ? 'on' : ''} onClick={() => setTab(key)}>{label}</button>)}
+      </div>
+
+      {tab === 'photo' && (<>
+        {media.src && (<>
+          <p className="hint">Drag on the picture to keep your face in view on every screen size.</p>
+          <FocalPoint media={media} onChange={patch => set(patch, 'media.focus')} />
+          <p className="hint">One-click looks</p>
+          <div className="looks">
+            {LOOKS.map(([name, look]) => (
+              <button key={name} className={isActive(look) ? 'on' : ''} aria-pressed={isActive(look)} onClick={() => set(look)}>
+                {media.type !== 'video' && <img src={media.src} alt="" style={{ filter: filterFor({ ...media, ...look }) }} />}
+                <span>{name}</span>
+              </button>
+            ))}
+          </div>
+          {SLIDERS.map(([key, label, min, max, step, unit]) => (
+            <Slider key={key} label={label} min={min} max={max} step={step} unit={unit} value={media[key]} onChange={v => set({ [key]: v }, `media.${key}`)} />
+          ))}
+        </>)}
+        <div className="pair">
+          <div>
+            <p className="hint">Replace image or video</p>
+            <ImageInput value="" library={library} label="Upload media" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" onChange={upload} />
+          </div>
+          <div>
+            <p className="hint">Different image for light theme (optional)</p>
+            <ImageInput value={media.lightSrc || ''} library={library} onChange={lightSrc => set({ lightSrc })} />
+          </div>
+        </div>
+      </>)}
+
+      {tab !== 'photo' && (<>
+        <div className="pair-head"><span>English</span><span>العربية</span></div>
+        {rows(tab === 'text' ? TEXT_KEYS : LINK_KEYS)}
+        {tab === 'text' && <p className="hint">Drag the role chips to change their order. The first one is highlighted.</p>}
+      </>)}
+    </section>
+  );
+}

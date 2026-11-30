@@ -214,7 +214,7 @@ export default function ContactSection() {
                     style={{
                       marginTop: '36px',
                       alignSelf: isMobile ? 'stretch' : 'flex-start',
-                      background: 'var(--accent)', color: '#080808',
+                      background: 'var(--accent)', color: 'var(--on-accent)',
                       border: 'none', padding: '18px 44px',
                       fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 700,
                       letterSpacing: '0.02em', cursor: 'pointer', borderRadius: '100px',

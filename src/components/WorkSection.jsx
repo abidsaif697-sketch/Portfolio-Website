@@ -1,5 +1,5 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
-import { useState, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLocale } from '../hooks/useLocale';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
@@ -39,6 +39,8 @@ function SlideCard({ slide, isActive, onClick, onViewProject }) {
       <motion.img src={slide.image} alt={slide.title} loading="lazy" decoding="async"
         style={{
           position: 'absolute', inset: -40,
+          // The global img { max-width: 100% } would leave a gap on one side.
+          maxWidth: 'none',
           width: 'calc(100% + 80px)', height: 'calc(100% + 80px)',
           objectFit: 'cover', objectPosition: 'center',
           transition: 'transform 0.7s ease', y: yParallax,
@@ -126,18 +128,29 @@ function ProjectSlider({ slides, onViewProject }) {
     isDragging.current = false;
     startX.current = e.clientX - trackRef.current.getBoundingClientRect().left;
     scrollLeft.current = trackRef.current.scrollLeft;
-    trackRef.current.setPointerCapture?.(e.pointerId);
   };
   const onPointerMove = (e) => {
-    if (e.buttons !== 1 && e.type === 'pointermove') return;
-    isDragging.current = true;
+    if (e.buttons !== 1) return;
     const x = e.clientX - trackRef.current.getBoundingClientRect().left;
+    // A small wobble is still a click. Capturing earlier would steal clicks from the cards.
+    if (!isDragging.current && Math.abs(x - startX.current) < 6) return;
+    if (!isDragging.current) trackRef.current.setPointerCapture?.(e.pointerId);
+    isDragging.current = true;
     const walk = (x - startX.current) * 1.5;
     trackRef.current.scrollLeft = scrollLeft.current - walk;
   };
   const onPointerUp = () => { /* no-op */ };
 
   const sidePad = isMobile ? '20px' : '40px';
+
+  // Bring the selected card into view. Every card before it has the narrow width.
+  const mounted = useRef(false);
+  useEffect(() => {
+    if (!mounted.current) { mounted.current = true; return; }
+    const narrow = isMobile ? window.innerWidth * 0.72 : 380;
+    const left = active * (narrow + (isMobile ? 14 : 20));
+    trackRef.current?.scrollTo({ left: lang === 'ar' ? -left : left, behavior: 'smooth' });
+  }, [active, isMobile, lang]);
 
   return (
     <div>

@@ -1,10 +1,11 @@
 // Pure helpers shared by the site, the admin and the tests (no Vite or DOM globals).
 
-import { GUIDE_FONTS, mix } from './styleGuides.js';
+import { GUIDE_FONTS, mix, onColor } from './styleGuides.js';
 
 export const ASSET = 'asset:';
 
 export const DEFAULT_THEME = {
+  mode: 'dark',
   accent: '#c9a96e', accentLight: '#9c7a3f', accent2: '#6e9e8f', accent3: '#d4826a',
   displayFont: 'Poppins', bodyFont: 'Inter',
 };
@@ -91,7 +92,18 @@ function shapeCss(theme) {
   const motion = theme.motion === 'reduced'
     ? '*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}'
     : '';
-  return corners + spacing + motion;
+  const weight = ['400', '500', '600', '700', '800'].includes(theme.headingWeight) ? theme.headingWeight : '';
+  const tracking = { tight: '-0.045em', wide: '0.015em' }[theme.headingTracking];
+  const rules = [weight && `font-weight:${weight}!important`, tracking && `letter-spacing:${tracking}!important`,
+    theme.headingCase === 'upper' && 'text-transform:uppercase!important'].filter(Boolean).join(';');
+  // Arabic has no capitals and must not be letter-spaced.
+  const headings = rules ? `:root:not([lang="ar"]) main h2,:root:not([lang="ar"]) main h3{${rules}}` : '';
+  // Sizes stay small enough for a long word to fit the two-column sections.
+  const size = { big: 'clamp(40px,5.6vw,92px)', huge: 'clamp(48px,7vw,116px)' }[theme.headingSize];
+  const sizes = size
+    ? `main section[id] h2{font-size:${size}!important;line-height:1.02!important;overflow-wrap:anywhere}main .hero-dark p{font-size:clamp(16px,1.5vw,22px)!important;font-weight:600}`
+    : '';
+  return corners + spacing + headings + sizes + motion;
 }
 
 /** Page colours are only overridden when a style guide supplies a complete, valid set. */
@@ -101,8 +113,14 @@ export function themeCss(theme) {
   const full = ['bg', 'text', 'lightBg', 'lightText'].every(k => HEX.test(theme[k]));
   const dark = full ? `;${surface(theme.bg, theme.text, theme.text)}` : '';
   const light = full ? `;${surface(theme.lightBg, theme.lightText, theme.lightText)}` : '';
-  return `:root{--accent:${color('accent')};--accent-2:${color('accent2')};--accent-3:${color('accent3')}${dark}}
-html.light{--accent:${color('accentLight')}${light}}
+  // The original gold keeps its dark button label in both modes.
+  const on = k => (full ? onColor(color(k)) : '#080808');
+  // Light styles keep the photo hero (and the menu over it) dark, or the picture washes out.
+  const hero = full && theme.mode === 'light'
+    ? `\nhtml.light .hero-dark{--accent:${color('accent')};--on-accent:${on('accent')};--overlay-boost:0;--text-muted:rgba(${channels(theme.text)},0.6);--border:rgba(${channels(theme.text)},0.14);--border-h:rgba(${channels(theme.text)},0.28)${dark};color:${theme.text}}`
+    : '';
+  return `:root{--accent:${color('accent')};--accent-2:${color('accent2')};--accent-3:${color('accent3')};--on-accent:${on('accent')}${dark}}
+html.light{--accent:${color('accentLight')};--on-accent:${on('accentLight')}${light}}${hero}
 :root:not([lang="ar"]){--font-display:'${font('displayFont')}',sans-serif;--font-body:'${font('bodyFont')}',sans-serif}${shapeCss(theme)}`;
 }
 

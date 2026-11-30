@@ -13,6 +13,7 @@ export function AdminProvider({ children }) {
   const [state, setState] = useState(PUBLISHED_STATE);
   const { setLang } = useLanguage();
   const [editing, setEditing] = useState(false);
+  const [forcedMode, setForcedMode] = useState(null);
 
   useEffect(() => {
     if (!isPreview()) return undefined;
@@ -30,7 +31,7 @@ export function AdminProvider({ children }) {
       if (e.data?.type !== 'preview-state') return;
       setState(e.data.state);
       setLang(e.data.lang);
-      document.documentElement.classList.toggle('light', e.data.light);
+      setForcedMode(e.data.light === null ? null : e.data.light ? 'light' : 'dark');
     };
     window.addEventListener('message', onMessage);
     window.parent.postMessage({ type: 'preview-ready' }, window.location.origin);
@@ -76,7 +77,7 @@ export function AdminProvider({ children }) {
     .filter(f => FONT_NAME.test(f) && !['Poppins', 'Inter', 'Cormorant Garamond', 'Cairo'].includes(f));
 
   return (
-    <AdminContext.Provider value={{ ...state, content: state.en, arContent: state.ar }}>
+    <AdminContext.Provider value={{ ...state, content: state.en, arContent: state.ar, forcedMode }}>
       {fonts.length > 0 && <link rel="stylesheet" href={fontsUrl(fonts)} />}
       <style>{themeCss(state.theme)}</style>
       <MotionConfig reducedMotion={state.theme.motion === 'reduced' ? 'always' : 'user'}>{children}</MotionConfig>

@@ -29,7 +29,7 @@ export default function Hero() {
   const padding = isMobile ? '0 20px' : isTablet ? '0 40px' : '0 80px';
 
   return (
-    <section ref={ref} style={{
+    <section ref={ref} className="hero-dark" style={{
       height: '100vh', minHeight: '600px', position: 'relative', overflow: 'hidden',
       display: 'flex', alignItems: 'center',
     }}>
@@ -117,7 +117,7 @@ export default function Hero() {
               fontSize: isMobile ? '11px' : '13px',
               fontWeight: 700,
               letterSpacing: '0.02em',
-              color: i === 0 ? '#080808' : 'rgba(var(--text-rgb),0.85)',
+              color: i === 0 ? 'var(--on-accent)' : 'rgba(var(--text-rgb),0.85)',
               background: i === 0 ? 'var(--accent)' : 'rgba(var(--bg-dark-rgb),0.6)',
               backdropFilter: 'blur(8px)',
               border: '1px solid rgba(var(--text-rgb),0.15)',
@@ -154,7 +154,7 @@ export default function Hero() {
               whileHover={{ scale: 1.05, background: 'var(--accent)' }}
               whileTap={{ scale: 0.97 }}
               style={{
-                background: 'var(--accent)', color: '#080808',
+                background: 'var(--accent)', color: 'var(--on-accent)',
                 padding: isMobile ? '14px 28px' : '16px 38px',
                 borderRadius: '100px',
                 fontFamily: 'var(--font-display)',

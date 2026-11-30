@@ -13,7 +13,10 @@ export default function Navigation() {
   const { scrollY } = useScroll();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpenState, setMenuOpen] = useState(false);
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark');
+  // Older visits stored 'dark' automatically, so only a stored 'light' counts as a choice.
+  const [choice, setChoice] = useState(() => localStorage.getItem('theme_choice') || (localStorage.getItem('theme') === 'light' ? 'light' : null));
+  const { theme: style, forcedMode } = useAdmin();
+  const theme = forcedMode || choice || style.mode || 'dark';
   const [isMuted, setIsMuted] = useState(getIsMuted());
   const content = useLocale();
   const { lang, setLang } = useLanguage();
@@ -36,7 +39,6 @@ export default function Navigation() {
     } else {
       document.documentElement.classList.remove('light');
     }
-    localStorage.setItem('theme', theme);
   }, [theme]);
 
   // Lock body scroll when mobile menu is open
@@ -45,7 +47,11 @@ export default function Navigation() {
     return () => { document.body.style.overflow = ''; };
   }, [menuOpen]);
 
-  const toggleTheme = () => setTheme(t => t === 'dark' ? 'light' : 'dark');
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('theme_choice', next);
+    setChoice(next);
+  };
 
   const { sections } = useAdmin();
   const hidden = sections.filter(x => !x.visible).map(x => `#${x.id}`);
@@ -56,13 +62,14 @@ export default function Navigation() {
   ];
   const links = allLinks.filter(({ href }) => !hidden.includes(href));
 
-  const navBg       = scrolled ? (theme === 'light' ? 'rgba(var(--text-rgb),0.96)' : 'rgba(var(--bg-dark-rgb),0.96)') : 'transparent';
+  const navBg       = scrolled ? 'rgba(var(--bg-dark-rgb),0.96)' : 'transparent';
   const borderColor = scrolled ? 'var(--border-h)' : 'transparent';
   const textColor   = 'var(--text-light)';
 
   return (
     <>
       <motion.nav
+        className={!scrolled && !menuOpen ? 'hero-dark' : undefined}
         initial={{ y: -80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
@@ -83,7 +90,7 @@ export default function Navigation() {
             width: '36px', height: '36px', background: 'var(--accent)',
             borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontFamily: 'var(--font-display)', fontSize: '17px', fontWeight: 900,
-            color: '#080808', flexShrink: 0,
+            color: 'var(--on-accent)', flexShrink: 0,
           }}>A</div>
           {!isMobile && (
             <div style={{ lineHeight: 1.1 }}>
@@ -97,7 +104,7 @@ export default function Navigation() {
         {!isSmall && content.nav.available && (
           <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.7 }}
             style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'color-mix(in srgb, var(--accent) 12%, transparent)', border: '1px solid color-mix(in srgb, var(--accent) 32%, transparent)', padding: '8px 18px 8px 8px', borderRadius: '100px', whiteSpace: 'nowrap' }}>
-            <div style={{ width: '26px', height: '26px', borderRadius: '50%', background: 'var(--accent)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '12px', fontWeight: 900, color: '#080808' }}>A</div>
+            <div style={{ width: '26px', height: '26px', borderRadius: '50%', background: 'var(--accent)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '12px', fontWeight: 900, color: 'var(--on-accent)' }}>A</div>
             <span style={{ fontFamily: 'var(--font-body)', fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', color: 'var(--accent)', textTransform: 'uppercase' }}>{content.nav.availableText}</span>
           </motion.div>
         )}
@@ -145,7 +152,7 @@ export default function Navigation() {
                     <span key={l} style={{
                       padding: '6px 13px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700,
                       background: lang === l ? 'var(--accent)' : 'transparent',
-                      color: lang === l ? '#080808' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
+                      color: lang === l ? 'var(--on-accent)' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
                       transition: 'all 0.25s ease', letterSpacing: '0.04em',
                     }}>{l.toUpperCase()}</span>
                   ))}
@@ -158,7 +165,7 @@ export default function Navigation() {
             <Magnetic scale={1.05}>
               <motion.a href={`mailto:${content.contact?.email || 'abidsayf67@gmail.com'}`}
                 whileHover={{ scale: 1.05, background: 'var(--accent)' }} whileTap={{ scale: 0.97 }}
-                style={{ background: 'var(--accent)', color: '#080808', padding: '12px 28px', fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 800, cursor: 'pointer', borderRadius: '100px', transition: 'all 0.3s ease', display: 'inline-block', marginLeft: '8px', whiteSpace: 'nowrap', textDecoration: 'none' }}
+                style={{ background: 'var(--accent)', color: 'var(--on-accent)', padding: '12px 28px', fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 800, cursor: 'pointer', borderRadius: '100px', transition: 'all 0.3s ease', display: 'inline-block', marginLeft: '8px', whiteSpace: 'nowrap', textDecoration: 'none' }}
               >{t.hireMe}</motion.a>
             </Magnetic>
           </div>
@@ -185,7 +192,7 @@ export default function Navigation() {
                 <span key={l} style={{
                   padding: '6px 11px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700,
                   background: lang === l ? 'var(--accent)' : 'transparent',
-                  color: lang === l ? '#080808' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
+                  color: lang === l ? 'var(--on-accent)' : 'color-mix(in srgb, var(--accent) 60%, transparent)',
                   transition: 'all 0.25s ease',
                 }}>{l.toUpperCase()}</span>
               ))}
@@ -283,7 +290,7 @@ export default function Navigation() {
               <a
                 href={`mailto:${content.contact?.email || 'abidsayf67@gmail.com'}`}
                 style={{
-                  background: 'var(--accent)', color: '#080808',
+                  background: 'var(--accent)', color: 'var(--on-accent)',
                   padding: '18px', borderRadius: '12px',
                   fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 800,
                   textAlign: 'center', textDecoration: 'none',

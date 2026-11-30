@@ -4,10 +4,12 @@ import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
 import { mapStrings, validateState } from '../data/siteModel';
 import { clearDraft, loadDraft, saveDraft } from './storage';
 import { historyReducer, initHistory } from './history';
-import { DesignEditor, FormEditor, HeroMediaEditor, ListEditor, SeoEditor } from './Editors';
+import { DesignEditor, FormEditor, ListEditor } from './Editors';
 import Preview from './Preview';
 import { BackupCard, HistoryCard, PublishDialog } from './Publish';
 import MediaPage from './MediaPage';
+import HeroPage from './HeroPage';
+import SeoPage from './SeoPage';
 import HomePage from './HomePage';
 import ArabicPage from './ArabicPage';
 import InlineEditor from './InlineEditor';
@@ -172,8 +174,8 @@ export default function AdminApp() {
           <main>
             {page === 'home' && <HomePage state={state} changes={changes} goTo={goTo} onPublish={startPublish} />}
             {page === 'arabic' && <ArabicPage state={state} edit={edit} />}
-            {['profile', 'hero', 'contact', 'text'].includes(page) && <FormEditor key={page} name={page} {...props} />}
-            {page === 'hero' && <HeroMediaEditor {...props} />}
+            {['profile', 'contact', 'text'].includes(page) && <FormEditor key={page} name={page} {...props} />}
+            {page === 'hero' && <HeroPage {...props} />}
             {page === 'projects' && <ProjectsPage key={target.jump} start={target.index} {...props} />}
             {['experience', 'services', 'reviews'].includes(page) && <ListEditor key={`${page}-${target.jump}`} name={page} start={target.index} {...props} />}
             {page === 'media' && <MediaPage {...props} />}
@@ -183,7 +185,7 @@ export default function AdminApp() {
               <DesignEditor {...props} />
             </>)}
             {page === 'health' && <HealthPage state={state} goTo={goTo} />}
-            {page === 'seo' && <SeoEditor {...props} />}
+            {page === 'seo' && <SeoPage {...props} />}
             {page === 'settings' && (<>
               <HistoryCard edit={edit} />
               <BackupCard state={state} edit={edit} onDiscard={discard} />

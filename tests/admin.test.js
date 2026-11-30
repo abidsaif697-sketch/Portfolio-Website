@@ -8,12 +8,14 @@ import { extractUploads, publish, loadVersion } from '../src/admin/github.js';
 import { mediaUsage, replaceMedia, cropRect } from '../src/admin/media.js';
 import { summarizeChanges, findWarnings } from '../src/admin/review.js';
 import { removeMany, setMany } from '../src/admin/listOps.js';
-import { STYLE_GUIDES, contrast } from '../src/data/styleGuides.js';
+import { STYLE_GUIDES, contrast, onColor } from '../src/data/styleGuides.js';
 import { deliver, formProblem, mailtoUrl } from '../src/data/delivery.js';
 import { findText, replaceText } from '../src/admin/search.js';
 import { colorWarnings, score } from '../src/admin/health.js';
 import { missingParts, fillArabic, titleFromFile } from '../src/admin/projectTools.js';
 import { locateText, locateImage, mirrorPath, arabicGaps } from '../src/admin/locate.js';
+import { duplicateIndexes } from '../src/admin/dedupe.js';
+import { absoluteUrl, injectHead, seoChecks, seoScore } from '../src/data/seo.js';
 import { parseRich, parseRows, visibleProjects } from '../src/data/siteModel.js';
 
 const list = () => [{ id: '01', title: 'A' }, { id: '02', title: 'B' }];
@@ -151,16 +153,17 @@ test('an old version is decoded as UTF-8', async t => {
   assert.deepEqual(await loadVersion({ owner: 'o', repo: 'r', branch: 'main', token: 't' }, 'abc'), { name: 'عابد' });
 });
 
-test('there are 50 distinct, readable style guides that survive themeCss', () => {
-  assert.equal(STYLE_GUIDES.length, 50);
-  assert.equal(new Set(STYLE_GUIDES.map(g => g.id)).size, 50);
+test('every designed style is distinct, readable and survives themeCss', () => {
+  assert.equal(STYLE_GUIDES.length, 18);
+  assert.equal(new Set(STYLE_GUIDES.map(g => g.id)).size, 18);
+  assert.equal(STYLE_GUIDES.filter(g => g.theme.headingSize !== 'normal').length, 6);
+  assert.ok(STYLE_GUIDES.filter(g => g.theme.mode === 'light').length >= 4);
   for (const { name, theme } of STYLE_GUIDES) {
-    assert.ok(contrast(theme.text, theme.bg) >= 7, `${name}: dark text`);
-    assert.ok(contrast(theme.lightText, theme.lightBg) >= 7, `${name}: light text`);
-    assert.ok(contrast(theme.accent, theme.bg) >= 4.5, `${name}: dark accent`);
-    assert.ok(contrast('#080808', theme.accent) >= 4.5, `${name}: button label`);
-    assert.ok(contrast(theme.accentLight, theme.lightBg) >= 3.8, `${name}: light accent`);
-    assert.ok(contrast('#080808', theme.accentLight) >= 3, `${name}: light button label`);
+    for (const [bg, text, accent] of [[theme.bg, theme.text, theme.accent], [theme.lightBg, theme.lightText, theme.accentLight]]) {
+      assert.ok(contrast(text, bg) >= 7, `${name}: text on ${bg}`);
+      assert.ok(contrast(accent, bg) >= 4, `${name}: accent ${accent} on ${bg}`);
+      assert.ok(contrast(onColor(accent), accent) >= 4.5, `${name}: label on ${accent}`);
+    }
     const css = themeCss(theme);
     for (const value of [theme.bg, theme.lightBg, theme.accent, theme.displayFont]) assert.ok(css.includes(value), `${name}: ${value}`);
   }
@@ -229,4 +232,31 @@ test('clicked text and images map back to their fields', () => {
   assert.deepEqual(mirrorPath(['reviews', 'en', 0, 'text'], 'ar'), ['reviews', 'ar', 0, 'text']);
   const gaps = arabicGaps(s);
   assert.deepEqual(gaps.map(g => [g.path.at(-1), g.missing]), [['workHeading', true], ['title', false]]);
+});
+
+test('look-alike images are flagged and the first one is kept', () => {
+  const picture = value => new Uint8Array(1000).fill(value);
+  const edited = picture(200);
+  edited.fill(0, 0, 20);
+  assert.deepEqual(duplicateIndexes([picture(200), picture(201), edited, null, picture(10)]), [1]);
+});
+
+const seoState = seo => {
+  const content = { nav: { name: 'A "B" </script>', subtitle: 'Designer' }, hero: { bio: 'Bio', roles: ['UI'], media: { type: 'image', src: 'asset:hero.jpg' } }, contact: { location: 'Doha' } };
+  return { en: content, ar: content, seo };
+};
+
+test('share tags are written safely into the page', () => {
+  const html = injectHead('<head><title>old</title></head>', seoState({ hideFromSearch: true }));
+  assert.ok(!html.includes('<title>old') && html.includes('noindex'));
+  assert.equal(html.match(/<\/script>/g).length, 1);
+  assert.ok(html.includes('content="A &quot;B&quot;'));
+  assert.ok(html.includes('og:image" content="https://abidsaif697-sketch.github.io/Portfolio-Website/hero.jpg'));
+  assert.equal(absoluteUrl('data:image/png;base64,x', 'https://x.test/'), '');
+});
+
+test('suggestions raise the SEO score', () => {
+  const before = seoChecks(seoState({}));
+  const patch = Object.fromEntries(before.filter(c => !c.ok && c.suggest).map(c => [c.suggest.key, c.suggest.value]));
+  assert.ok(seoScore(seoChecks(seoState(patch))) > seoScore(before));
 });

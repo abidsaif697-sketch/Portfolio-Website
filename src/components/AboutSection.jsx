@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import { GraduationCap, Wrench, Award } from 'lucide-react';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Rich from './Rich';
+import SoftwareIcon from './SoftwareIcon';
 import { useLocale } from '../hooks/useLocale';
 import { parseRows } from '../data/siteModel';
 
@@ -113,7 +114,7 @@ export default function AboutSection() {
             {tools.map(({ name, icon }) => (
               <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
                 style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 22px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', cursor: 'default', transition: 'border-color 0.3s ease' }}>
-                <span style={{ fontSize: '18px' }}>{icon}</span>
+                <SoftwareIcon name={name} fallback={icon} />
                 <span style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--text-light)', letterSpacing: '-0.01em' }}>{name}</span>
               </motion.div>
             ))}

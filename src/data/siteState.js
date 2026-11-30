@@ -1,6 +1,7 @@
 import { DEFAULT_CONTENT, DEFAULT_CONTENT_AR } from './defaultContent';
 import { REVIEWS_EN, REVIEWS_AR } from './reviews';
 import { TEXT_EN, TEXT_AR } from './defaultText';
+import { SEO_DEFAULTS } from './seo';
 import published from './published.json';
 import { DEFAULT_THEME, SECTION_IDS, merge, toUrls, normalizeSections } from './siteModel';
 
@@ -14,7 +15,7 @@ export const DEFAULT_STATE = {
   savedStyles: [],
   reviews: { en: REVIEWS_EN, ar: REVIEWS_AR },
   theme: DEFAULT_THEME,
-  seo: { title: '', description: '' },
+  seo: SEO_DEFAULTS,
   sections: SECTION_IDS.map(id => ({ id, visible: true })),
 };
 

@@ -6,7 +6,7 @@ import { useLanguage } from './hooks/useLanguage';
 import { useLocale } from './hooks/useLocale';
 import { useBreakpoint } from './hooks/useBreakpoint';
 import { useAdmin } from './hooks/useAdmin';
-import { Lock } from 'lucide-react';
+import { resolveSeo } from './data/seo';
 import SmoothScroll from './components/SmoothScroll';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
@@ -78,10 +78,9 @@ function Footer() {
 /* ── Inner App (needs AdminProvider context) ─────────── */
 function PortfolioApp() {
   const { lang } = useLanguage();
-  const content = useLocale();
-  const { sections, seo } = useAdmin();
-  const title = (lang === 'en' && seo.title) || `${content.nav.name} | ${content.nav.subtitle}`;
-  const description = (lang === 'en' && seo.description) || content.hero.bio;
+  const site = useAdmin();
+  const { sections } = site;
+  const { title, description } = resolveSeo(site, lang);
 
   return (
     <>
@@ -102,13 +101,6 @@ function PortfolioApp() {
           })}
           <Footer />
         </main>
-        {window.parent === window && (
-          <a href="#admin" aria-label="Admin login" title="Admin login" style={{
-            position: 'fixed', bottom: '32px', left: '32px', zIndex: 8000, width: '44px', height: '44px', borderRadius: '50%',
-            display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(var(--bg-dark-rgb),0.6)',
-            border: '1px solid var(--border-h)', color: 'var(--text-light)', backdropFilter: 'blur(8px)',
-          }}><Lock size={16} /></a>
-        )}
       </SmoothScroll>
     </>
   );

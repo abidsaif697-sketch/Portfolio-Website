@@ -11,6 +11,7 @@
   --text-light: #f2ede8;
   --text-muted: rgba(var(--text-rgb),0.42);
   --accent:     #c9a96e;        /* warm gold */
+  --on-accent:  #080808;        /* label on filled accent buttons */
   --accent-2:   #6e9e8f;        /* sage */
   --accent-3:   #d4826a;        /* terracotta */
   --border:     rgba(var(--text-rgb),0.08);

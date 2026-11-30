@@ -5,6 +5,7 @@ import { LISTS } from './schema';
 import { addItem, duplicateItem, moveItem, removeItem, removeMany, setItemField, setMany } from './listOps';
 import { fillArabic, missingParts, titleFromFile } from './projectTools';
 import { prepareUpload } from './storage';
+import { duplicateIndexes, thumbnail } from './dedupe';
 
 const CONFIG = LISTS.projects;
 const FIELD = Object.fromEntries(CONFIG.fields.map(f => [f.key, f]));
@@ -30,6 +31,25 @@ function useImport(state, edit, onCreated) {
     setStatus(failed.length ? `Skipped ${failed.length}: ${failed.slice(0, 3).join(' | ')}` : '');
   };
   return [status, create, status.startsWith('Processing')];
+}
+
+function Duplicates({ screens, onRemove }) {
+  const [message, setMessage] = useState('');
+  const [busy, setBusy] = useState(false);
+  const run = async () => {
+    setBusy(true);
+    setMessage('Comparing images…');
+    const repeats = new Set(duplicateIndexes(await Promise.all(screens.map(thumbnail))));
+    if (repeats.size) onRemove(screens.filter((_, i) => !repeats.has(i)));
+    setMessage(repeats.size ? `Removed ${repeats.size} duplicates, kept ${screens.length - repeats.size}. Undo with Ctrl+Z.` : 'No duplicates found.');
+    setBusy(false);
+  };
+  return (
+    <div className="row">
+      <button className="btn" disabled={busy || screens.length < 2} onClick={run}><Copy size={14} /> Remove duplicate images</button>
+      {message && <span className="hint" role="status">{message}</span>}
+    </div>
+  );
 }
 
 function Editor({ state, edit, library, index, open }) {
@@ -82,6 +102,7 @@ function Editor({ state, edit, library, index, open }) {
         <p className="hint">Cover image</p>
         <ImageInput key={`cover-${en.id}`} value={en.image} library={library} onChange={v => change(FIELD.image)('en', v)} />
         <p className="hint">Slideshow screens. Drag to reorder, or use the star to make one the cover.</p>
+        <Duplicates key={`dup-${en.id}`} screens={en.screens || []} onRemove={v => change(FIELD.screens)('en', v)} />
         <GalleryInput key={`screens-${en.id}`} value={en.screens} library={library} cover={en.image}
           onCover={v => change(FIELD.image)('en', v)} onChange={v => change(FIELD.screens)('en', v)} />
       </>)}
