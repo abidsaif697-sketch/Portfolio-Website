@@ -3,6 +3,7 @@ import { motion, useScroll, AnimatePresence } from 'framer-motion';
 import { Sun, Moon, Volume2, VolumeX } from 'lucide-react';
 import { useLocale } from '../hooks/useLocale';
 import { useAdmin } from '../hooks/useAdmin';
+import AccountLinks from './AccountLinks';
 import { useLanguage } from '../hooks/useLanguage';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Magnetic from './Magnetic';
@@ -152,6 +153,8 @@ export default function Navigation() {
               </Magnetic>
             </div>
 
+            <AccountLinks compact={window.innerWidth < 1366} />
+
             <Magnetic scale={1.05}>
               <motion.a href={`mailto:${content.contact?.email || 'abidsayf67@gmail.com'}`}
                 whileHover={{ scale: 1.05, background: 'var(--accent)' }} whileTap={{ scale: 0.97 }}
@@ -290,6 +293,10 @@ export default function Navigation() {
               >
                 {t.hireMe} ✦
               </a>
+
+              <div style={{ display: 'flex', gap: '12px', justifyContent: 'center' }}>
+                <AccountLinks onNavigate={() => setMenuOpen(false)} />
+              </div>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <button

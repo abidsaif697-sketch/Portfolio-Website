@@ -99,6 +99,8 @@ export default function AdminApp() {
 
   if (!ready) return <div className="adm loading">Loading…</div>;
 
+  // Logging out returns to the public site, where the Login button is.
+  const logout = () => { signOut(); window.location.hash = ''; };
   const props = { state, edit, library };
   const title = PAGES.find(p => p[0] === page)[1];
 
@@ -111,7 +113,7 @@ export default function AdminApp() {
             <Icon size={16} /><span>{label}</span>
           </button>
         ))}
-        <button aria-label="Log out" onClick={() => { signOut(); window.location.reload(); }}><LogOut size={16} /><span>Log out</span></button>
+        <button aria-label="Log out" onClick={logout}><LogOut size={16} /><span>Log out</span></button>
         <a href={BASE} aria-label="View site"><ExternalLink size={16} /><span>View site</span></a>
       </nav>
 
@@ -124,6 +126,7 @@ export default function AdminApp() {
           <button className="icon" aria-label="Command palette" title="Command palette (Ctrl+K)" onClick={() => setDialog('palette')}><Command size={16} /></button>
           <button className="icon" aria-label="Find and replace" title="Find and replace (Ctrl+Shift+F)" onClick={() => setDialog('find')}><Replace size={16} /></button>
           <button className={`btn${showPreview ? ' on' : ''}`} aria-pressed={showPreview} onClick={() => setShowPreview(v => !v)}><Eye size={14} /> Preview</button>
+          <button className="btn" onClick={logout}><LogOut size={14} /> Log out</button>
           <button className="btn primary" onClick={() => setPublishing(true)}><Rocket size={14} /> Publish</button>
         </header>
 
