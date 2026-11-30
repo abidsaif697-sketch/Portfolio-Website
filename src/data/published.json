@@ -9,7 +9,14 @@
     "hero": {
       "media": {
         "type": "image",
-        "src": "asset:hero.jpg"
+        "src": "asset:hero.jpg",
+        "scale": 1,
+        "posX": 50,
+        "posY": 50,
+        "brightness": 125,
+        "contrast": 100,
+        "blur": 0,
+        "overlayStrength": 28
       },
       "bio": "Certified UI/UX Designer from the California Institute of Arts with 8+ years of experience crafting intuitive interfaces and award-winning brand experiences.",
       "roles": [
@@ -440,6 +447,20 @@
           "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
           "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
         ]
+      },
+      {
+        "category": "",
+        "title": "New project",
+        "company": "",
+        "year": "",
+        "desc": "",
+        "tags": [],
+        "accent": "#c9a96e",
+        "image": "",
+        "screens": [],
+        "hidden": true,
+        "featured": false,
+        "id": "18"
       }
     ],
     "experience": [
@@ -448,7 +469,7 @@
         "role": "Lead Graphic Design Specialist",
         "company": "International Medical Company",
         "sub": "Kulud Pharmacy · Qatar",
-        "period": "2023 – Present",
+        "period": "2023 – 2024",
         "accent": "#c9a96e",
         "current": true,
         "desc": "Leading UI/UX improvements and full brand strategy revamps for one of Qatar's largest pharmacy chains, covering 100+ branches across the country.",
@@ -708,7 +729,14 @@
     "hero": {
       "media": {
         "type": "image",
-        "src": "asset:hero.jpg"
+        "src": "asset:hero.jpg",
+        "scale": 1,
+        "posX": 50,
+        "posY": 50,
+        "brightness": 125,
+        "contrast": 100,
+        "blur": 0,
+        "overlayStrength": 28
       },
       "bio": "مصمم UI/UX معتمد من معهد كاليفورنيا للفنون مع أكثر من 8 سنوات من الخبرة في تصميم واجهات مستخدم بديهية وتجارب علامات تجارية حائزة على جوائز.",
       "roles": [
@@ -1139,6 +1167,20 @@
           "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
           "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
         ]
+      },
+      {
+        "category": "",
+        "title": "New project",
+        "company": "",
+        "year": "",
+        "desc": "",
+        "tags": [],
+        "accent": "#c9a96e",
+        "image": "",
+        "screens": [],
+        "hidden": true,
+        "featured": false,
+        "id": "18"
       }
     ],
     "experience": [
