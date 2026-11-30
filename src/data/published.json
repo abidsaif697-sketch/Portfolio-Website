@@ -536,7 +536,7 @@
           "asset:uploads/f91de3f82a65cda62b6f.webp",
           "asset:uploads/d8ca27a16ece31a3e7d3.webp"
         ],
-        "hidden": true,
+        "hidden": false,
         "featured": false,
         "id": "19"
       }
@@ -1334,7 +1334,7 @@
           "asset:uploads/f91de3f82a65cda62b6f.webp",
           "asset:uploads/d8ca27a16ece31a3e7d3.webp"
         ],
-        "hidden": true,
+        "hidden": false,
         "featured": false,
         "id": "19"
       }
