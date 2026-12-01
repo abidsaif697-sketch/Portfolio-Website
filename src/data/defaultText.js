@@ -2,6 +2,8 @@
 // Lists use one entry per line, with | between the parts.
 
 export const TEXT_EN = {
+  skillsTitle: 'Skills',
+  skills: 'Design | UI/UX Design, Design Systems, Motion Graphics\nResearch & Product | UX Research, Product Design, Product Management\nBrand & Marketing | Branding & Identity, Creative Direction, Social Media Marketing\nAI | AI-Assisted Design, Vibe Coding',
   filterAll: 'All', filterUiux: 'UI/UX', filterSocial: 'Social Media', filterBranding: 'Branding', filterConcepts: 'Concepts', showAll: 'Show all projects', showLess: 'Show fewer',
   aiTitle: 'AI in My Workflow',
   aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',
@@ -38,6 +40,8 @@ export const TEXT_EN = {
 };
 
 export const TEXT_AR = {
+  skillsTitle: 'المهارات',
+  skills: 'التصميم | تصميم UI/UX، أنظمة التصميم، موشن جرافيك\nالبحث والمنتج | بحث تجربة المستخدم، تصميم المنتجات، إدارة المنتج\nالعلامة والتسويق | الهوية البصرية، الإدارة الإبداعية، التسويق عبر وسائل التواصل\nالذكاء الاصطناعي | التصميم بمساعدة الذكاء الاصطناعي، البرمجة بالحدس (Vibe Coding)',
   filterAll: 'الكل', filterUiux: 'تصميم UI/UX', filterSocial: 'وسائل التواصل', filterBranding: 'الهوية البصرية', filterConcepts: 'مشاريع مفاهيمية', showAll: 'عرض جميع المشاريع', showLess: 'عرض أقل',
   aiTitle: 'الذكاء الاصطناعي في سير عملي',
   aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',

@@ -781,7 +781,9 @@
       "heroProof": "8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization",
       "aiTitle": "AI in My Workflow",
       "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
-      "aiNote": "I use AI to speed up research, ideation and prototyping. The design decisions are mine."
+      "aiNote": "I use AI to speed up research, ideation and prototyping. The design decisions are mine.",
+      "skillsTitle": "Skills",
+      "skills": "Design | UI/UX Design, Design Systems, Motion Graphics\nResearch & Product | UX Research, Product Design, Product Management\nBrand & Marketing | Branding & Identity, Creative Direction, Social Media Marketing\nAI | AI-Assisted Design, Vibe Coding"
     }
   },
   "ar": {
@@ -1566,7 +1568,9 @@
       "heroProof": "8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX",
       "aiTitle": "الذكاء الاصطناعي في سير عملي",
       "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
-      "aiNote": "أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي."
+      "aiNote": "أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي.",
+      "skillsTitle": "المهارات",
+      "skills": "التصميم | تصميم UI/UX، أنظمة التصميم، موشن جرافيك\nالبحث والمنتج | بحث تجربة المستخدم، تصميم المنتجات، إدارة المنتج\nالعلامة والتسويق | الهوية البصرية، الإدارة الإبداعية، التسويق عبر وسائل التواصل\nالذكاء الاصطناعي | التصميم بمساعدة الذكاء الاصطناعي، البرمجة بالحدس (Vibe Coding)"
     }
   },
   "savedStyles": [],

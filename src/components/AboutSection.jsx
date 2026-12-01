@@ -1,8 +1,9 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
-import { GraduationCap, Wrench, Award, Sparkles } from 'lucide-react';
+import { GraduationCap, Wrench, Award, Sparkles, Layers, ChevronDown } from 'lucide-react';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Rich from './Rich';
+import './Skills.css';
 import SoftwareIcon from './SoftwareIcon';
 import { useLocale } from '../hooks/useLocale';
 import { parseRows } from '../data/siteModel';
@@ -19,7 +20,9 @@ export default function AboutSection() {
   const { isMobile, isTablet } = useBreakpoint();
   const t = useLocale().text;
   const stats = parseRows(t.stats, ['value', 'label']);
-  const disciplines = t.disciplines;
+  // One group per line: "name | skill, skill". Arabic commas work too.
+  const skillGroups = parseRows(t.skills, ['group', 'items'])
+    .map(({ group, items }) => ({ group, items: items.split(/[,،]/).map(x => x.trim()).filter(Boolean) }));
   const tools = parseRows(t.software, ['icon', 'name']);
   const aiTools = parseRows(t.aiTools, ['icon', 'name']);
   const certs = parseRows(t.certs, ['year', 'title', 'org']);
@@ -81,9 +84,6 @@ export default function AboutSection() {
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)' }}>{t.school}</p>
             </div>
 
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-              {disciplines.map(d => <span key={d} className="chip" style={{ fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '11px' }}>{d}</span>)}
-            </div>
           </motion.div>
         </div>
 
@@ -108,12 +108,27 @@ export default function AboutSection() {
           ))}
         </motion.div>
 
+        {/* Skills */}
+        {skillGroups.length > 0 && (
+        <motion.div variants={fadeUp} style={{ marginBottom: '48px' }}>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Layers size={14} /> {t.skillsTitle}</p>
+          <div className="skill-groups">
+            {skillGroups.map(({ group, items }) => (
+              <details key={group} className="skill-group">
+                <summary><h3>{group}</h3><ChevronDown size={18} aria-hidden="true" /></summary>
+                <ul>{items.map(item => <li key={item}>{item}</li>)}</ul>
+              </details>
+            ))}
+          </div>
+        </motion.div>
+        )}
+
         {/* Tools */}
         <motion.div variants={fadeUp}>
           <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Wrench size={14} /> {t.softwareTitle}</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '40px' }}>
             {tools.map(({ name, icon }) => (
-              <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
+              <motion.div key={name} className="tool-chip" whileHover={{ y: -4, borderColor: 'var(--accent)' }}
                 style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 22px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', cursor: 'default', transition: 'border-color 0.3s ease' }}>
                 <SoftwareIcon name={name} fallback={icon} />
                 <span style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--text-light)', letterSpacing: '-0.01em' }}>{name}</span>
@@ -128,7 +143,7 @@ export default function AboutSection() {
           <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Sparkles size={14} /> {t.aiTitle}</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
             {aiTools.map(({ name, icon }) => (
-              <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
+              <motion.div key={name} className="tool-chip" whileHover={{ y: -4, borderColor: 'var(--accent)' }}
                 style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 22px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', cursor: 'default', transition: 'border-color 0.3s ease' }}>
                 <SoftwareIcon name={name} fallback={icon} />
                 <span style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--text-light)', letterSpacing: '-0.01em' }}>{name}</span>
