@@ -2,6 +2,11 @@
 // Lists use one entry per line, with | between the parts.
 
 export const TEXT_EN = {
+  heroKicker: 'Abid Saif · Doha, Qatar',
+  heroHeading: 'I design apps and brands people *enjoy* using.',
+  heroRoles: 'UI/UX · Product Design · Branding',
+  heroContact: 'Contact Me',
+  heroProof: '8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization',
   navWork: 'Work', navExperience: 'Experience', navAbout: 'About', navContact: 'Contact', hireMe: 'Hire Me',
   footerBlurb: 'Certified UI/UX designer based in',
   workLabel: '— Selected Work', workHeading: 'Projects that\n*define* the work.',
@@ -29,6 +34,11 @@ export const TEXT_EN = {
 };
 
 export const TEXT_AR = {
+  heroKicker: 'عابد سيف · الدوحة، قطر',
+  heroHeading: 'أصمم تطبيقات وهويات *يستمتع* الناس باستخدامها.',
+  heroRoles: 'تصميم UI/UX · تصميم المنتجات · الهوية البصرية',
+  heroContact: 'تواصل معي',
+  heroProof: '8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX',
   navWork: 'أعمالي', navExperience: 'خبراتي', navAbout: 'عني', navContact: 'تواصل', hireMe: 'وظفني',
   footerBlurb: 'مصمم UI/UX معتمد، مقيم في',
   workLabel: '— أعمال مختارة', workHeading: 'مشاريع تحدد\n*معايير* العمل.',

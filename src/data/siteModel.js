@@ -115,10 +115,10 @@ export function themeCss(theme) {
   const light = full ? `;${surface(theme.lightBg, theme.lightText, theme.lightText)}` : '';
   // The original gold keeps its dark button label in both modes.
   const on = k => (full ? onColor(color(k)) : '#080808');
-  // Light styles keep the photo hero (and the menu over it) dark, or the picture washes out.
-  const hero = full && theme.mode === 'light'
-    ? `\nhtml.light .hero-dark{--accent:${color('accent')};--on-accent:${on('accent')};--overlay-boost:0;--text-muted:rgba(${channels(theme.text)},0.6);--border:rgba(${channels(theme.text)},0.14);--border-h:rgba(${channels(theme.text)},0.28)${dark};color:${theme.text}}`
-    : '';
+  // The photo hero (and the menu over it) stays dark in light mode, or the picture washes out.
+  const ink = full ? theme.text : '#f2ede8';
+  const darkSurface = full ? dark : `;--bg-dark-rgb:8, 8, 8;--text-light:${ink};--text-rgb:${channels(ink)}`;
+  const hero = `\nhtml.light .hero-dark{--accent:${color('accent')};--on-accent:${on('accent')};--overlay-boost:0;--text-muted:rgba(${channels(ink)},0.6);--border:rgba(${channels(ink)},0.14);--border-h:rgba(${channels(ink)},0.28)${darkSurface};color:${ink}}`;
   return `:root{--accent:${color('accent')};--accent-2:${color('accent2')};--accent-3:${color('accent3')};--on-accent:${on('accent')}${dark}}
 html.light{--accent:${color('accentLight')};--on-accent:${on('accentLight')}${light}}${hero}
 :root:not([lang="ar"]){--font-display:'${font('displayFont')}',sans-serif;--font-body:'${font('bodyFont')}',sans-serif}${shapeCss(theme)}`;

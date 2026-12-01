@@ -24,6 +24,7 @@ export const FORMS = {
 const T = 'textarea';
 const section = (title, ...rows) => rows.map(([key, label, type], i) => f(key, label, type || 'text', i ? {} : { heading: title }));
 FORMS.text = { group: 'text', fields: [
+  ...section('Hero headline', ['heroKicker', 'Small line above'], ['heroHeading', 'Headline', T], ['heroRoles', 'Roles line'], ['heroContact', 'Second button'], ['heroProof', 'Numbers (value | label)', T]),
   ...section('Menu and footer', ['navWork', 'Work link'], ['navExperience', 'Experience link'], ['navAbout', 'About link'], ['navContact', 'Contact link'], ['hireMe', 'Hire button'], ['footerBlurb', 'Footer line']),
   ...section('Selected work', ['workLabel', 'Small label'], ['workHeading', 'Heading', T], ['workIntro', 'Intro', T], ['workAll', 'All projects'], ['viewProject', 'View button']),
   ...section('Experience', ['experienceLabel', 'Small label'], ['experienceHeading', 'Heading', T], ['highlightsTitle', 'Highlights title'], ['toolsTitle', 'Tools title']),

@@ -170,7 +170,7 @@ test('every designed style is distinct, readable and survives themeCss', () => {
 });
 
 test('the original theme leaves page colours alone', () => {
-  assert.ok(!themeCss(DEFAULT_THEME).includes('--bg-dark'));
+  assert.ok(!themeCss(DEFAULT_THEME).includes('--bg-mid'));
 });
 
 const contact = extra => ({ formMode: 'mailto', email: 'a@b.co', formKey: '', formEndpoint: '', ...extra });

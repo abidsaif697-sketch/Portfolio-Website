@@ -4,7 +4,7 @@ import { FORMS } from './schema';
 import { setIn } from '../data/siteModel';
 
 // Matches the fallbacks in components/Hero.jsx.
-const DEFAULTS = { scale: 1, posX: 50, posY: 50, brightness: 125, contrast: 100, blur: 0, overlayStrength: 28 };
+const DEFAULTS = { scale: 1, posX: 50, posY: 25, brightness: 145, contrast: 100, blur: 0, overlayStrength: 28 };
 const LOOKS = [
   ['Original', DEFAULTS],
   ['Bright', { brightness: 150, contrast: 105, blur: 0, overlayStrength: 12 }],
@@ -16,8 +16,9 @@ const SLIDERS = [
   ['brightness', 'Brightness', 20, 180, 1, '%'], ['contrast', 'Contrast', 50, 200, 1, '%'], ['overlayStrength', 'Dark overlay', 0, 90, 1, '%'],
   ['blur', 'Blur', 0, 20, 1, 'px'], ['scale', 'Zoom', 1, 2.5, 0.05, '×'],
 ];
-const TEXT_KEYS = ['bio', 'roles', 'location', 'yearsExp'];
-const LINK_KEYS = ['ctaPrimary', 'ctaSecondary', 'behanceUrl'];
+// Headline pieces live with the page text; the bio and main button live with the hero.
+const TEXT_KEYS = ['heroKicker', 'heroHeading', 'heroRoles', 'bio', 'heroProof'];
+const LINK_KEYS = ['ctaPrimary', 'heroContact'];
 const TABS = [['photo', 'Photo'], ['text', 'Text'], ['links', 'Buttons']];
 
 const clamp = value => Math.round(Math.min(100, Math.max(0, value)));
@@ -56,12 +57,13 @@ export default function HeroPage({ state, edit, library }) {
   const upload = src => set({ src, type: /^data:video|\.(mp4|webm)$/i.test(src) ? 'video' : 'image' });
   const isActive = look => Object.entries(look).every(([key, value]) => media[key] === value);
 
-  const rows = keys => FORMS.hero.fields.filter(f => keys.includes(f.key)).map(field => (
-    <Field key={field.key} field={field} en={state.en.hero[field.key]} ar={state.ar.hero[field.key]}
-      onChange={(lang, value) => edit(
-        s => (field.shared ? ['en', 'ar'] : [lang]).reduce((next, l) => setIn(next, [l, 'hero', field.key], value), s),
-        `hero.${field.key}.${lang}`,
-      )} />
+  const all = [
+    ...FORMS.hero.fields.map(field => ({ field, group: 'hero' })),
+    ...FORMS.text.fields.map(field => ({ field, group: 'text' })),
+  ];
+  const rows = keys => keys.map(key => all.find(x => x.field.key === key)).map(({ field, group }) => (
+    <Field key={field.key} field={field} en={state.en[group][field.key]} ar={state.ar[group][field.key]}
+      onChange={(lang, value) => edit(s => setIn(s, [lang, group, field.key], value), `hero.${field.key}.${lang}`)} />
   ));
 
   return (
@@ -102,7 +104,7 @@ export default function HeroPage({ state, edit, library }) {
       {tab !== 'photo' && (<>
         <div className="pair-head"><span>English</span><span>العربية</span></div>
         {rows(tab === 'text' ? TEXT_KEYS : LINK_KEYS)}
-        {tab === 'text' && <p className="hint">Drag the role chips to change their order. The first one is highlighted.</p>}
+        {tab === 'text' && <p className="hint">In the headline, *stars* highlight a word. Numbers use one line each: value | label.</p>}
       </>)}
     </section>
   );
