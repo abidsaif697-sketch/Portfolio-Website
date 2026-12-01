@@ -1,5 +1,6 @@
 // Publishes the draft as one commit through GitHub's Git Data API.
 import { mapStrings, toAssets } from '../data/siteModel.js';
+import { STALE_MESSAGE, fingerprint } from '../data/fingerprint.js';
 
 const CONTENT_PATH = 'src/data/published.json';
 const HINTS = {
@@ -47,19 +48,19 @@ export async function extractUploads(state) {
 }
 
 /** On localhost the dev server commits with this computer's git sign-in. */
-export async function publishLocal(draft, base) {
+export async function publishLocal(draft, base, known) {
   const { state, files } = await extractUploads(toAssets(draft, base));
   const res = await fetch(`${base}__publish`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'X-Local-Publish': '1' },
-    body: JSON.stringify({ content: state, files }),
+    body: JSON.stringify({ content: state, files, base: known }),
   });
   const reply = await res.json().catch(() => ({ error: 'The local server did not answer. Restart it and try again.' }));
   if (!res.ok || reply.error) throw new Error(reply.error || 'Publishing failed.');
-  return reply;
+  return { ...reply, content: state };
 }
 
-export async function publish(settings, draft, base, onStep) {
+export async function publish(settings, draft, base, onStep, known) {
   const api = client(settings);
   const branch = settings.branch.split('/').map(encodeURIComponent).join('/');
 
@@ -72,6 +73,8 @@ export async function publish(settings, draft, base, onStep) {
     if (error.status !== 404) throw error;
     throw new Error(`${CONTENT_PATH} is not on GitHub yet. Commit and push the new admin code first, then publish.`, { cause: error });
   }
+
+  if (known !== undefined && fingerprint(await loadVersion(settings, ref.object.sha)) !== known) throw new Error(STALE_MESSAGE);
 
   const { state, files } = await extractUploads(toAssets(draft, base));
   const tree = [];
@@ -88,7 +91,7 @@ export async function publish(settings, draft, base, onStep) {
   // force:false makes this fail if someone else committed in the meantime.
   await api(`/git/refs/heads/${branch}`, { sha: commit.sha, force: false }, 'PATCH');
 
-  return { url: `https://github.com/${settings.owner}/${settings.repo}/commit/${commit.sha}`, uploads: files.length };
+  return { url: `https://github.com/${settings.owner}/${settings.repo}/commit/${commit.sha}`, uploads: files.length, content: state };
 }
 
 /** Past publishes: every commit that touched the content file, newest first. */

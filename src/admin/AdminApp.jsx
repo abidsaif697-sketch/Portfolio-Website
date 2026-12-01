@@ -1,6 +1,6 @@
-import { Fragment, useCallback, useEffect, useMemo, useReducer, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { Briefcase, ExternalLink, Activity, Command, House, Languages, Eye, FolderOpen, Replace, Image, Layers, LogOut, Mail, MessageSquare, Palette, Redo2, Rocket, Search, Settings, Type, Undo2, User, Wrench } from 'lucide-react';
-import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
+import { BASE, PUBLISHED_STATE, hydrate, publishedPrint } from '../data/siteState';
 import { mapStrings, validateState } from '../data/siteModel';
 import { clearDraft, loadDraft, saveDraft } from './storage';
 import { historyReducer, initHistory } from './history';
@@ -51,6 +51,9 @@ export default function AdminApp() {
   const [dialog, setDialog] = useState('');
   const [target, setTarget] = useState({ index: null, jump: 0 });
   const state = history.present;
+  // Which published version the draft started from; null means unknown or out of date.
+  const draftBase = useRef(publishedPrint());
+  const [conflict, setConflict] = useState(false);
 
   const edit = useCallback((change, key) => dispatch({ type: 'edit', change, key, at: Date.now() }), []);
 
@@ -58,11 +61,17 @@ export default function AdminApp() {
     document.title = 'Portfolio Admin';
     document.documentElement.dir = 'ltr';
     loadDraft()
-      .then(draft => {
-        if (draft && !validateState(draft).length) {
-          dispatch({ type: 'load', state: hydrate(draft) });
-          setSaved('Draft restored');
-        }
+      .then(stored => {
+        // Drafts saved before this check carry no version.
+        const entry = stored?.state ? stored : { state: stored, base: null };
+        if (!stored || validateState(entry.state).length) return;
+        const draft = hydrate(entry.state);
+        const current = entry.base === publishedPrint();
+        if (!current && !summarizeChanges(PUBLISHED_STATE, draft).length) return;
+        draftBase.current = current ? entry.base : null;
+        setConflict(!current);
+        dispatch({ type: 'load', state: draft });
+        setSaved('Draft restored');
       })
       .catch(() => setSaved('Draft storage is unavailable in this browser'))
       .finally(() => setReady(true));
@@ -71,7 +80,7 @@ export default function AdminApp() {
   useEffect(() => {
     if (!ready || !history.changed) return undefined;
     const t = setTimeout(() => {
-      saveDraft(state).then(() => setSaved('Draft saved')).catch(() => setSaved('Draft NOT saved: storage is full'));
+      saveDraft({ state, base: draftBase.current }).then(() => setSaved('Draft saved')).catch(() => setSaved('Draft NOT saved: storage is full'));
     }, 400);
     return () => clearTimeout(t);
   }, [state, ready, history.changed]);
@@ -104,10 +113,31 @@ export default function AdminApp() {
   }, []);
 
   const changes = useMemo(() => summarizeChanges(baseline, state), [baseline, state]);
-  const published = useCallback(sent => { setBaseline(sent); setSaved('Published'); }, []);
+  const published = useCallback(sent => {
+    setBaseline(sent);
+    setSaved('Published');
+    draftBase.current = publishedPrint();
+    saveDraft({ state: sent, base: draftBase.current }).catch(() => setSaved('Published, but the draft could not be saved'));
+  }, []);
   const [publishNow, toast] = useQuickPublish(state, published);
   // From this computer one click publishes; elsewhere the dialog asks for a token.
-  const startPublish = IS_LOCAL ? publishNow : () => setPublishing(true);
+  const startPublish = () => {
+    if (conflict) setSaved('Choose which version to keep first');
+    else if (IS_LOCAL) publishNow();
+    else setPublishing(true);
+  };
+  const keepDraft = () => {
+    draftBase.current = publishedPrint();
+    setConflict(false);
+    saveDraft({ state, base: draftBase.current }).catch(() => setSaved('Draft NOT saved: storage is full'));
+  };
+  const usePublished = async () => {
+    await clearDraft();
+    draftBase.current = publishedPrint();
+    setConflict(false);
+    dispatch({ type: 'load', state: PUBLISHED_STATE });
+    setSaved('Showing the published version');
+  };
 
   const onPick = useCallback(({ texts, src, lang }) => {
     for (const text of texts) {
@@ -128,6 +158,8 @@ export default function AdminApp() {
   const discard = async () => {
     if (!window.confirm('Discard your draft and go back to the published site? This cannot be undone.')) return;
     await clearDraft();
+    draftBase.current = publishedPrint();
+    setConflict(false);
     dispatch({ type: 'load', state: PUBLISHED_STATE });
     setSaved('Draft discarded');
   };
@@ -170,6 +202,14 @@ export default function AdminApp() {
           <button className="btn primary" onClick={startPublish}><Rocket size={14} /> Publish{changes.length > 0 && <em className="count">{changes.length}</em>}</button>
         </header>
 
+        {conflict && (
+          <div className="conflict" role="alert">
+            <span><b>The website changed since this draft was saved.</b> Publishing is paused so nothing gets undone.
+              {changes.length > 0 && ` This draft differs in: ${changes.join('; ').slice(0, 220)}`}</span>
+            <button className="btn primary" onClick={usePublished}>Use the website version</button>
+            <button className="btn" onClick={() => window.confirm('Keep this draft? Publishing it will replace what is on the website now.') && keepDraft()}>Keep my draft</button>
+          </div>
+        )}
         <div className={`panes${showPreview ? ' with-preview' : ''}`}>
           <main>
             {page === 'home' && <HomePage state={state} changes={changes} goTo={goTo} onPublish={startPublish} />}
@@ -209,7 +249,7 @@ export default function AdminApp() {
         ]} />
       )}
       {dialog === 'find' && <FindReplace state={state} edit={edit} goTo={goTo} onClose={() => setDialog('')} />}
-      {publishing && <PublishDialog state={state} onPublished={() => setSaved('Published')} onClose={() => setPublishing(false)} />}
+      {publishing && <PublishDialog state={state} onPublished={published} onClose={() => setPublishing(false)} />}
     </div>
   );
 }

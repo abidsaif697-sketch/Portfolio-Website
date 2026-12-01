@@ -1,11 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { Buffer } from 'node:buffer';
 import { isLocalRequest, publishFromDisk } from '../scripts/localPublish.js';
+import { fingerprint } from '../src/data/fingerprint.js';
 
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 
@@ -30,16 +31,17 @@ function sandbox(t) {
 
 const upload = { path: 'uploads/0123456789abcdef0123.webp', base64: Buffer.from('img').toString('base64') };
 const content = { en: { a: 1 }, ar: {} };
+const onDisk = root => fingerprint(JSON.parse(readFileSync(path.join(root, 'src/data/published.json'), 'utf8')));
 
 test('publishes only content and uploads, leaving other work alone', async t => {
   const { root, remote } = sandbox(t);
   writeFileSync(path.join(root, 'code.js'), 'unfinished\n');
   git(root, 'add', 'code.js');
-  const result = await publishFromDisk(root, { content, files: [upload] });
+  const result = await publishFromDisk(root, { content, files: [upload], base: onDisk(root) });
   assert.equal(result.uploads, 1);
   assert.deepEqual(git(remote, 'show', '--name-only', '--format=', 'main').split('\n').sort(), ['public/uploads/0123456789abcdef0123.webp', 'src/data/published.json']);
   assert.match(git(root, 'status', '--porcelain'), /code\.js/);
-  assert.equal((await publishFromDisk(root, { content, files: [upload] })).unchanged, true);
+  assert.equal((await publishFromDisk(root, { content, files: [upload], base: onDisk(root) })).unchanged, true);
 });
 
 test('refuses unpushed commits and unsafe file names', async t => {
@@ -68,10 +70,12 @@ test('pulls newer code but refuses to overwrite content published elsewhere', as
   writeFileSync(path.join(other, 'code.js'), 'newer\n');
   git(other, 'commit', '-am', 'code');
   git(other, 'push', 'origin', 'main');
-  assert.equal((await publishFromDisk(root, { content })).uploads, 0);
+  assert.equal((await publishFromDisk(root, { content, base: onDisk(root) })).uploads, 0);
+  const old = onDisk(root);
   git(other, 'pull', 'origin', 'main');
   writeFileSync(path.join(other, 'src/data/published.json'), '{"x":1}\n');
   git(other, 'commit', '-am', 'content');
   git(other, 'push', 'origin', 'main');
-  await assert.rejects(publishFromDisk(root, { content }), /somewhere else/);
+  await assert.rejects(publishFromDisk(root, { content, base: old }), /newer content/);
+  await assert.rejects(publishFromDisk(root, { content }), /newer content/);
 });

@@ -1,10 +1,12 @@
 // Dev-server only: publishes the admin draft with this computer's own git sign-in, so no token is needed.
 import { execFile } from 'node:child_process';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { watchFile, unwatchFile } from 'node:fs';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 import { Buffer } from 'node:buffer';
 import { promisify } from 'node:util';
+import { STALE_MESSAGE, fingerprint } from '../src/data/fingerprint.js';
 
 const run = promisify(execFile);
 const CONTENT = 'src/data/published.json';
@@ -17,7 +19,7 @@ export function isLocalRequest({ host = '', origin = '', 'x-local-publish': mark
   return LOCAL_HOST.test(host) && origin === `http://${host}` && marker === '1' && type.startsWith('application/json');
 }
 
-export async function publishFromDisk(root, { content, files = [] }, branch = 'main') {
+export async function publishFromDisk(root, { content, files = [], base }, branch = 'main') {
   if (!content || typeof content !== 'object' || !content.en || !content.ar) throw new Error('The draft is incomplete.');
   if (!Array.isArray(files) || files.some(f => !UPLOAD.test(f?.path) || typeof f.base64 !== 'string')) throw new Error('An upload has an unexpected name.');
 
@@ -28,13 +30,9 @@ export async function publishFromDisk(root, { content, files = [] }, branch = 'm
   const [behind, ahead] = (await git('rev-list', '--left-right', '--count', `origin/${branch}...HEAD`)).split(/\s+/).map(Number);
   // A push sends every local commit, so never publish on top of unpushed work.
   if (ahead) throw new Error('This computer has commits that are not on GitHub yet. Push or remove them first.');
-  if (behind) {
-    // Pulling newer content and then writing this draft over it would silently lose it.
-    if (await git('diff', '--name-only', `HEAD..origin/${branch}`, '--', CONTENT)) {
-      throw new Error('Content was published from somewhere else. Back up your draft, run "git pull", then restore or redo your changes.');
-    }
-    await git('merge', '--ff-only', `origin/${branch}`);
-  }
+  if (behind) await git('merge', '--ff-only', `origin/${branch}`);
+  // Writing a draft made from older content would silently undo whatever was published since.
+  if (fingerprint(JSON.parse(await readFile(path.join(root, CONTENT), 'utf8'))) !== base) throw new Error(STALE_MESSAGE);
 
   const paths = [CONTENT];
   for (const file of files) {
@@ -65,6 +63,11 @@ export default function localPublish() {
     name: 'local-publish',
     apply: 'serve',
     configureServer(server) {
+      // The main watcher ignores this file to avoid reloading mid-publish. Without this the
+      // server would keep serving an old copy after a git pull.
+      const content = path.join(server.config.root, CONTENT);
+      watchFile(content, { interval: 1000 }, () => server.moduleGraph.onFileChange(content.replace(/\\/g, '/')));
+      server.httpServer?.on('close', () => unwatchFile(content));
       server.middlewares.use((req, res, next) => {
         if (!req.url?.endsWith('/__publish') || req.method !== 'POST') { next(); return; }
         const reply = (status, body) => {

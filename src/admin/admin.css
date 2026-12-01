@@ -215,3 +215,5 @@
 .adm .mini-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; height:30px; }
 .adm .mini-cards span { display:flex; align-items:flex-end; padding:5px; }
 .adm .mini-cards i { width:50%; height:3px; padding:0; }
+.adm .conflict { display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:10px 20px; background:#3a2d10; border-bottom:1px solid #f0c674; }
+.adm .conflict span { flex:1; min-width:260px; }

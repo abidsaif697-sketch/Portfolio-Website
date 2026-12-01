@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { publishLocal } from './github';
-import { BASE } from '../data/siteState';
+import { BASE, markPublished, publishedPrint } from '../data/siteState';
 
 const POLL_MS = 25000;
 const MAX_POLLS = 14;
@@ -44,7 +44,8 @@ export function useQuickPublish(state, onPublished) {
     clearTimeout(timer.current);
     setToast({ kind: 'busy', text: 'Sending to GitHub…' });
     try {
-      const result = await publishLocal(state, BASE);
+      const result = await publishLocal(state, BASE, publishedPrint());
+      markPublished(result.content);
       onPublished(state);
       if (result.unchanged) setToast({ kind: 'ok', text: 'Nothing new to publish.' });
       else {

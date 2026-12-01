@@ -3,6 +3,7 @@ import { REVIEWS_EN, REVIEWS_AR } from './reviews';
 import { TEXT_EN, TEXT_AR } from './defaultText';
 import { SEO_DEFAULTS } from './seo';
 import published from './published.json';
+import { fingerprint } from './fingerprint';
 import { DEFAULT_THEME, SECTION_IDS, merge, toUrls, normalizeSections } from './siteModel';
 
 export const BASE = import.meta.env.BASE_URL;
@@ -25,3 +26,8 @@ export function hydrate(saved) {
 }
 
 export const PUBLISHED_STATE = hydrate(published);
+
+// The version of the published content this page knows about.
+let known = fingerprint(published);
+export const publishedPrint = () => known;
+export const markPublished = raw => { known = fingerprint(raw); };

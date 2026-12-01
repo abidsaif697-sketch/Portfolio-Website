@@ -3,7 +3,7 @@ import { Download, Upload, X } from 'lucide-react';
 import { listVersions, loadVersion, publish, publishLocal } from './github';
 import { findWarnings, summarizeChanges } from './review';
 import { mediaUsage, isVideo } from './media';
-import { BASE, PUBLISHED_STATE, hydrate } from '../data/siteState';
+import { BASE, PUBLISHED_STATE, hydrate, markPublished, publishedPrint } from '../data/siteState';
 import { toAssets, validateState } from '../data/siteModel';
 
 const REPO_KEY = 'portfolio_admin_repo';
@@ -113,8 +113,10 @@ export function PublishDialog({ state, onPublished, onClose }) {
     if (IS_LOCAL) {
       setStatus({ busy: true, step: 'Publishing from this computer…', error: '', result: null });
       try {
-        setStatus({ busy: false, step: '', error: '', result: await publishLocal(state, BASE) });
-        onPublished();
+        const result = await publishLocal(state, BASE, publishedPrint());
+        markPublished(result.content);
+        setStatus({ busy: false, step: '', error: '', result });
+        onPublished(state);
       } catch (error) {
         setStatus({ busy: false, step: '', error: error.message, result: null });
       }
@@ -126,10 +128,11 @@ export function PublishDialog({ state, onPublished, onClose }) {
     (remember ? localStorage : sessionStorage).setItem(TOKEN_KEY, token.trim());
     setStatus({ busy: true, step: 'Starting…', error: '', result: null });
     try {
-      const result = await publish({ ...repo, token: token.trim() }, state, BASE, step => setStatus(s => ({ ...s, step })));
+      const result = await publish({ ...repo, token: token.trim() }, state, BASE, step => setStatus(s => ({ ...s, step })), publishedPrint());
+      markPublished(result.content);
       setStatus({ busy: false, step: '', error: '', result });
       setStored(true);
-      onPublished();
+      onPublished(state);
     } catch (error) {
       // A rejected token is useless, so forget it and ask again.
       if (error.status === 401) forget();
