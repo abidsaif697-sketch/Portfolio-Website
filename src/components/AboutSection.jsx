@@ -24,7 +24,7 @@ export default function AboutSection() {
   const aiTools = parseRows(t.aiTools, ['icon', 'name']);
   const certs = parseRows(t.certs, ['year', 'title', 'org']);
 
-  const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
+  const pad = isMobile ? '56px 20px' : isTablet ? '64px 40px' : '80px 80px';
 
   return (
     <section id="about" ref={ref} style={{
@@ -60,7 +60,7 @@ export default function AboutSection() {
           display: 'grid',
           gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr',
           gap: isMobile ? '40px' : '80px',
-          alignItems: 'start', marginBottom: isMobile ? '52px' : '80px',
+          alignItems: 'start', marginBottom: isMobile ? '36px' : '48px',
         }}>
           <motion.h2 variants={fadeUp} style={{
             fontFamily: 'var(--font-display)', fontWeight: 900,
@@ -92,7 +92,7 @@ export default function AboutSection() {
           display: 'grid',
           gridTemplateColumns: isMobile ? 'repeat(2, 1fr)' : 'repeat(4, 1fr)',
           borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)',
-          marginBottom: isMobile ? '52px' : '80px',
+          marginBottom: isMobile ? '36px' : '48px',
         }}>
           {stats.map(({ value, label }, i) => (
             <div key={label} style={{
@@ -135,7 +135,7 @@ export default function AboutSection() {
               </motion.div>
             ))}
           </div>
-          <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.7, color: 'var(--text-muted)', maxWidth: '60ch', marginBottom: '72px' }}>{t.aiNote}</p>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.7, color: 'var(--text-muted)', maxWidth: '60ch', marginBottom: '48px' }}>{t.aiNote}</p>
         </motion.div>
         )}
 

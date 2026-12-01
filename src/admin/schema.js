@@ -26,7 +26,7 @@ const section = (title, ...rows) => rows.map(([key, label, type], i) => f(key, l
 FORMS.text = { group: 'text', fields: [
   ...section('Hero headline', ['heroKicker', 'Small line above'], ['heroHeading', 'Headline', T], ['heroRoles', 'Roles line'], ['heroContact', 'Second button'], ['heroProof', 'Numbers (value | label)', T]),
   ...section('Menu and footer', ['navWork', 'Work link'], ['navExperience', 'Experience link'], ['navAbout', 'About link'], ['navContact', 'Contact link'], ['hireMe', 'Hire button'], ['footerBlurb', 'Footer line']),
-  ...section('Selected work', ['workLabel', 'Small label'], ['workHeading', 'Heading', T], ['workIntro', 'Intro', T], ['workAll', 'All projects'], ['viewProject', 'View button']),
+  ...section('Selected work', ['workLabel', 'Small label'], ['workHeading', 'Heading', T], ['workIntro', 'Intro', T], ['workAll', 'All projects'], ['viewProject', 'View button'], ['filterAll', 'Filter: all'], ['filterUiux', 'Filter: UI/UX'], ['filterSocial', 'Filter: social'], ['filterBranding', 'Filter: branding'], ['filterConcepts', 'Filter: concepts'], ['showAll', 'Show all button'], ['showLess', 'Show fewer button']),
   ...section('Experience', ['experienceLabel', 'Small label'], ['experienceHeading', 'Heading', T], ['highlightsTitle', 'Highlights title'], ['toolsTitle', 'Tools title']),
   ...section('About', ['aboutLabel', 'Small label'], ['aboutHeading', 'Heading', T], ['aboutFirst', 'First paragraph', T], ['aboutSecond', 'Second paragraph', T],
     ['educationTitle', 'Education title'], ['degree', 'Degree'], ['school', 'School and dates'], ['disciplines', 'Skill chips', 'tags'], ['stats', 'Numbers (value | label)', T],

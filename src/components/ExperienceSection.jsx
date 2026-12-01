@@ -127,7 +127,7 @@ export default function ExperienceSection() {
   const { isMobile, isTablet } = useBreakpoint();
   const jobs = content.experience;
 
-  const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
+  const pad = isMobile ? '56px 20px' : isTablet ? '64px 40px' : '80px 80px';
 
   return (
     <section id="experience" ref={ref} style={{
@@ -148,7 +148,7 @@ export default function ExperienceSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          style={{ marginBottom: '72px' }}
+          style={{ marginBottom: '40px' }}
         >
           <p className="section-label">{t.experienceLabel}</p>
           <h2 style={{

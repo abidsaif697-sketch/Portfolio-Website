@@ -2,6 +2,7 @@
 // Lists use one entry per line, with | between the parts.
 
 export const TEXT_EN = {
+  filterAll: 'All', filterUiux: 'UI/UX', filterSocial: 'Social Media', filterBranding: 'Branding', filterConcepts: 'Concepts', showAll: 'Show all projects', showLess: 'Show fewer',
   aiTitle: 'AI in My Workflow',
   aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',
   aiNote: 'I use AI to speed up research, ideation and prototyping. The design decisions are mine.',
@@ -37,6 +38,7 @@ export const TEXT_EN = {
 };
 
 export const TEXT_AR = {
+  filterAll: 'الكل', filterUiux: 'تصميم UI/UX', filterSocial: 'وسائل التواصل', filterBranding: 'الهوية البصرية', filterConcepts: 'مشاريع مفاهيمية', showAll: 'عرض جميع المشاريع', showLess: 'عرض أقل',
   aiTitle: 'الذكاء الاصطناعي في سير عملي',
   aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',
   aiNote: 'أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي.',

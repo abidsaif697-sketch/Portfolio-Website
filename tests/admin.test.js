@@ -16,6 +16,7 @@ import { missingParts, fillArabic, titleFromFile } from '../src/admin/projectToo
 import { locateText, locateImage, mirrorPath, arabicGaps } from '../src/admin/locate.js';
 import { duplicateIndexes } from '../src/admin/dedupe.js';
 import { absoluteUrl, injectHead, seoChecks, seoScore } from '../src/data/seo.js';
+import { pickFeatured, projectGroups } from '../src/data/siteModel.js';
 import { parseRich, parseRows, visibleProjects } from '../src/data/siteModel.js';
 
 const list = () => [{ id: '01', title: 'A' }, { id: '02', title: 'B' }];
@@ -259,4 +260,13 @@ test('suggestions raise the SEO score', () => {
   const before = seoChecks(seoState({}));
   const patch = Object.fromEntries(before.filter(c => !c.ok && c.suggest).map(c => [c.suggest.key, c.suggest.value]));
   assert.ok(seoScore(seoChecks(seoState(patch))) > seoScore(before));
+});
+
+test('projects fall into filter groups and three are featured', () => {
+  assert.deepEqual(projectGroups({ category: 'Concept Project (Unofficial)', tags: ['UI/UX'] }), ['uiux', 'concepts']);
+  assert.deepEqual(projectGroups({ category: 'Branding & Social Media', tags: [] }), ['social', 'branding']);
+  assert.deepEqual(projectGroups({ category: 'Infographic Design' }), []);
+  const list = [{ n: 1 }, { n: 2, featured: true }, { n: 3 }, { n: 4 }];
+  assert.deepEqual(pickFeatured(list).map(p => p.n), [2]);
+  assert.deepEqual(pickFeatured(list.map(p => ({ n: p.n }))).map(p => p.n), [1, 2, 3]);
 });

@@ -1,0 +1,42 @@
+.work { background: var(--bg-dark); padding: clamp(64px, 6vw, 88px) clamp(20px, 5.5vw, 80px) clamp(56px, 5.5vw, 80px); }
+.work-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; margin-bottom: 40px; }
+.work-head h2 { font: 900 clamp(38px, 6vw, 88px)/1 var(--font-display); letter-spacing: -0.03em; color: var(--text-light); }
+:root[lang="ar"] .work-head h2 { letter-spacing: 0; line-height: 1.25; }
+.work-intro { font: 400 14px/1.7 var(--font-body); color: var(--text-muted); max-width: 300px; }
+
+.work-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+.work-filters button { min-height: 44px; padding: 0 22px; border-radius: 100px; border: 1px solid var(--border-h); background: transparent; color: var(--text-light); font: 600 13px var(--font-display); cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+.work-filters button:hover { border-color: var(--accent); }
+.work-filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+.work-featured, .work-grid { list-style: none; display: grid; gap: 24px; }
+.work-featured { margin-bottom: 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.work-featured .large { grid-column: 1 / -1; }
+.work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.work-card button { display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; border: 0; background: none; text-align: start; cursor: pointer; color: inherit; }
+.work-art { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 16px; background: var(--bg-card); border: 1px solid var(--border); }
+/* The lead project keeps a screen shape so slide covers are not cut off. */
+.work-card.large .work-art { aspect-ratio: 16 / 9; }
+.work-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease-expo); }
+.work-view { position: absolute; inset-block-end: 14px; inset-inline-start: 14px; padding: 9px 18px; border-radius: 100px; background: var(--accent); color: var(--on-accent); font: 700 12px var(--font-display); opacity: 0; transform: translateY(6px); transition: opacity 0.25s, transform 0.25s; }
+.work-card button:hover img, .work-card button:focus-visible img { transform: scale(1.04); }
+.work-card button:hover .work-view, .work-card button:focus-visible .work-view { opacity: 1; transform: none; }
+.work-card button:focus-visible { outline: none; }
+.work-card button:focus-visible .work-art { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.work-meta { display: block; padding: 14px 2px 0; }
+.work-meta small { display: block; margin-bottom: 6px; font: 600 10px var(--font-body); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+:root[lang="ar"] .work-meta small { letter-spacing: 0; font-size: 12px; }
+.work-meta strong { display: block; font: 700 17px/1.35 var(--font-display); color: var(--text-light); }
+.work-card.large .work-meta strong { font-size: clamp(20px, 2.2vw, 30px); }
+
+.work-more { display: block; margin: 40px auto 0; min-height: 52px; padding: 0 34px; border-radius: 100px; border: 1.5px solid var(--accent); background: transparent; color: var(--text-light); font: 700 14px var(--font-display); cursor: pointer; }
+.work-more:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+
+@media (max-width: 1000px) {
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .work-featured, .work-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -87,7 +87,7 @@ function shapeCss(theme) {
     ? `[style*="border-radius: 100px"]{border-radius:${radius[0]}!important}[style*="border-radius: 12px"],[style*="border-radius: 16px"],[style*="border-radius: 20px"],[style*="border-radius: 24px"]{border-radius:${radius[1]}!important}.chip{border-radius:${radius[0]}}`
     : '';
   const spacing = space
-    ? `main section[id]{padding-top:calc(clamp(100px,11vw,160px) * ${space})!important;padding-bottom:calc(clamp(100px,11vw,160px) * ${space})!important}`
+    ? `main section[id]{padding-top:calc(clamp(56px,5.5vw,80px) * ${space})!important;padding-bottom:calc(clamp(56px,5.5vw,80px) * ${space})!important}`
     : '';
   const motion = theme.motion === 'reduced'
     ? '*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}'
@@ -145,3 +145,18 @@ export const parseRows = (text, keys) => String(text ?? '').split('\n').filter(l
 
 /** What visitors see: hidden projects removed, featured ones first, otherwise in editor order. */
 export const visibleProjects = projects => projects.filter(p => !p.hidden).sort((a, b) => Number(!!b.featured) - Number(!!a.featured));
+
+export const PROJECT_GROUPS = ['uiux', 'social', 'branding', 'concepts'];
+const GROUP_WORDS = { uiux: /ui\/ux|app design|app redesign/i, social: /social|\bads?\b/i, branding: /brand|identity/i, concepts: /concept/i };
+
+/** Which filter tabs a project belongs to, judged from its English category and tags. */
+export function projectGroups(project) {
+  const words = [project.category, ...(project.tags || [])].join(' | ');
+  return PROJECT_GROUPS.filter(group => GROUP_WORDS[group].test(words));
+}
+
+/** Up to three large cards: the ones marked featured, or the first three if none are. */
+export function pickFeatured(projects) {
+  const marked = projects.filter(p => p.featured);
+  return (marked.length ? marked : projects).slice(0, 3);
+}

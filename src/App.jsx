@@ -43,7 +43,7 @@ function Footer() {
     { label: 'Email',    href: `mailto:${content.contact.email}` },
   ];
   return (
-    <footer style={{ background: 'var(--bg-card)', padding: isMobile ? '60px 20px 40px' : isTablet ? '70px 40px 44px' : '80px 80px 52px', borderTop: '1px solid var(--border)' }}>
+    <footer style={{ background: 'var(--bg-card)', padding: isMobile ? '48px 20px 32px' : isTablet ? '52px 40px 36px' : '56px 80px 36px', borderTop: '1px solid var(--border)' }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'grid', gridTemplateColumns: isMobile ? '1fr' : isTablet ? '1fr 1fr' : '1.5fr 1fr 1fr', gap: isMobile ? '48px' : '80px', alignItems: 'start', marginBottom: '60px' }}>
         <div>
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '26px', letterSpacing: '-0.04em', color: 'var(--text-light)', marginBottom: '6px' }}>{content.nav.name}</div>

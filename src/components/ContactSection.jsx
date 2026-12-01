@@ -34,7 +34,7 @@ export default function ContactSection() {
     }
   };
 
-  const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
+  const pad = isMobile ? '56px 20px' : isTablet ? '64px 40px' : '80px 80px';
 
   const inputStyle = {
     width: '100%', background: 'transparent',
@@ -52,7 +52,7 @@ export default function ContactSection() {
     }}>
       {/* Company ticker */}
       <div style={{
-        overflow: 'hidden', marginBottom: isMobile ? '60px' : '120px',
+        overflow: 'hidden', marginBottom: isMobile ? '40px' : '56px',
         borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)',
         padding: '18px 0',
       }}>
@@ -86,7 +86,7 @@ export default function ContactSection() {
           <div style={{
             display: 'grid',
             gridTemplateColumns: isMobile ? '1fr' : isTablet ? '1fr' : '1fr 1fr',
-            gap: isMobile ? '56px' : isTablet ? '56px' : '100px',
+            gap: isMobile ? '40px' : isTablet ? '48px' : '80px',
             alignItems: 'start',
           }}>
 

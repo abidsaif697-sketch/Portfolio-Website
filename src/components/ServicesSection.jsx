@@ -77,7 +77,7 @@ export default function ServicesSection() {
   const { isMobile, isTablet } = useBreakpoint();
   const services = content.services;
 
-  const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
+  const pad = isMobile ? '56px 20px' : isTablet ? '64px 40px' : '80px 80px';
 
   return (
     <section id="services" ref={ref} style={{ background: 'var(--bg-dark)', padding: pad, position: 'relative', overflow: 'hidden' }}>
@@ -101,7 +101,7 @@ export default function ServicesSection() {
             fontFamily: 'var(--font-display)', fontWeight: 900,
             fontSize: isMobile ? 'clamp(36px, 10vw, 60px)' : 'clamp(42px, 6vw, 86px)',
             lineHeight: 1.0, letterSpacing: '-0.04em', color: 'var(--text-light)',
-            marginBottom: isMobile ? '48px' : '80px',
+            marginBottom: isMobile ? '32px' : '40px',
           }}>
             <Rich text={t.servicesHeading} mark={{ color: 'var(--accent)' }} />
           </h2>

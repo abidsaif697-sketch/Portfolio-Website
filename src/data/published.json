@@ -34,421 +34,6 @@
     },
     "projects": [
       {
-        "id": "01",
-        "category": "Social Media Campaign",
-        "title": "Prime Social Media Campaign 2024",
-        "company": "Abid Saif · Freelance",
-        "year": "2024",
-        "desc": "A social media campaign built around one creative concept and carried consistently across posts, stories and promotional assets.",
-        "tags": [
-          "Social Media",
-          "Campaign",
-          "Art Direction"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
-        "screens": [
-          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
-          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
-          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
-          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
-          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
-          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
-          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
-        ]
-      },
-      {
-        "id": "02",
-        "category": "Branding & Social Media",
-        "title": "Kulud Pharmacy Social Media Rebranding",
-        "company": "Kulud Pharmacy · Qatar",
-        "year": "2024",
-        "desc": "A refreshed social media identity for Kulud Pharmacy in Qatar, with a new grid system, colour palette and post templates for every channel.",
-        "tags": [
-          "Branding",
-          "Social Media",
-          "Design System"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
-        "screens": [
-          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
-          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
-        ]
-      },
-      {
-        "id": "03",
-        "category": "Social Media Design",
-        "title": "Social Media Campaigns 2024",
-        "company": "Abid Saif · Freelance",
-        "year": "2024",
-        "desc": "Campaign concepts and post series designed for a range of clients and product launches during 2024.",
-        "tags": [
-          "Social Media",
-          "Campaign"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
-        "screens": [
-          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
-          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
-          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
-          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
-          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
-          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
-          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
-          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
-          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
-          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
-          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
-          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
-          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
-          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
-        ]
-      },
-      {
-        "id": "04",
-        "category": "Arabic Ad Design",
-        "title": "Arabic Social Media Ad Design",
-        "company": "Abid Saif · Freelance",
-        "year": "2024",
-        "desc": "Arabic-first social media advertising that balances bilingual typography with right-to-left layout.",
-        "tags": [
-          "Social Media",
-          "Arabic Typography",
-          "Ads"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
-        "screens": [
-          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
-        ]
-      },
-      {
-        "id": "05",
-        "category": "Healthcare Social Media",
-        "title": "Kulud Pharmacy Social Media Design",
-        "company": "Kulud Pharmacy · Qatar",
-        "year": "2023–Now",
-        "desc": "Ongoing social media design for Kulud Pharmacy, a healthcare brand with 100+ branches in Qatar: promotions, health-awareness posts and seasonal campaigns.",
-        "tags": [
-          "Social Media",
-          "Healthcare",
-          "Branding"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
-        "screens": [
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
-        ]
-      },
-      {
-        "id": "06",
-        "category": "Corporate Social Media",
-        "title": "Atlantis BPO Social Media Design",
-        "company": "Atlantis Tech · USA",
-        "year": "2023",
-        "desc": "Clean corporate social media visuals presenting Atlantis BPO’s outsourcing services.",
-        "tags": [
-          "Social Media",
-          "Corporate"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
-        "screens": [
-          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
-          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
-          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
-        ]
-      },
-      {
-        "id": "07",
-        "category": "App Marketing",
-        "title": "Marcha App Launch Campaign",
-        "company": "Atlantis Tech · USA",
-        "year": "2023",
-        "desc": "Launch creative for the Marcha app that introduces the product and its core booking features to new users.",
-        "tags": [
-          "Social Media",
-          "App Marketing"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
-        "screens": [
-          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
-          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
-        ]
-      },
-      {
-        "id": "08",
-        "category": "Concept Project (Unofficial)",
-        "title": "Nokia Concept Promotional Designs",
-        "company": "Personal Project",
-        "year": "2023",
-        "desc": "A self-initiated, unofficial concept exploring promotional design for Nokia through product-led compositions and bold typography.",
-        "tags": [
-          "Concept",
-          "Art Direction"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
-        "screens": [
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
-        ]
-      },
-      {
-        "id": "09",
-        "category": "Concept Project (Unofficial)",
-        "title": "Design Challenge: Famous Brands",
-        "company": "Personal Project",
-        "year": "2023",
-        "desc": "An unofficial design exercise rethinking the social media presence of well-known brands to test new layout and identity ideas.",
-        "tags": [
-          "Concept",
-          "Branding"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
-        "screens": [
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
-        ]
-      },
-      {
-        "id": "10",
-        "category": "Social Media Design",
-        "title": "Webber Naturals Social Media Design",
-        "company": "Webber Naturals",
-        "year": "2023",
-        "desc": "Product-led social media posts for Webber Naturals, a wellness and supplements brand.",
-        "tags": [
-          "Social Media",
-          "Wellness"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
-        "screens": [
-          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
-        ]
-      },
-      {
-        "id": "11",
-        "category": "Social Media Design",
-        "title": "RK Organics Social Media Design",
-        "company": "Rk Organics · Collaboration",
-        "year": "2023",
-        "desc": "Social media visual design for RK Organics, created in collaboration with a fellow designer.",
-        "tags": [
-          "Social Media",
-          "Collaboration"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
-        "screens": [
-          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
-        ]
-      },
-      {
-        "id": "12",
-        "category": "Real Estate Marketing",
-        "title": "Khuld Builders Real Estate Social Media",
-        "company": "Khuld Builders & Developers · Pakistan",
-        "year": "2021–2022",
-        "desc": "A consistent set of post templates and brand visuals supporting real estate campaigns for Khuld Builders & Developers.",
-        "tags": [
-          "Social Media",
-          "Real Estate",
-          "Branding"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
-        "screens": [
-          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
-          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
-        ]
-      },
-      {
-        "id": "13",
-        "category": "UI/UX Design",
-        "title": "Revivee EV Charging App: UI Style Guide",
-        "company": "Revivee · Personal Project",
-        "year": "2023",
-        "desc": "A UI style guide for Revivee, an EV charger-sharing app, covering colour, typography, icons and reusable components.",
-        "tags": [
-          "UI/UX",
-          "App Design",
-          "Style Guide"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
-        "screens": [
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
-        ]
-      },
-      {
-        "id": "14",
-        "category": "UI/UX Design",
-        "title": "Ride-Sharing App UI/UX Design",
-        "company": "QIDMS International · Qatar",
-        "year": "2023",
-        "desc": "UI/UX design of the key user journeys and screens for a ride-sharing app, with QIDMS International.",
-        "tags": [
-          "UI/UX",
-          "App Design",
-          "Mobility"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
-        "screens": [
-          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
-        ]
-      },
-      {
-        "id": "15",
-        "category": "Social Media Design",
-        "title": "Khaalis Social Media Design, Saudi Arabia",
-        "company": "Khaalis · Saudi Arabia",
-        "year": "2023",
-        "desc": "Social media posts for Khaalis, tailored to the Saudi Arabian market and its audience.",
-        "tags": [
-          "Social Media",
-          "Arabic Market",
-          "Branding"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
-        "screens": [
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
-        ]
-      },
-      {
-        "id": "16",
-        "category": "UI/UX Design",
-        "title": "Resumee: Resume Builder App UI/UX",
-        "company": "QIDMS International · Qatar",
-        "year": "2023",
-        "desc": "UI/UX design for Resumee, an app for building professional resumes, with QIDMS International.",
-        "tags": [
-          "UI/UX",
-          "App Design",
-          "Figma"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
-        "screens": [
-          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
-          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
-          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
-        ]
-      },
-      {
-        "id": "17",
-        "category": "Infographic Design",
-        "title": "Meat Cuts Infographic",
-        "company": "QIDMS International · Qatar",
-        "year": "2020",
-        "desc": "An illustrated infographic showing cuts of meat as a clear visual and educational reference.",
-        "tags": [
-          "Infographic",
-          "Illustration"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
-        "screens": [
-          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
-          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
-          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
-        ]
-      },
-      {
         "category": "Concept Project (Unofficial)",
         "title": "Metrash App Redesign Concept",
         "company": "",
@@ -498,7 +83,439 @@
         ],
         "hidden": false,
         "featured": true,
-        "id": "18"
+        "id": "01"
+      },
+      {
+        "id": "02",
+        "category": "UI/UX Design",
+        "title": "Revivee EV Charging App: UI Style Guide",
+        "company": "Revivee · Personal Project",
+        "year": "2023",
+        "desc": "A UI style guide for Revivee, an EV charger-sharing app, covering colour, typography, icons and reusable components.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Style Guide"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+        "screens": [
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
+        ],
+        "featured": true
+      },
+      {
+        "id": "03",
+        "category": "UI/UX Design",
+        "title": "Ride-Sharing App UI/UX Design",
+        "company": "QIDMS International · Qatar",
+        "year": "2023",
+        "desc": "UI/UX design of the key user journeys and screens for a ride-sharing app, with QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Mobility"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+        "screens": [
+          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
+        ],
+        "featured": true
+      },
+      {
+        "id": "04",
+        "category": "Social Media Campaign",
+        "title": "Prime Social Media Campaign 2024",
+        "company": "Abid Saif · Freelance",
+        "year": "2024",
+        "desc": "A social media campaign built around one creative concept and carried consistently across posts, stories and promotional assets.",
+        "tags": [
+          "Social Media",
+          "Campaign",
+          "Art Direction"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+        "screens": [
+          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
+          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
+          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
+          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
+          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
+          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "05",
+        "category": "Branding & Social Media",
+        "title": "Kulud Pharmacy Social Media Rebranding",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2024",
+        "desc": "A refreshed social media identity for Kulud Pharmacy in Qatar, with a new grid system, colour palette and post templates for every channel.",
+        "tags": [
+          "Branding",
+          "Social Media",
+          "Design System"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+        "screens": [
+          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
+          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "06",
+        "category": "Social Media Design",
+        "title": "Social Media Campaigns 2024",
+        "company": "Abid Saif · Freelance",
+        "year": "2024",
+        "desc": "Campaign concepts and post series designed for a range of clients and product launches during 2024.",
+        "tags": [
+          "Social Media",
+          "Campaign"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+        "screens": [
+          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
+          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
+          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
+          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
+          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
+          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
+          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "07",
+        "category": "Arabic Ad Design",
+        "title": "Arabic Social Media Ad Design",
+        "company": "Abid Saif · Freelance",
+        "year": "2024",
+        "desc": "Arabic-first social media advertising that balances bilingual typography with right-to-left layout.",
+        "tags": [
+          "Social Media",
+          "Arabic Typography",
+          "Ads"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+        "screens": [
+          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "08",
+        "category": "Healthcare Social Media",
+        "title": "Kulud Pharmacy Social Media Design",
+        "company": "Kulud Pharmacy · Qatar",
+        "year": "2023–Now",
+        "desc": "Ongoing social media design for Kulud Pharmacy, a healthcare brand with 100+ branches in Qatar: promotions, health-awareness posts and seasonal campaigns.",
+        "tags": [
+          "Social Media",
+          "Healthcare",
+          "Branding"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+        "screens": [
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "09",
+        "category": "Corporate Social Media",
+        "title": "Atlantis BPO Social Media Design",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "Clean corporate social media visuals presenting Atlantis BPO’s outsourcing services.",
+        "tags": [
+          "Social Media",
+          "Corporate"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+        "screens": [
+          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "10",
+        "category": "App Marketing",
+        "title": "Marcha App Launch Campaign",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "Launch creative for the Marcha app that introduces the product and its core booking features to new users.",
+        "tags": [
+          "Social Media",
+          "App Marketing"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+        "screens": [
+          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
+        ],
+        "featured": false
+      },
+      {
+        "id": "11",
+        "category": "Concept Project (Unofficial)",
+        "title": "Nokia Concept Promotional Designs",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "A self-initiated, unofficial concept exploring promotional design for Nokia through product-led compositions and bold typography.",
+        "tags": [
+          "Concept",
+          "Art Direction"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+        "screens": [
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "12",
+        "category": "Concept Project (Unofficial)",
+        "title": "Design Challenge: Famous Brands",
+        "company": "Personal Project",
+        "year": "2023",
+        "desc": "An unofficial design exercise rethinking the social media presence of well-known brands to test new layout and identity ideas.",
+        "tags": [
+          "Concept",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+        "screens": [
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "13",
+        "category": "Social Media Design",
+        "title": "Webber Naturals Social Media Design",
+        "company": "Webber Naturals",
+        "year": "2023",
+        "desc": "Product-led social media posts for Webber Naturals, a wellness and supplements brand.",
+        "tags": [
+          "Social Media",
+          "Wellness"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+        "screens": [
+          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "14",
+        "category": "Social Media Design",
+        "title": "RK Organics Social Media Design",
+        "company": "Rk Organics · Collaboration",
+        "year": "2023",
+        "desc": "Social media visual design for RK Organics, created in collaboration with a fellow designer.",
+        "tags": [
+          "Social Media",
+          "Collaboration"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
+        "screens": [
+          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
+        ],
+        "featured": false
+      },
+      {
+        "id": "15",
+        "category": "Real Estate Marketing",
+        "title": "Khuld Builders Real Estate Social Media",
+        "company": "Khuld Builders & Developers · Pakistan",
+        "year": "2021–2022",
+        "desc": "A consistent set of post templates and brand visuals supporting real estate campaigns for Khuld Builders & Developers.",
+        "tags": [
+          "Social Media",
+          "Real Estate",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+        "screens": [
+          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "16",
+        "category": "Social Media Design",
+        "title": "Khaalis Social Media Design, Saudi Arabia",
+        "company": "Khaalis · Saudi Arabia",
+        "year": "2023",
+        "desc": "Social media posts for Khaalis, tailored to the Saudi Arabian market and its audience.",
+        "tags": [
+          "Social Media",
+          "Arabic Market",
+          "Branding"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+        "screens": [
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "17",
+        "category": "UI/UX Design",
+        "title": "Resumee: Resume Builder App UI/UX",
+        "company": "QIDMS International · Qatar",
+        "year": "2023",
+        "desc": "UI/UX design for Resumee, an app for building professional resumes, with QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Figma"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+        "screens": [
+          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "18",
+        "category": "Infographic Design",
+        "title": "Meat Cuts Infographic",
+        "company": "QIDMS International · Qatar",
+        "year": "2020",
+        "desc": "An illustrated infographic showing cuts of meat as a clear visual and educational reference.",
+        "tags": [
+          "Infographic",
+          "Illustration"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+        "screens": [
+          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
+          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
+        ],
+        "featured": false
       }
     ],
     "experience": [
@@ -802,421 +819,6 @@
     },
     "projects": [
       {
-        "id": "01",
-        "category": "حملة وسائل التواصل الاجتماعي",
-        "title": "حملة برايم على وسائل التواصل 2024",
-        "company": "عابد سيف · عمل حر",
-        "year": "2024",
-        "desc": "حملة على وسائل التواصل الاجتماعي مبنية على فكرة إبداعية واحدة، نُفذت باتساق عبر المنشورات والقصص والمواد الترويجية.",
-        "tags": [
-          "وسائل التواصل",
-          "حملة إعلانية",
-          "توجيه فني"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
-        "screens": [
-          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
-          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
-          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
-          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
-          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
-          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
-          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
-        ]
-      },
-      {
-        "id": "02",
-        "category": "الهوية البصرية ووسائل التواصل",
-        "title": "تجديد هوية صيدليات كلود على وسائل التواصل",
-        "company": "صيدليات كلود · قطر",
-        "year": "2024",
-        "desc": "تجديد الهوية البصرية لصيدليات كلود في قطر على وسائل التواصل، بنظام شبكي ولوحة ألوان وقوالب منشورات جديدة لجميع القنوات.",
-        "tags": [
-          "هوية بصرية",
-          "وسائل التواصل",
-          "نظام تصميم"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
-        "screens": [
-          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
-          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
-          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
-        ]
-      },
-      {
-        "id": "03",
-        "category": "تصميم وسائل التواصل",
-        "title": "حملات وسائل التواصل الاجتماعي 2024",
-        "company": "عابد سيف · عمل حر",
-        "year": "2024",
-        "desc": "أفكار حملات وسلاسل منشورات صُممت لعدد من العملاء وإطلاقات المنتجات خلال عام 2024.",
-        "tags": [
-          "وسائل التواصل",
-          "حملة إعلانية"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
-        "screens": [
-          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
-          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
-          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
-          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
-          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
-          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
-          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
-          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
-          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
-          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
-          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
-          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
-          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
-          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
-        ]
-      },
-      {
-        "id": "04",
-        "category": "تصميم الإعلانات العربية",
-        "title": "تصميم إعلانات عربية لوسائل التواصل",
-        "company": "عابد سيف · عمل حر",
-        "year": "2024",
-        "desc": "إعلانات لوسائل التواصل تبدأ من اللغة العربية، وتوازن بين الخطوط ثنائية اللغة والتخطيط من اليمين إلى اليسار.",
-        "tags": [
-          "وسائل التواصل",
-          "خطوط عربية",
-          "إعلانات"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
-        "screens": [
-          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
-          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
-        ]
-      },
-      {
-        "id": "05",
-        "category": "وسائل التواصل في القطاع الصحي",
-        "title": "تصاميم التواصل الاجتماعي لصيدليات كلود",
-        "company": "صيدليات كلود · قطر",
-        "year": "2023–Now",
-        "desc": "تصميم مستمر لمحتوى صيدليات كلود، وهي علامة صحية لها أكثر من 100 فرع في قطر: العروض والتوعية الصحية والحملات الموسمية.",
-        "tags": [
-          "وسائل التواصل",
-          "رعاية صحية",
-          "هوية بصرية"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
-        "screens": [
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
-          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
-        ]
-      },
-      {
-        "id": "06",
-        "category": "وسائل التواصل المؤسسية",
-        "title": "تصاميم التواصل الاجتماعي لأتلانتس BPO",
-        "company": "Atlantis Tech · USA",
-        "year": "2023",
-        "desc": "تصاميم مؤسسية أنيقة تعرض خدمات التعهيد لشركة Atlantis BPO على وسائل التواصل.",
-        "tags": [
-          "وسائل التواصل",
-          "مؤسسي"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
-        "screens": [
-          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
-          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
-          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
-          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
-        ]
-      },
-      {
-        "id": "07",
-        "category": "تسويق التطبيقات",
-        "title": "حملة إطلاق تطبيق مارشا",
-        "company": "Atlantis Tech · USA",
-        "year": "2023",
-        "desc": "تصاميم لإطلاق تطبيق Marcha تعرّف المستخدمين الجدد بالتطبيق وميزات الحجز الأساسية فيه.",
-        "tags": [
-          "وسائل التواصل",
-          "تسويق التطبيقات"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
-        "screens": [
-          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
-          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
-        ]
-      },
-      {
-        "id": "08",
-        "category": "مشروع مفاهيمي (غير رسمي)",
-        "title": "تصاميم ترويجية مفاهيمية لنوكيا",
-        "company": "مشروع شخصي",
-        "year": "2023",
-        "desc": "مشروع مفاهيمي شخصي وغير رسمي يستكشف التصاميم الترويجية لنوكيا بتكوينات تبرز المنتج وخطوط جريئة.",
-        "tags": [
-          "مشروع مفاهيمي",
-          "توجيه فني"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
-        "screens": [
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
-          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
-        ]
-      },
-      {
-        "id": "09",
-        "category": "مشروع مفاهيمي (غير رسمي)",
-        "title": "تحدي التصميم: علامات تجارية شهيرة",
-        "company": "مشروع شخصي",
-        "year": "2023",
-        "desc": "تمرين تصميم غير رسمي يعيد تصور حضور علامات معروفة على وسائل التواصل لتجربة أفكار جديدة في التخطيط والهوية.",
-        "tags": [
-          "مشروع مفاهيمي",
-          "هوية بصرية"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
-        "screens": [
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
-          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
-        ]
-      },
-      {
-        "id": "10",
-        "category": "تصميم وسائل التواصل",
-        "title": "تصاميم التواصل الاجتماعي لـ Webber Naturals",
-        "company": "Webber Naturals",
-        "year": "2023",
-        "desc": "منشورات تبرز المنتج لعلامة Webber Naturals المتخصصة في العافية والمكملات الغذائية.",
-        "tags": [
-          "وسائل التواصل",
-          "العافية"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
-        "screens": [
-          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
-          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
-        ]
-      },
-      {
-        "id": "11",
-        "category": "تصميم وسائل التواصل",
-        "title": "تصاميم التواصل الاجتماعي لـ RK Organics",
-        "company": "Rk Organics · Collaboration",
-        "year": "2023",
-        "desc": "تصاميم بصرية لعلامة RK Organics على وسائل التواصل، بالتعاون مع مصمم زميل.",
-        "tags": [
-          "وسائل التواصل",
-          "تعاون"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
-        "screens": [
-          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
-        ]
-      },
-      {
-        "id": "12",
-        "category": "التسويق العقاري",
-        "title": "التسويق العقاري لشركة خلد للإنشاءات",
-        "company": "Khuld Builders & Developers · Pakistan",
-        "year": "2021–2022",
-        "desc": "قوالب منشورات وهوية بصرية متسقة تدعم الحملات العقارية لشركة خلد للإنشاءات والتطوير.",
-        "tags": [
-          "وسائل التواصل",
-          "عقارات",
-          "هوية بصرية"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
-        "screens": [
-          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
-          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
-        ]
-      },
-      {
-        "id": "13",
-        "category": "تصميم UI/UX",
-        "title": "دليل الأسلوب لتطبيق Revivee لشحن السيارات الكهربائية",
-        "company": "Revivee · مشروع شخصي",
-        "year": "2023",
-        "desc": "دليل أسلوب لتطبيق Revivee لمشاركة شواحن السيارات الكهربائية، يشمل الألوان والخطوط والأيقونات والمكونات.",
-        "tags": [
-          "UI/UX",
-          "تصميم تطبيقات",
-          "دليل الأسلوب"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
-        "screens": [
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
-          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
-        ]
-      },
-      {
-        "id": "14",
-        "category": "تصميم UI/UX",
-        "title": "تصميم واجهة تطبيق مشاركة الرحلات",
-        "company": "QIDMS International · قطر",
-        "year": "2023",
-        "desc": "تصميم رحلات المستخدم الأساسية وشاشات تطبيق لمشاركة الرحلات، بالتعاون مع QIDMS International.",
-        "tags": [
-          "UI/UX",
-          "تصميم تطبيقات",
-          "تنقل"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
-        "screens": [
-          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
-          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
-        ]
-      },
-      {
-        "id": "15",
-        "category": "تصميم وسائل التواصل",
-        "title": "تصاميم التواصل الاجتماعي لعلامة خالص",
-        "company": "Khaalis · السعودية",
-        "year": "2023",
-        "desc": "منشورات لعلامة خالص مصممة خصيصاً للسوق السعودي وجمهوره.",
-        "tags": [
-          "وسائل التواصل",
-          "السوق العربي",
-          "هوية بصرية"
-        ],
-        "accent": "#d4826a",
-        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
-        "screens": [
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
-          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
-        ]
-      },
-      {
-        "id": "16",
-        "category": "تصميم UI/UX",
-        "title": "تطبيق Resumee لبناء السيرة الذاتية",
-        "company": "QIDMS International · قطر",
-        "year": "2023",
-        "desc": "تصميم واجهة وتجربة المستخدم لتطبيق Resumee لإنشاء السير الذاتية الاحترافية، بالتعاون مع QIDMS International.",
-        "tags": [
-          "UI/UX",
-          "تصميم تطبيقات",
-          "Figma"
-        ],
-        "accent": "#c9a96e",
-        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
-        "screens": [
-          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
-          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
-          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
-        ]
-      },
-      {
-        "id": "17",
-        "category": "تصميم إنفوجرافيك",
-        "title": "إنفوجرافيك قطع اللحوم",
-        "company": "QIDMS International · قطر",
-        "year": "2020",
-        "desc": "إنفوجرافيك مرسوم يوضح قطع اللحوم بوصفه مرجعاً بصرياً وتعليمياً واضحاً.",
-        "tags": [
-          "إنفوجرافيك",
-          "رسوم توضيحية"
-        ],
-        "accent": "#6e9e8f",
-        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
-        "screens": [
-          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
-          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
-          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
-        ]
-      },
-      {
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تصور لإعادة تصميم تطبيق مطراش",
         "company": "",
@@ -1266,7 +868,439 @@
         ],
         "hidden": false,
         "featured": true,
-        "id": "18"
+        "id": "01"
+      },
+      {
+        "id": "02",
+        "category": "تصميم UI/UX",
+        "title": "دليل الأسلوب لتطبيق Revivee لشحن السيارات الكهربائية",
+        "company": "Revivee · مشروع شخصي",
+        "year": "2023",
+        "desc": "دليل أسلوب لتطبيق Revivee لمشاركة شواحن السيارات الكهربائية، يشمل الألوان والخطوط والأيقونات والمكونات.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "دليل الأسلوب"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+        "screens": [
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/300647176561259.64c779a3de3d8.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/1c594a176561259.64c779a3d2e04.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b0b64a176561259.64c779a3dad16.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/7504f6176561259.64c779a3d72a7.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d1e187176561259.64c779a3df932.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/6a59ed176561259.64c779a3e1c03.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/457bb3176561259.64c779a3e0e2a.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/66d4c1176561259.64c779a3cf8e6.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4a996c176561259.64c779a3e4d64.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c31f66176561259.64c779a3e5d26.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/f9f9d7176561259.64c779a3e2907.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d66688176561259.64c779a3d1309.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/20c5de176561259.64c779a3d1fe1.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4e161b176561259.64c779a3e8abd.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/597a5c176561259.64c779a3d0553.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d19843176561259.64c779a3d4650.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/70283c176561259.64c779a3d98e0.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/b6bf9f176561259.64c779a3d3a65.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d0de30176561259.64c779a3d8126.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/03c663176561259.64c779a3dcfd4.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/dc7324176561259.64c779a3d8d98.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/42e1c1176561259.64c779a3dbdda.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/c93d24176561259.64c779a3e3c87.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a5511f176561259.64c779a3d55e2.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/a7931a176561259.64c779a3d6454.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d842a0176561259.64c779a3e7c5e.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/4898c2176561259.64c779a3e6bea.jpg",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/56d70c176561259.64c779a3ef075.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/12afde176561259.64c779a3eae0d.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/d8629c176561259.64c779a3f0136.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0b0f28176561259.64c779a3ee2e1.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
+          "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
+        ],
+        "featured": true
+      },
+      {
+        "id": "03",
+        "category": "تصميم UI/UX",
+        "title": "تصميم واجهة تطبيق مشاركة الرحلات",
+        "company": "QIDMS International · قطر",
+        "year": "2023",
+        "desc": "تصميم رحلات المستخدم الأساسية وشاشات تطبيق لمشاركة الرحلات، بالتعاون مع QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "تنقل"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+        "screens": [
+          "asset:portfolio/app-uiux-design-ridesharing-app/88d8ac173402883.64901238ed8d9.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d0b0dc173402883.64901238eee4f.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/d23af1173402883.64901238f2b55.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
+          "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
+        ],
+        "featured": true
+      },
+      {
+        "id": "04",
+        "category": "حملة وسائل التواصل الاجتماعي",
+        "title": "حملة برايم على وسائل التواصل 2024",
+        "company": "عابد سيف · عمل حر",
+        "year": "2024",
+        "desc": "حملة على وسائل التواصل الاجتماعي مبنية على فكرة إبداعية واحدة، نُفذت باتساق عبر المنشورات والقصص والمواد الترويجية.",
+        "tags": [
+          "وسائل التواصل",
+          "حملة إعلانية",
+          "توجيه فني"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+        "screens": [
+          "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
+          "asset:portfolio/prime-campaign-2024/0a1510204572777.66ab37001e36b.jpg",
+          "asset:portfolio/prime-campaign-2024/24f585204572777.66ab37001ffa5.jpg",
+          "asset:portfolio/prime-campaign-2024/5a52af204572777.66ab37001db1e.jpg",
+          "asset:portfolio/prime-campaign-2024/634022204572777.66ab37001ed75.jpg",
+          "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
+          "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "05",
+        "category": "الهوية البصرية ووسائل التواصل",
+        "title": "تجديد هوية صيدليات كلود على وسائل التواصل",
+        "company": "صيدليات كلود · قطر",
+        "year": "2024",
+        "desc": "تجديد الهوية البصرية لصيدليات كلود في قطر على وسائل التواصل، بنظام شبكي ولوحة ألوان وقوالب منشورات جديدة لجميع القنوات.",
+        "tags": [
+          "هوية بصرية",
+          "وسائل التواصل",
+          "نظام تصميم"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+        "screens": [
+          "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/3d87f2190363177.65b9de147a01b.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/407418190363177.65b9de1475450.png",
+          "asset:portfolio/kulud-social-media-rebranding-2024/701a75190363177.Y3JvcCwyOTg1LDIzMzQsMCwxNA.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/995516190363177.65b9de14746fd.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/9c347a190363177.65b9de1478308.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/ab0af3190363177.65cdc336acf80.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/d3f671190363177.65cdc336abef8.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/eca1ed190363177.65b9de14775d7.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/f6725a190363177.65b9de1476ab9.jpg",
+          "asset:portfolio/kulud-social-media-rebranding-2024/fd0901190363177.65b9de1479111.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "06",
+        "category": "تصميم وسائل التواصل",
+        "title": "حملات وسائل التواصل الاجتماعي 2024",
+        "company": "عابد سيف · عمل حر",
+        "year": "2024",
+        "desc": "أفكار حملات وسلاسل منشورات صُممت لعدد من العملاء وإطلاقات المنتجات خلال عام 2024.",
+        "tags": [
+          "وسائل التواصل",
+          "حملة إعلانية"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+        "screens": [
+          "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3898c8204568759.66ab27acef15f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/3a16b1204568759.66ab27acefddd.jpg",
+          "asset:portfolio/social-media-campaigns-2024/4d756a204568759.66ab27acf3e07.jpg",
+          "asset:portfolio/social-media-campaigns-2024/628c72204568759.66ab27acf1b74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/647966204568759.66ab27acf052c.jpg",
+          "asset:portfolio/social-media-campaigns-2024/7864ae204568759.66ab27acf2480.jpg",
+          "asset:portfolio/social-media-campaigns-2024/8984a9204568759.66ab27acf0c74.jpg",
+          "asset:portfolio/social-media-campaigns-2024/bb6f97204568759.66ab27aceec2e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c3473b204568759.66ab27acf313e.jpg",
+          "asset:portfolio/social-media-campaigns-2024/c44ffa204568759.66ab27acf13fb.jpg",
+          "asset:portfolio/social-media-campaigns-2024/cb6565204568759.66ab27acf205f.jpg",
+          "asset:portfolio/social-media-campaigns-2024/e604ff204568759.66ab27acf3637.jpg",
+          "asset:portfolio/social-media-campaigns-2024/f50d99204568759.66ab27acef66c.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "07",
+        "category": "تصميم الإعلانات العربية",
+        "title": "تصميم إعلانات عربية لوسائل التواصل",
+        "company": "عابد سيف · عمل حر",
+        "year": "2024",
+        "desc": "إعلانات لوسائل التواصل تبدأ من اللغة العربية، وتوازن بين الخطوط ثنائية اللغة والتخطيط من اليمين إلى اليسار.",
+        "tags": [
+          "وسائل التواصل",
+          "خطوط عربية",
+          "إعلانات"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+        "screens": [
+          "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/179045191566181.65cdcbfd3aafa.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/26ac1f191566181.65cdcbfd3fcba.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/280af8191566181.65cdcbfd3ed7f.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/6e5a41191566181.65cdcbfd37581.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/78763a191566181.65cdcbfd3bb30.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/7b67bf191566181.65cdcbfcb64ec.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/86d70b191566181.65cdcbfd3d022.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/9841dd191566181.65cdcbfd35ca4.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/a039cd191566181.65cdcbfd3de53.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/bf1b7a191566181.65cdcbfd39a68.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/cdf2b5191566181.65cdcbfd36963.jpg",
+          "asset:portfolio/arabic-social-media-ads-2024/d992be191566181.65cdcbfd38dae.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "08",
+        "category": "وسائل التواصل في القطاع الصحي",
+        "title": "تصاميم التواصل الاجتماعي لصيدليات كلود",
+        "company": "صيدليات كلود · قطر",
+        "year": "2023–Now",
+        "desc": "تصميم مستمر لمحتوى صيدليات كلود، وهي علامة صحية لها أكثر من 100 فرع في قطر: العروض والتوعية الصحية والحملات الموسمية.",
+        "tags": [
+          "وسائل التواصل",
+          "رعاية صحية",
+          "هوية بصرية"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+        "screens": [
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/141eb3187440171.658911b7d6884.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/1daf81187440171.658911b7d95cc.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2571c5187440171.658911b7d406c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/2a4289187440171.658911b7d2817.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/35d25b187440171.658911b7da28b.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/3ce558187440171.658911b7d1939.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/4f7248187440171.658911b7d597c.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6d27a1187440171.658911b7d3487.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/6e3814187440171.658911b7d4ace.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/b2f709187440171.658911b7d87f9.jpg",
+          "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/d4faa3187440171.658911b7d77f6.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "09",
+        "category": "وسائل التواصل المؤسسية",
+        "title": "تصاميم التواصل الاجتماعي لأتلانتس BPO",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "تصاميم مؤسسية أنيقة تعرض خدمات التعهيد لشركة Atlantis BPO على وسائل التواصل.",
+        "tags": [
+          "وسائل التواصل",
+          "مؤسسي"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+        "screens": [
+          "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/264a72161951527.63ce2501029c5.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/a8a8d7161951527.63ce250105511.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aa8290161951527.63ce2501062e8.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/aaa086161951527.63ce250104693.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/c920bc161951527.63ce250100f92.png",
+          "asset:portfolio/atlantis-bpo-social-media-2023/ceaf08161951527.63ce250100109.jpg",
+          "asset:portfolio/atlantis-bpo-social-media-2023/dca76d161951527.6400501bee4fb.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "10",
+        "category": "تسويق التطبيقات",
+        "title": "حملة إطلاق تطبيق مارشا",
+        "company": "Atlantis Tech · USA",
+        "year": "2023",
+        "desc": "تصاميم لإطلاق تطبيق Marcha تعرّف المستخدمين الجدد بالتطبيق وميزات الحجز الأساسية فيه.",
+        "tags": [
+          "وسائل التواصل",
+          "تسويق التطبيقات"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+        "screens": [
+          "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
+          "asset:portfolio/social-media-marcha-app-2023/a81b00172317131.647da9b5632f8.png"
+        ],
+        "featured": false
+      },
+      {
+        "id": "11",
+        "category": "مشروع مفاهيمي (غير رسمي)",
+        "title": "تصاميم ترويجية مفاهيمية لنوكيا",
+        "company": "مشروع شخصي",
+        "year": "2023",
+        "desc": "مشروع مفاهيمي شخصي وغير رسمي يستكشف التصاميم الترويجية لنوكيا بتكوينات تبرز المنتج وخطوط جريئة.",
+        "tags": [
+          "مشروع مفاهيمي",
+          "توجيه فني"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+        "screens": [
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/9fa0c2165588115.6409e9349f047.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/a93ced165588115.6409e9349affd.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/b2da1d165588115.6409e93490e7e.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/c79588165588115.6409ecad9ba67.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/ca2e95165588115.6409e9349da2b.jpg",
+          "asset:portfolio/nokia-unofficial-promotional-designs-2023/fb4f7c165588115.6409e9349c44c.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "12",
+        "category": "مشروع مفاهيمي (غير رسمي)",
+        "title": "تحدي التصميم: علامات تجارية شهيرة",
+        "company": "مشروع شخصي",
+        "year": "2023",
+        "desc": "تمرين تصميم غير رسمي يعيد تصور حضور علامات معروفة على وسائل التواصل لتجربة أفكار جديدة في التخطيط والهوية.",
+        "tags": [
+          "مشروع مفاهيمي",
+          "هوية بصرية"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+        "screens": [
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/447413180448753.650aeea1ec00e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/717779180448753.650aeea1e9a1e.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/a539d2180448753.6510122c099eb.jpg",
+          "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/b8763b180448753.650aeea1eacef.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "13",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لـ Webber Naturals",
+        "company": "Webber Naturals",
+        "year": "2023",
+        "desc": "منشورات تبرز المنتج لعلامة Webber Naturals المتخصصة في العافية والمكملات الغذائية.",
+        "tags": [
+          "وسائل التواصل",
+          "العافية"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+        "screens": [
+          "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/123c44187441319.65891b2157ec8.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/142b55187441319.65891b2158b79.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/48d05f187441319.65891b215727d.jpg",
+          "asset:portfolio/webber-naturals-social-media-design/ba5148187441319.65891b2156906.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "14",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لـ RK Organics",
+        "company": "Rk Organics · Collaboration",
+        "year": "2023",
+        "desc": "تصاميم بصرية لعلامة RK Organics على وسائل التواصل، بالتعاون مع مصمم زميل.",
+        "tags": [
+          "وسائل التواصل",
+          "تعاون"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
+        "screens": [
+          "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png"
+        ],
+        "featured": false
+      },
+      {
+        "id": "15",
+        "category": "التسويق العقاري",
+        "title": "التسويق العقاري لشركة خلد للإنشاءات",
+        "company": "Khuld Builders & Developers · Pakistan",
+        "year": "2021–2022",
+        "desc": "قوالب منشورات وهوية بصرية متسقة تدعم الحملات العقارية لشركة خلد للإنشاءات والتطوير.",
+        "tags": [
+          "وسائل التواصل",
+          "عقارات",
+          "هوية بصرية"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+        "screens": [
+          "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
+          "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "16",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لعلامة خالص",
+        "company": "Khaalis · السعودية",
+        "year": "2023",
+        "desc": "منشورات لعلامة خالص مصممة خصيصاً للسوق السعودي وجمهوره.",
+        "tags": [
+          "وسائل التواصل",
+          "السوق العربي",
+          "هوية بصرية"
+        ],
+        "accent": "#d4826a",
+        "image": "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+        "screens": [
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/85768e181360837.651b05100c62c.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
+          "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "17",
+        "category": "تصميم UI/UX",
+        "title": "تطبيق Resumee لبناء السيرة الذاتية",
+        "company": "QIDMS International · قطر",
+        "year": "2023",
+        "desc": "تصميم واجهة وتجربة المستخدم لتطبيق Resumee لإنشاء السير الذاتية الاحترافية، بالتعاون مع QIDMS International.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "Figma"
+        ],
+        "accent": "#c9a96e",
+        "image": "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+        "screens": [
+          "asset:portfolio/resumee-for-professional-app-uiux-design/d70563164936209.63ff1dd381f06.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/6ac450164936209.63ff1dd380e67.jpg",
+          "asset:portfolio/resumee-for-professional-app-uiux-design/9bdc3c164936209.63ff1dd382e4b.jpg"
+        ],
+        "featured": false
+      },
+      {
+        "id": "18",
+        "category": "تصميم إنفوجرافيك",
+        "title": "إنفوجرافيك قطع اللحوم",
+        "company": "QIDMS International · قطر",
+        "year": "2020",
+        "desc": "إنفوجرافيك مرسوم يوضح قطع اللحوم بوصفه مرجعاً بصرياً وتعليمياً واضحاً.",
+        "tags": [
+          "إنفوجرافيك",
+          "رسوم توضيحية"
+        ],
+        "accent": "#6e9e8f",
+        "image": "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+        "screens": [
+          "asset:portfolio/meat-cuts-chart/b76fca90100685.5e0dd4ba893cf.png",
+          "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
+          "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
+        ],
+        "featured": false
       }
     ],
     "experience": [
