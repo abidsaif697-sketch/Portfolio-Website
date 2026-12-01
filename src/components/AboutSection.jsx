@@ -1,6 +1,6 @@
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
-import { GraduationCap, Wrench, Award } from 'lucide-react';
+import { GraduationCap, Wrench, Award, Sparkles } from 'lucide-react';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Rich from './Rich';
 import SoftwareIcon from './SoftwareIcon';
@@ -21,6 +21,7 @@ export default function AboutSection() {
   const stats = parseRows(t.stats, ['value', 'label']);
   const disciplines = t.disciplines;
   const tools = parseRows(t.software, ['icon', 'name']);
+  const aiTools = parseRows(t.aiTools, ['icon', 'name']);
   const certs = parseRows(t.certs, ['year', 'title', 'org']);
 
   const pad = isMobile ? '100px 20px' : isTablet ? '120px 40px' : '160px 80px';
@@ -110,7 +111,7 @@ export default function AboutSection() {
         {/* Tools */}
         <motion.div variants={fadeUp}>
           <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Wrench size={14} /> {t.softwareTitle}</p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '72px' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '40px' }}>
             {tools.map(({ name, icon }) => (
               <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
                 style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 22px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', cursor: 'default', transition: 'border-color 0.3s ease' }}>
@@ -120,6 +121,23 @@ export default function AboutSection() {
             ))}
           </div>
         </motion.div>
+
+        {/* AI workflow */}
+        {aiTools.length > 0 && (
+        <motion.div variants={fadeUp}>
+          <p style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '28px' }}><Sparkles size={14} /> {t.aiTitle}</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
+            {aiTools.map(({ name, icon }) => (
+              <motion.div key={name} whileHover={{ y: -4, borderColor: 'var(--accent)' }}
+                style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '12px 22px', borderRadius: '10px', border: '1px solid var(--border)', background: 'var(--bg-card)', cursor: 'default', transition: 'border-color 0.3s ease' }}>
+                <SoftwareIcon name={name} fallback={icon} />
+                <span style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--text-light)', letterSpacing: '-0.01em' }}>{name}</span>
+              </motion.div>
+            ))}
+          </div>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.7, color: 'var(--text-muted)', maxWidth: '60ch', marginBottom: '72px' }}>{t.aiNote}</p>
+        </motion.div>
+        )}
 
         {/* Certifications */}
         <motion.div variants={fadeUp}>

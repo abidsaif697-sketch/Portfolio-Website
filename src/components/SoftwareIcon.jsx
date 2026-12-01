@@ -14,6 +14,11 @@ const BADGES = {
   'adobe firefly': ['Ff', '#7a0f00', '#ffd2c2'],
   figcraft: ['Fc', '#1e1e1e', '#a259ff'],
   powerpoint: ['P', '#c43e1c', '#ffffff'],
+  'claude design': ['Cd', '#2b1710', '#e8916a'],
+  'claude code': ['Cc', '#2b1710', '#e8916a'],
+  'chatgpt codex': ['Cx', '#06241d', '#3ddcab'],
+  'google antigravity': ['Ag', '#0b1a38', '#8ab4f8'],
+  'google stitch': ['St', '#1a1038', '#c3a6ff'],
 };
 
 function Figma() {

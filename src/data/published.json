@@ -724,11 +724,13 @@
         "Motion Graphics",
         "Social Media Marketing",
         "Product Management",
-        "Design Systems"
+        "Design Systems",
+        "AI-Assisted Design",
+        "Vibe Coding"
       ],
       "stats": "8+ | Years of Experience\n5 | Companies Led\n100+ | Projects Delivered\n4 | Certifications",
       "softwareTitle": "Tools & Software",
-      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly\n🧩 | FigCraft\n📊 | PowerPoint",
+      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly\n📊 | PowerPoint",
       "certsTitle": "Certifications",
       "certs": "2023 | Specialization in UI/UX Designing | California Institute of Arts, USA\n2023 | Principles of UX/UI Design | Meta\n2023 | Agile with Atlassian Jira | Atlassian\n2023 | Software Processes & Agile Practices | Atlassian",
       "servicesLabel": "— What I Do",
@@ -759,7 +761,10 @@
       "heroHeading": "I design apps and brands people *enjoy* using.",
       "heroRoles": "UI/UX · Product Design · Branding",
       "heroContact": "Contact Me",
-      "heroProof": "8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization"
+      "heroProof": "8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization",
+      "aiTitle": "AI in My Workflow",
+      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | ChatGPT Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
+      "aiNote": "I use AI to speed up research, ideation and prototyping. The design decisions are mine."
     }
   },
   "ar": {
@@ -1487,11 +1492,13 @@
         "موشن جرافيك",
         "التسويق الرقمي",
         "إدارة المنتج",
-        "أنظمة التصميم"
+        "أنظمة التصميم",
+        "التصميم بمساعدة الذكاء الاصطناعي",
+        "البرمجة بالحدس (Vibe Coding)"
       ],
       "stats": "8+ | سنوات الخبرة\n5 | شركات قادها\n100+ | مشروع مُنجز\n4 | شهادات مهنية",
       "softwareTitle": "الأدوات والبرامج",
-      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly\n🧩 | FigCraft\n📊 | PowerPoint",
+      "software": "🎨 | Figma\n🖌️ | Adobe XD\n🖼️ | Photoshop\n✏️ | Illustrator\n📰 | InDesign\n🎬 | After Effects\n🔥 | Adobe Firefly\n📊 | PowerPoint",
       "certsTitle": "الشهادات المهنية",
       "certs": "2023 | تخصص في تصميم UI/UX | معهد كاليفورنيا للفنون، الولايات المتحدة\n2023 | مبادئ تصميم UX/UI | ميتا\n2023 | أجايل مع Atlassian Jira | أتلاسيان\n2023 | عمليات البرمجيات وممارسات أجايل | أتلاسيان",
       "servicesLabel": "— ما أقدمه",
@@ -1522,7 +1529,10 @@
       "heroHeading": "أصمم تطبيقات وهويات *يستمتع* الناس باستخدامها.",
       "heroRoles": "تصميم UI/UX · تصميم المنتجات · الهوية البصرية",
       "heroContact": "تواصل معي",
-      "heroProof": "8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX"
+      "heroProof": "8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX",
+      "aiTitle": "الذكاء الاصطناعي في سير عملي",
+      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | ChatGPT Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
+      "aiNote": "أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي."
     }
   },
   "savedStyles": [],

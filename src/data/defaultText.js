@@ -2,6 +2,9 @@
 // Lists use one entry per line, with | between the parts.
 
 export const TEXT_EN = {
+  aiTitle: 'AI in My Workflow',
+  aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | ChatGPT Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',
+  aiNote: 'I use AI to speed up research, ideation and prototyping. The design decisions are mine.',
   heroKicker: 'Abid Saif · Doha, Qatar',
   heroHeading: 'I design apps and brands people *enjoy* using.',
   heroRoles: 'UI/UX · Product Design · Branding',
@@ -34,6 +37,9 @@ export const TEXT_EN = {
 };
 
 export const TEXT_AR = {
+  aiTitle: 'الذكاء الاصطناعي في سير عملي',
+  aiTools: '✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | ChatGPT Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft',
+  aiNote: 'أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي.',
   heroKicker: 'عابد سيف · الدوحة، قطر',
   heroHeading: 'أصمم تطبيقات وهويات *يستمتع* الناس باستخدامها.',
   heroRoles: 'تصميم UI/UX · تصميم المنتجات · الهوية البصرية',

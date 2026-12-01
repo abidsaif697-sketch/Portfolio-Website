@@ -30,7 +30,7 @@ FORMS.text = { group: 'text', fields: [
   ...section('Experience', ['experienceLabel', 'Small label'], ['experienceHeading', 'Heading', T], ['highlightsTitle', 'Highlights title'], ['toolsTitle', 'Tools title']),
   ...section('About', ['aboutLabel', 'Small label'], ['aboutHeading', 'Heading', T], ['aboutFirst', 'First paragraph', T], ['aboutSecond', 'Second paragraph', T],
     ['educationTitle', 'Education title'], ['degree', 'Degree'], ['school', 'School and dates'], ['disciplines', 'Skill chips', 'tags'], ['stats', 'Numbers (value | label)', T],
-    ['softwareTitle', 'Software title'], ['software', 'Software (icon | name)', T], ['certsTitle', 'Certifications title'], ['certs', 'Certifications (year | title | organisation)', T]),
+    ['softwareTitle', 'Software title'], ['software', 'Software (icon | name)', T], ['aiTitle', 'AI row title'], ['aiTools', 'AI tools (icon | name)', T], ['aiNote', 'AI note', T], ['certsTitle', 'Certifications title'], ['certs', 'Certifications (year | title | organisation)', T]),
   ...section('Services and reviews', ['servicesLabel', 'Services label'], ['servicesHeading', 'Services heading', T], ['reviewsLabel', 'Reviews label'], ['reviewsHeading', 'Reviews heading', T], ['reviewsSummary', 'Rating line']),
   ...section('Contact', ['contactLabel', 'Small label'], ['contactHeading', 'Heading', T], ['emailLabel', 'Email label'], ['phoneLabel', 'Phone label'], ['portfolioLabel', 'Portfolio label'], ['locationLabel', 'Location label'],
     ['formName', 'Name field'], ['formNameHint', 'Name hint'], ['formProject', 'Project field'], ['formProjectHint', 'Project hint'], ['formMessage', 'Message field'], ['formMessageHint', 'Message hint'], ['formSend', 'Send button'],
