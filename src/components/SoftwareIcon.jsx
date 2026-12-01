@@ -6,11 +6,12 @@ import codex from '../assets/logos/codex-color.svg';
 import antigravity from '../assets/logos/antigravity-color.svg';
 import figcraft from '../assets/logos/figcraft.png';
 import stitch from '../assets/logos/stitch.png';
+import firefly from '../assets/logos/firefly.png';
 
 const SIZE = 28;
 
 // Owners' logos, see assets/logos/NOTICE.txt. Claude Design uses the Claude mark.
-const LOGOS = { 'claude design': claude, 'claude code': claudeCode, codex, 'chatgpt codex': codex, figcraft, 'google stitch': stitch, 'google antigravity': antigravity };
+const LOGOS = { 'claude design': claude, 'claude code': claudeCode, codex, 'chatgpt codex': codex, figcraft, 'google stitch': stitch, firefly, 'adobe firefly': firefly, 'google antigravity': antigravity };
 
 // [letters, background, lettering] in the style of an app tile.
 const BADGES = {
@@ -21,7 +22,6 @@ const BADGES = {
   'after effects': ['Ae', '#00005b', '#9999ff'],
   'premiere pro': ['Pr', '#00005b', '#9999ff'],
   lightroom: ['Lr', '#001e36', '#31a8ff'],
-  'adobe firefly': ['Ff', '#7a0f00', '#ffd2c2'],
   powerpoint: ['P', '#c43e1c', '#ffffff'],
 };
 
