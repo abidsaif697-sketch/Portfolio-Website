@@ -128,6 +128,43 @@
         ]
       },
       {
+        "id": "revivee-ev-charging-case-study",
+        "year": "",
+        "accent": "#3A50A2",
+        "image": "asset:uploads/0b7681ee89a72b6b23a9.jpg",
+        "screens": [
+          "asset:uploads/0b7681ee89a72b6b23a9.jpg",
+          "asset:uploads/61eff48d7a78f6dea082.jpg",
+          "asset:uploads/b8ebbed97523095a7290.jpg",
+          "asset:uploads/4cd19c5540ff0202a4ba.jpg",
+          "asset:uploads/e5a254c0630cd7903a06.jpg",
+          "asset:uploads/4a9375c5ba6274b79357.jpg",
+          "asset:uploads/f4ffff597b9590d2056d.jpg",
+          "asset:uploads/901268f53ec110c3354b.jpg",
+          "asset:uploads/9573a5a9d99d7c95e89f.jpg",
+          "asset:uploads/7ff1e5eb83501f7b06bf.jpg",
+          "asset:uploads/7d91aff8da143857ebb5.jpg",
+          "asset:uploads/79ede7698a3da940deb3.jpg",
+          "asset:uploads/af58cb3ec51b8b274d2a.jpg",
+          "asset:uploads/cb77e3279f609e0df088.jpg",
+          "asset:uploads/6622f7105c65eec994bc.jpg",
+          "asset:uploads/987ba96e571d466166c4.jpg",
+          "asset:uploads/24da6bb0784429eb4e45.jpg",
+          "asset:uploads/c71fad6227c0272337bf.jpg"
+        ],
+        "hidden": false,
+        "featured": true,
+        "category": "UI/UX Design",
+        "title": "Revivee EV Charging: Driver & Provider Case Study",
+        "company": "Revivee · Personal Project",
+        "desc": "A mobile design case study for EV drivers and charger providers. Drivers can find nearby chargers, compare availability and pricing, and track a charging session. Providers can list stations, monitor ports, schedule maintenance, and manage payouts. The case study includes the visual identity and shared design system.",
+        "tags": [
+          "UI/UX",
+          "App Design",
+          "Design System"
+        ]
+      },
+      {
         "id": "02",
         "category": "UI/UX Design",
         "title": "Revivee EV Charging App: UI Style Guide",
@@ -954,6 +991,43 @@
           "لوحة تحكم",
           "نظام تصميم",
           "موقع إلكتروني"
+        ]
+      },
+      {
+        "id": "revivee-ev-charging-case-study",
+        "year": "",
+        "accent": "#3A50A2",
+        "image": "asset:uploads/0b7681ee89a72b6b23a9.jpg",
+        "screens": [
+          "asset:uploads/0b7681ee89a72b6b23a9.jpg",
+          "asset:uploads/61eff48d7a78f6dea082.jpg",
+          "asset:uploads/b8ebbed97523095a7290.jpg",
+          "asset:uploads/4cd19c5540ff0202a4ba.jpg",
+          "asset:uploads/e5a254c0630cd7903a06.jpg",
+          "asset:uploads/4a9375c5ba6274b79357.jpg",
+          "asset:uploads/f4ffff597b9590d2056d.jpg",
+          "asset:uploads/901268f53ec110c3354b.jpg",
+          "asset:uploads/9573a5a9d99d7c95e89f.jpg",
+          "asset:uploads/7ff1e5eb83501f7b06bf.jpg",
+          "asset:uploads/7d91aff8da143857ebb5.jpg",
+          "asset:uploads/79ede7698a3da940deb3.jpg",
+          "asset:uploads/af58cb3ec51b8b274d2a.jpg",
+          "asset:uploads/cb77e3279f609e0df088.jpg",
+          "asset:uploads/6622f7105c65eec994bc.jpg",
+          "asset:uploads/987ba96e571d466166c4.jpg",
+          "asset:uploads/24da6bb0784429eb4e45.jpg",
+          "asset:uploads/c71fad6227c0272337bf.jpg"
+        ],
+        "hidden": false,
+        "featured": true,
+        "category": "تصميم UI/UX",
+        "title": "Revivee لشحن السيارات الكهربائية: دراسة حالة للسائقين ومزوّدي الشحن",
+        "company": "Revivee · مشروع شخصي",
+        "desc": "دراسة حالة لتصميم تطبيقات للسائقين ومزوّدي شحن السيارات الكهربائية. يمكن للسائقين العثور على الشواحن القريبة ومقارنة التوفّر والأسعار ومتابعة جلسات الشحن. ويمكن لمزوّدي الشحن إضافة المحطات ومراقبة المنافذ وجدولة الصيانة وإدارة الدفعات. وتشمل الدراسة الهوية البصرية ونظام التصميم المشترك.",
+        "tags": [
+          "UI/UX",
+          "تصميم تطبيقات",
+          "نظام تصميم"
         ]
       },
       {
