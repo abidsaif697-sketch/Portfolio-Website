@@ -237,7 +237,8 @@
           "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
           "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "hidden": true
       },
       {
         "id": "06",
@@ -1111,7 +1112,8 @@
           "asset:portfolio/app-uiux-design-ridesharing-app/7162c7173402883.64901238f0287.jpg",
           "asset:portfolio/app-uiux-design-ridesharing-app/097397173402883.64901238f1649.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "hidden": true
       },
       {
         "id": "06",
