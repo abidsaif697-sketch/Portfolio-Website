@@ -1,2 +1,3 @@
 Logo files from @lobehub/icons-static-svg 1.107.0 (MIT, https://github.com/lobehub/lobe-icons).
 The logos are trademarks of their respective owners and are used only to name the tools.
+Logo for FigCraft supplied by the site owner.
