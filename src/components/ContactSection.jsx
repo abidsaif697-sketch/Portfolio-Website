@@ -5,10 +5,18 @@ import { useBreakpoint } from '../hooks/useBreakpoint';
 import Rich from './Rich';
 import ContactIcon from './ContactIcon';
 import { deliver } from '../data/delivery';
+import { BASE } from '../data/siteState';
 
 const companies = [
-  'Kulud Pharmacy', 'Atlantis Tech', 'Khuld Builders', 'RAMC Events', 'Halfur Tech',
-  'Capital Smart City', 'IMC Qatar', 'Tri Link Wireless', 'Bfare Australia',
+  { name: 'Kulud Pharmacy', logo: 'kulud.png' },
+  { name: 'Atlantis Tech', logo: 'atlantis.png' },
+  { name: 'Khuld Builders' },
+  { name: 'RAMC Events' },
+  { name: 'Halfur Tech' },
+  { name: 'Capital Smart City', logo: 'smartcity.png' },
+  { name: 'IMC Qatar', logo: 'imc.png' },
+  { name: 'Tri Link Wireless' },
+  { name: 'Bfare Australia', logo: 'bfare.png' },
 ];
 
 export default function ContactSection() {
@@ -63,12 +71,15 @@ export default function ContactSection() {
         >
           {[...companies, ...companies].map((comp, i) => (
             <span key={i} style={{
+              display: 'inline-flex', alignItems: 'center',
               fontFamily: 'var(--font-display)', fontWeight: 800,
               fontSize: isMobile ? '14px' : '16px',
               letterSpacing: '0.01em', color: 'var(--text-muted)', whiteSpace: 'nowrap',
             }}>
-              {comp}
-              <span style={{ color: 'var(--accent)', fontSize: '12px', marginLeft: '14px' }}>✦</span>
+              {comp.logo
+                ? <img src={`${BASE}logos/${comp.logo}`} alt={comp.name} className="client-logo" loading="lazy" />
+                : comp.name}
+              <span style={{ color: 'var(--accent)', fontSize: '12px', marginLeft: '24px' }}>✦</span>
             </span>
           ))}
         </motion.div>

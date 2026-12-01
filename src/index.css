@@ -142,3 +142,17 @@ html.lenis { height: auto; }
   html { font-size: 15px; }
   body { overflow-x: hidden; }
 }
+
+/* ─── Client Marquee Logos ──────────────────────── */
+.client-logo {
+  height: 26px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+  display: block;
+  filter: brightness(0) invert(1);
+  opacity: 0.65;
+  transition: opacity 0.25s ease;
+}
+html.light .client-logo { filter: brightness(0); }
+.client-logo:hover { opacity: 1; }
