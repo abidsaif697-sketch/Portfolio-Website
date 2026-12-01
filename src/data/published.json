@@ -86,7 +86,7 @@
         "id": "01"
       },
       {
-        "id": "19",
+        "id": "02",
         "company": "",
         "year": "",
         "accent": "#14d3a4",
@@ -128,7 +128,7 @@
         ]
       },
       {
-        "id": "revivee-ev-charging-case-study",
+        "id": "03",
         "year": "",
         "accent": "#3A50A2",
         "image": "asset:uploads/034731bface36867c13b.jpg",
@@ -165,7 +165,7 @@
         ]
       },
       {
-        "id": "02",
+        "id": "04",
         "category": "UI/UX Design",
         "title": "Revivee EV Charging App: UI Style Guide",
         "company": "Revivee · Personal Project",
@@ -213,10 +213,11 @@
           "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
           "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
         ],
-        "featured": true
+        "featured": true,
+        "hidden": true
       },
       {
-        "id": "03",
+        "id": "05",
         "category": "UI/UX Design",
         "title": "Ride-Sharing App UI/UX Design",
         "company": "QIDMS International · Qatar",
@@ -239,7 +240,7 @@
         "featured": true
       },
       {
-        "id": "04",
+        "id": "06",
         "category": "Social Media Campaign",
         "title": "Prime Social Media Campaign 2024",
         "company": "Abid Saif · Freelance",
@@ -264,7 +265,7 @@
         "featured": false
       },
       {
-        "id": "05",
+        "id": "07",
         "category": "Branding & Social Media",
         "title": "Kulud Pharmacy Social Media Rebranding",
         "company": "Kulud Pharmacy · Qatar",
@@ -293,7 +294,7 @@
         "featured": false
       },
       {
-        "id": "06",
+        "id": "08",
         "category": "Social Media Design",
         "title": "Social Media Campaigns 2024",
         "company": "Abid Saif · Freelance",
@@ -324,7 +325,7 @@
         "featured": false
       },
       {
-        "id": "07",
+        "id": "09",
         "category": "Arabic Ad Design",
         "title": "Arabic Social Media Ad Design",
         "company": "Abid Saif · Freelance",
@@ -355,7 +356,7 @@
         "featured": false
       },
       {
-        "id": "08",
+        "id": "10",
         "category": "Healthcare Social Media",
         "title": "Kulud Pharmacy Social Media Design",
         "company": "Kulud Pharmacy · Qatar",
@@ -385,7 +386,7 @@
         "featured": false
       },
       {
-        "id": "09",
+        "id": "11",
         "category": "Corporate Social Media",
         "title": "Atlantis BPO Social Media Design",
         "company": "Atlantis Tech · USA",
@@ -410,7 +411,7 @@
         "featured": false
       },
       {
-        "id": "10",
+        "id": "12",
         "category": "App Marketing",
         "title": "Marcha App Launch Campaign",
         "company": "Atlantis Tech · USA",
@@ -429,7 +430,7 @@
         "featured": false
       },
       {
-        "id": "11",
+        "id": "13",
         "category": "Concept Project (Unofficial)",
         "title": "Nokia Concept Promotional Designs",
         "company": "Personal Project",
@@ -453,7 +454,7 @@
         "featured": false
       },
       {
-        "id": "12",
+        "id": "14",
         "category": "Concept Project (Unofficial)",
         "title": "Design Challenge: Famous Brands",
         "company": "Personal Project",
@@ -475,7 +476,7 @@
         "featured": false
       },
       {
-        "id": "13",
+        "id": "15",
         "category": "Social Media Design",
         "title": "Webber Naturals Social Media Design",
         "company": "Webber Naturals",
@@ -497,7 +498,7 @@
         "featured": false
       },
       {
-        "id": "14",
+        "id": "16",
         "category": "Social Media Design",
         "title": "RK Organics Social Media Design",
         "company": "Rk Organics · Collaboration",
@@ -515,7 +516,7 @@
         "featured": false
       },
       {
-        "id": "15",
+        "id": "17",
         "category": "Real Estate Marketing",
         "title": "Khuld Builders Real Estate Social Media",
         "company": "Khuld Builders & Developers · Pakistan",
@@ -535,7 +536,7 @@
         "featured": false
       },
       {
-        "id": "16",
+        "id": "18",
         "category": "Social Media Design",
         "title": "Khaalis Social Media Design, Saudi Arabia",
         "company": "Khaalis · Saudi Arabia",
@@ -556,7 +557,7 @@
         "featured": false
       },
       {
-        "id": "17",
+        "id": "19",
         "category": "UI/UX Design",
         "title": "Resumee: Resume Builder App UI/UX",
         "company": "QIDMS International · Qatar",
@@ -577,7 +578,7 @@
         "featured": false
       },
       {
-        "id": "18",
+        "id": "20",
         "category": "Infographic Design",
         "title": "Meat Cuts Infographic",
         "company": "QIDMS International · Qatar",
@@ -789,6 +790,23 @@
       "formEndpoint": ""
     },
     "text": {
+      "skillsTitle": "Skills",
+      "skills": "Design | UI/UX Design, Design Systems, Motion Graphics\nResearch & Product | UX Research, Product Design, Product Management\nBrand & Marketing | Branding & Identity, Creative Direction, Social Media Marketing\nAI | AI-Assisted Design, Vibe Coding",
+      "filterAll": "All",
+      "filterUiux": "UI/UX",
+      "filterSocial": "Social Media",
+      "filterBranding": "Branding",
+      "filterConcepts": "Concepts",
+      "showAll": "Show all projects",
+      "showLess": "Show fewer",
+      "aiTitle": "AI in My Workflow",
+      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
+      "aiNote": "I use AI to speed up research, ideation and prototyping. The design decisions are mine.",
+      "heroKicker": "Abid Saif · Doha, Qatar",
+      "heroHeading": "I design apps and brands people *enjoy* using.",
+      "heroRoles": "UI/UX · Product Design · Branding",
+      "heroContact": "Contact Me",
+      "heroProof": "8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization",
       "navWork": "Work",
       "navExperience": "Experience",
       "navAbout": "About",
@@ -852,17 +870,7 @@
       "formSentText": "Thank you. Abid will get back to you within 24 hours.",
       "formOpenedTitle": "Almost done",
       "formOpenedText": "Your email app should now be open. Press send there to deliver the message.",
-      "formFailed": "The message could not be sent. Please email directly:",
-      "heroKicker": "Abid Saif · Doha, Qatar",
-      "heroHeading": "I design apps and brands people *enjoy* using.",
-      "heroRoles": "UI/UX · Product Design · Branding",
-      "heroContact": "Contact Me",
-      "heroProof": "8+ | Years of experience\n100+ | Projects delivered\nCalArts | UI/UX specialization",
-      "aiTitle": "AI in My Workflow",
-      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
-      "aiNote": "I use AI to speed up research, ideation and prototyping. The design decisions are mine.",
-      "skillsTitle": "Skills",
-      "skills": "Design | UI/UX Design, Design Systems, Motion Graphics\nResearch & Product | UX Research, Product Design, Product Management\nBrand & Marketing | Branding & Identity, Creative Direction, Social Media Marketing\nAI | AI-Assisted Design, Vibe Coding"
+      "formFailed": "The message could not be sent. Please email directly:"
     }
   },
   "ar": {
@@ -952,7 +960,7 @@
         "id": "01"
       },
       {
-        "id": "19",
+        "id": "02",
         "company": "",
         "year": "",
         "accent": "#14d3a4",
@@ -994,7 +1002,7 @@
         ]
       },
       {
-        "id": "revivee-ev-charging-case-study",
+        "id": "03",
         "year": "",
         "accent": "#3A50A2",
         "image": "asset:uploads/034731bface36867c13b.jpg",
@@ -1031,7 +1039,7 @@
         ]
       },
       {
-        "id": "02",
+        "id": "04",
         "category": "تصميم UI/UX",
         "title": "دليل الأسلوب لتطبيق Revivee لشحن السيارات الكهربائية",
         "company": "Revivee · مشروع شخصي",
@@ -1079,10 +1087,11 @@
           "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/0474f4176561259.64c779a3ebc36.png",
           "asset:portfolio/style-guide-for-revivee-ev-charger-sharing-app/5866c4176561259.64c779a3ed45b.png"
         ],
-        "featured": true
+        "featured": true,
+        "hidden": true
       },
       {
-        "id": "03",
+        "id": "05",
         "category": "تصميم UI/UX",
         "title": "تصميم واجهة تطبيق مشاركة الرحلات",
         "company": "QIDMS International · قطر",
@@ -1105,7 +1114,7 @@
         "featured": true
       },
       {
-        "id": "04",
+        "id": "06",
         "category": "حملة وسائل التواصل الاجتماعي",
         "title": "حملة برايم على وسائل التواصل 2024",
         "company": "عابد سيف · عمل حر",
@@ -1130,7 +1139,7 @@
         "featured": false
       },
       {
-        "id": "05",
+        "id": "07",
         "category": "الهوية البصرية ووسائل التواصل",
         "title": "تجديد هوية صيدليات كلود على وسائل التواصل",
         "company": "صيدليات كلود · قطر",
@@ -1159,7 +1168,7 @@
         "featured": false
       },
       {
-        "id": "06",
+        "id": "08",
         "category": "تصميم وسائل التواصل",
         "title": "حملات وسائل التواصل الاجتماعي 2024",
         "company": "عابد سيف · عمل حر",
@@ -1190,7 +1199,7 @@
         "featured": false
       },
       {
-        "id": "07",
+        "id": "09",
         "category": "تصميم الإعلانات العربية",
         "title": "تصميم إعلانات عربية لوسائل التواصل",
         "company": "عابد سيف · عمل حر",
@@ -1221,7 +1230,7 @@
         "featured": false
       },
       {
-        "id": "08",
+        "id": "10",
         "category": "وسائل التواصل في القطاع الصحي",
         "title": "تصاميم التواصل الاجتماعي لصيدليات كلود",
         "company": "صيدليات كلود · قطر",
@@ -1251,7 +1260,7 @@
         "featured": false
       },
       {
-        "id": "09",
+        "id": "11",
         "category": "وسائل التواصل المؤسسية",
         "title": "تصاميم التواصل الاجتماعي لأتلانتس BPO",
         "company": "Atlantis Tech · USA",
@@ -1276,7 +1285,7 @@
         "featured": false
       },
       {
-        "id": "10",
+        "id": "12",
         "category": "تسويق التطبيقات",
         "title": "حملة إطلاق تطبيق مارشا",
         "company": "Atlantis Tech · USA",
@@ -1295,7 +1304,7 @@
         "featured": false
       },
       {
-        "id": "11",
+        "id": "13",
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تصاميم ترويجية مفاهيمية لنوكيا",
         "company": "مشروع شخصي",
@@ -1319,7 +1328,7 @@
         "featured": false
       },
       {
-        "id": "12",
+        "id": "14",
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تحدي التصميم: علامات تجارية شهيرة",
         "company": "مشروع شخصي",
@@ -1341,7 +1350,7 @@
         "featured": false
       },
       {
-        "id": "13",
+        "id": "15",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لـ Webber Naturals",
         "company": "Webber Naturals",
@@ -1363,7 +1372,7 @@
         "featured": false
       },
       {
-        "id": "14",
+        "id": "16",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لـ RK Organics",
         "company": "Rk Organics · Collaboration",
@@ -1381,7 +1390,7 @@
         "featured": false
       },
       {
-        "id": "15",
+        "id": "17",
         "category": "التسويق العقاري",
         "title": "التسويق العقاري لشركة خلد للإنشاءات",
         "company": "Khuld Builders & Developers · Pakistan",
@@ -1401,7 +1410,7 @@
         "featured": false
       },
       {
-        "id": "16",
+        "id": "18",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لعلامة خالص",
         "company": "Khaalis · السعودية",
@@ -1422,7 +1431,7 @@
         "featured": false
       },
       {
-        "id": "17",
+        "id": "19",
         "category": "تصميم UI/UX",
         "title": "تطبيق Resumee لبناء السيرة الذاتية",
         "company": "QIDMS International · قطر",
@@ -1443,7 +1452,7 @@
         "featured": false
       },
       {
-        "id": "18",
+        "id": "20",
         "category": "تصميم إنفوجرافيك",
         "title": "إنفوجرافيك قطع اللحوم",
         "company": "QIDMS International · قطر",
@@ -1655,6 +1664,23 @@
       "formEndpoint": ""
     },
     "text": {
+      "skillsTitle": "المهارات",
+      "skills": "التصميم | تصميم UI/UX، أنظمة التصميم، موشن جرافيك\nالبحث والمنتج | بحث تجربة المستخدم، تصميم المنتجات، إدارة المنتج\nالعلامة والتسويق | الهوية البصرية، الإدارة الإبداعية، التسويق عبر وسائل التواصل\nالذكاء الاصطناعي | التصميم بمساعدة الذكاء الاصطناعي، البرمجة بالحدس (Vibe Coding)",
+      "filterAll": "الكل",
+      "filterUiux": "تصميم UI/UX",
+      "filterSocial": "وسائل التواصل",
+      "filterBranding": "الهوية البصرية",
+      "filterConcepts": "مشاريع مفاهيمية",
+      "showAll": "عرض جميع المشاريع",
+      "showLess": "عرض أقل",
+      "aiTitle": "الذكاء الاصطناعي في سير عملي",
+      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
+      "aiNote": "أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي.",
+      "heroKicker": "عابد سيف · الدوحة، قطر",
+      "heroHeading": "أصمم تطبيقات وهويات *يستمتع* الناس باستخدامها.",
+      "heroRoles": "تصميم UI/UX · تصميم المنتجات · الهوية البصرية",
+      "heroContact": "تواصل معي",
+      "heroProof": "8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX",
       "navWork": "أعمالي",
       "navExperience": "خبراتي",
       "navAbout": "عني",
@@ -1718,17 +1744,7 @@
       "formSentText": "شكراً لك. سيتواصل معك عابد خلال 24 ساعة.",
       "formOpenedTitle": "خطوة أخيرة",
       "formOpenedText": "يُفترض أن تطبيق البريد قد فُتح. اضغط إرسال هناك لتصل رسالتك.",
-      "formFailed": "تعذر إرسال الرسالة. راسلني مباشرة:",
-      "heroKicker": "عابد سيف · الدوحة، قطر",
-      "heroHeading": "أصمم تطبيقات وهويات *يستمتع* الناس باستخدامها.",
-      "heroRoles": "تصميم UI/UX · تصميم المنتجات · الهوية البصرية",
-      "heroContact": "تواصل معي",
-      "heroProof": "8+ | سنوات من الخبرة\n100+ | مشروع مُنجز\nCalArts | تخصص في UI/UX",
-      "aiTitle": "الذكاء الاصطناعي في سير عملي",
-      "aiTools": "✳️ | Claude Design\n⌨️ | Claude Code\n🧠 | Codex\n🚀 | Google Antigravity\n🧵 | Google Stitch\n🧩 | FigCraft",
-      "aiNote": "أستخدم الذكاء الاصطناعي لتسريع البحث وتوليد الأفكار وبناء النماذج الأولية، أما قرارات التصميم فهي قراراتي.",
-      "skillsTitle": "المهارات",
-      "skills": "التصميم | تصميم UI/UX، أنظمة التصميم، موشن جرافيك\nالبحث والمنتج | بحث تجربة المستخدم، تصميم المنتجات، إدارة المنتج\nالعلامة والتسويق | الهوية البصرية، الإدارة الإبداعية، التسويق عبر وسائل التواصل\nالذكاء الاصطناعي | التصميم بمساعدة الذكاء الاصطناعي، البرمجة بالحدس (Vibe Coding)"
+      "formFailed": "تعذر إرسال الرسالة. راسلني مباشرة:"
     }
   },
   "savedStyles": [],
@@ -2740,16 +2756,16 @@
   },
   "theme": {
     "mode": "dark",
-    "bg": "#080808",
-    "text": "#f2ede8",
     "accent": "#c9a96e",
-    "lightBg": "#f8f5f0",
-    "lightText": "#080808",
     "accentLight": "#8a6a31",
     "accent2": "#dbc8a5",
     "accent3": "#cf966c",
     "displayFont": "Poppins",
     "bodyFont": "Inter",
+    "bg": "#080808",
+    "text": "#f2ede8",
+    "lightBg": "#f8f5f0",
+    "lightText": "#080808",
     "corners": "rounded",
     "spacing": "regular",
     "headingCase": "normal",
