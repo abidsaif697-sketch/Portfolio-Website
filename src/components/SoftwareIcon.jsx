@@ -1,6 +1,14 @@
 // App badges drawn in code. Names not listed here fall back to the emoji typed in the admin.
 
+import claude from '../assets/logos/claude-color.svg';
+import claudeCode from '../assets/logos/claudecode-color.svg';
+import codex from '../assets/logos/codex-color.svg';
+import antigravity from '../assets/logos/antigravity-color.svg';
+
 const SIZE = 28;
+
+// Owners' logos, see assets/logos/NOTICE.txt. Claude Design uses the Claude mark.
+const LOGOS = { 'claude design': claude, 'claude code': claudeCode, 'chatgpt codex': codex, 'google antigravity': antigravity };
 
 // [letters, background, lettering] in the style of an app tile.
 const BADGES = {
@@ -14,10 +22,6 @@ const BADGES = {
   'adobe firefly': ['Ff', '#7a0f00', '#ffd2c2'],
   figcraft: ['Fc', '#1e1e1e', '#a259ff'],
   powerpoint: ['P', '#c43e1c', '#ffffff'],
-  'claude design': ['Cd', '#2b1710', '#e8916a'],
-  'claude code': ['Cc', '#2b1710', '#e8916a'],
-  'chatgpt codex': ['Cx', '#06241d', '#3ddcab'],
-  'google antigravity': ['Ag', '#0b1a38', '#8ab4f8'],
   'google stitch': ['St', '#1a1038', '#c3a6ff'],
 };
 
@@ -36,6 +40,7 @@ function Figma() {
 export default function SoftwareIcon({ name, fallback }) {
   const key = String(name).trim().toLowerCase();
   if (key === 'figma') return <Figma />;
+  if (LOGOS[key]) return <img src={LOGOS[key]} width={SIZE} height={SIZE} alt="" />;
   const badge = BADGES[key] || BADGES[key.replace(/^adobe /, '')];
   if (!badge) return <span style={{ fontSize: '20px' }}>{fallback}</span>;
   const [letters, background, color] = badge;
