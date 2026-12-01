@@ -24,3 +24,10 @@
   .tool-chip:not(:hover) svg, .tool-chip:not(:hover) img { filter: grayscale(1); opacity: 0.55; }
   .tool-chip:not(:hover) span { color: rgba(var(--text-rgb), 0.55) !important; }
 }
+
+/* Closed groups rest in grey; hovering, focusing or opening one activates it. */
+.skill-group h3 { transition: color 0.25s; }
+@media (hover: hover) {
+  .skill-group:not([open]):not(:hover):not(:focus-within) h3 { color: rgba(var(--text-rgb), 0.55); }
+  .skill-group:not([open]):not(:hover):not(:focus-within) summary svg { color: rgba(var(--text-rgb), 0.4); }
+}
