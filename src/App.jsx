@@ -6,6 +6,7 @@ import { useLanguage } from './hooks/useLanguage';
 import { useLocale } from './hooks/useLocale';
 import { useBreakpoint } from './hooks/useBreakpoint';
 import { useAdmin } from './hooks/useAdmin';
+import ContactIcon from './components/ContactIcon';
 import { resolveSeo } from './data/seo';
 import SmoothScroll from './components/SmoothScroll';
 import Navigation from './components/Navigation';
@@ -50,18 +51,18 @@ function Footer() {
           <p style={{ fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 1.75, color: 'var(--text-muted)', maxWidth: '280px', marginBottom: '20px' }}>
             {content.text.footerBlurb} {content.contact.location}. {content.contact.availability}.
           </p>
-          <a href={`mailto:${content.contact.email}`} style={{ fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--accent)', letterSpacing: '0.02em' }}>{content.contact.email}</a>
+          <a href={`mailto:${content.contact.email}`} style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', fontFamily: 'var(--font-display)', fontSize: '13px', fontWeight: 700, color: 'var(--accent)', letterSpacing: '0.02em' }}><ContactIcon name="email" />{content.contact.email}</a>
         </div>
         <div>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '20px' }}>{lang === 'ar' ? 'روابط' : 'Navigation'}</p>
-          {pages.filter(({ h }) => !hidden.includes(h)).map(({ l, h }) => (<a key={l} href={h} style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.target.style.color = 'var(--text-light)'} onMouseLeave={e => e.target.style.color = 'var(--text-muted)'}>{l}</a>))}
+          {pages.filter(({ h }) => !hidden.includes(h)).map(({ l, h }) => (<a key={l} href={h} style={{ display: 'flex', alignItems: 'center', gap: '10px', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.currentTarget.style.color = 'var(--text-light)'} onMouseLeave={e => e.currentTarget.style.color = 'var(--text-muted)'}><ContactIcon name={h.slice(1)} />{l}</a>))}
         </div>
         <div>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '20px' }}>Connect</p>
-          {socials.filter(({ href }) => href).map(({ label, href }) => (<a key={label} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.target.style.color = 'var(--text-light)'} onMouseLeave={e => e.target.style.color = 'var(--text-muted)'}>{label} ↗</a>))}
+          {socials.filter(({ href }) => href).map(({ label, href }) => (<a key={label} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '10px', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '14px', color: 'var(--text-muted)', marginBottom: '12px', transition: 'color 0.2s' }} onMouseEnter={e => e.currentTarget.style.color = 'var(--text-light)'} onMouseLeave={e => e.currentTarget.style.color = 'var(--text-muted)'}><ContactIcon name={label.toLowerCase()} />{label} ↗</a>))}
           <div style={{ marginTop: '28px' }}>
             <p style={{ fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700, letterSpacing: '0.2em', color: 'var(--accent)', textTransform: 'uppercase', marginBottom: '10px' }}>Location</p>
-            <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.65 }}>{content.contact.location}<br />{content.contact.availability}</p>
+            <p style={{ fontFamily: 'var(--font-body)', fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.65, display: 'flex', gap: '10px' }}><span style={{ paddingTop: '3px', display: 'flex' }}><ContactIcon name="location" /></span><span>{content.contact.location}<br />{content.contact.availability}</span></p>
           </div>
         </div>
       </div>

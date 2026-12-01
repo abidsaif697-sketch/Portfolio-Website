@@ -3,6 +3,7 @@ import { useRef, useState } from 'react';
 import { useLocale } from '../hooks/useLocale';
 import { useBreakpoint } from '../hooks/useBreakpoint';
 import Rich from './Rich';
+import ContactIcon from './ContactIcon';
 import { deliver } from '../data/delivery';
 
 const companies = [
@@ -105,12 +106,13 @@ export default function ContactSection() {
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '40px' }}>
                 {[
-                  { label: t.emailLabel,     value: c.email,            href: `mailto:${c.email}` },
-                  { label: t.phoneLabel,           value: c.phone,            href: `tel:${c.phone?.replace(/\s/g, '')}` },
-                  { label: t.portfolioLabel,   value: 'behance.net/asaif', href: c.behance },
-                  { label: t.locationLabel,        value: c.location,         href: null },
-                ].map(({ label, value, href }) => (
+                  { icon: 'email', label: t.emailLabel,     value: c.email,            href: `mailto:${c.email}` },
+                  { icon: 'phone', label: t.phoneLabel,           value: c.phone,            href: `tel:${c.phone?.replace(/\s/g, '')}` },
+                  { icon: 'portfolio', label: t.portfolioLabel,   value: 'behance.net/asaif', href: c.behance },
+                  { icon: 'location', label: t.locationLabel,        value: c.location,         href: null },
+                ].map(({ icon, label, value, href }) => (
                   <div key={label} style={{ display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
+                    <span style={{ display: 'flex', color: 'var(--accent)' }}><ContactIcon name={icon} /></span>
                     <span style={{
                       fontFamily: 'var(--font-display)', fontSize: '10px', fontWeight: 700,
                       letterSpacing: '0.18em', color: 'var(--accent)', textTransform: 'uppercase',
@@ -144,11 +146,12 @@ export default function ContactSection() {
                     whileHover={{ scale: 1.05, borderColor: 'var(--accent)', color: 'var(--accent)' }}
                     style={{
                       fontFamily: 'var(--font-display)', fontSize: '12px', fontWeight: 700,
-                      letterSpacing: '0.06em', color: 'var(--text-muted)',
-                      border: '1px solid var(--border)', padding: '10px 20px', borderRadius: '100px',
-                      transition: 'all 0.3s ease', display: 'inline-block',
+                      letterSpacing: '0.06em', color: 'var(--text-light)',
+                      border: '1px solid var(--border-h)', padding: '10px 20px', borderRadius: '100px',
+                      transition: 'all 0.3s ease', display: 'inline-flex', alignItems: 'center', gap: '8px',
+                      minHeight: '44px',
                     }}
-                  >{label} ↗</motion.a>
+                  ><ContactIcon name={label.toLowerCase()} />{label} ↗</motion.a>
                 ))}
               </div>
             </div>

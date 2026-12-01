@@ -2,8 +2,8 @@
   "en": {
     "nav": {
       "name": "Abid Saif",
-      "subtitle": "UI/UX · Creative Director",
-      "availableText": "Available for Work",
+      "subtitle": "UI/UX Designer · Creative Director",
+      "availableText": "Open to Work",
       "available": true
     },
     "hero": {
@@ -18,13 +18,13 @@
         "blur": 0,
         "overlayStrength": 12
       },
-      "bio": "Certified UI/UX Designer from the California Institute of Arts with 8+ years of experience crafting intuitive interfaces and award-winning brand experiences.",
+      "bio": "UI/UX designer and creative director in Doha, Qatar. With 8+ years of experience and a UI/UX specialization from the California Institute of the Arts, I design clear, user-centred apps, websites and brands.",
       "roles": [
         "UI/UX Designer",
         "Product Designer",
         "Creative Director",
         "UX Researcher",
-        "Design Specialist"
+        "Brand Designer"
       ],
       "ctaPrimary": "View My Work",
       "ctaSecondary": "Behance Portfolio →",
@@ -36,10 +36,10 @@
       {
         "id": "01",
         "category": "Social Media Campaign",
-        "title": "Prime Campaign 2024",
-        "company": "abid saif · Freelance",
+        "title": "Prime Social Media Campaign 2024",
+        "company": "Abid Saif · Freelance",
         "year": "2024",
-        "desc": "A full social media campaign built around one core creative concept, extended across a coordinated set of posts, stories, and promotional assets.",
+        "desc": "A social media campaign built around one creative concept and carried consistently across posts, stories and promotional assets.",
         "tags": [
           "Social Media",
           "Campaign",
@@ -60,10 +60,10 @@
       {
         "id": "02",
         "category": "Branding & Social Media",
-        "title": "Kulud Social Media Rebranding",
+        "title": "Kulud Pharmacy Social Media Rebranding",
         "company": "Kulud Pharmacy · Qatar",
         "year": "2024",
-        "desc": "Refreshed the social media visual identity for Kulud Pharmacy, introducing a new grid system, colour language, and post templates used across all channels.",
+        "desc": "A refreshed social media identity for Kulud Pharmacy in Qatar, with a new grid system, colour palette and post templates for every channel.",
         "tags": [
           "Branding",
           "Social Media",
@@ -89,9 +89,9 @@
         "id": "03",
         "category": "Social Media Design",
         "title": "Social Media Campaigns 2024",
-        "company": "abid saif · Freelance",
+        "company": "Abid Saif · Freelance",
         "year": "2024",
-        "desc": "A collection of standalone campaign concepts and post series designed for different clients and product launches throughout the year.",
+        "desc": "Campaign concepts and post series designed for a range of clients and product launches during 2024.",
         "tags": [
           "Social Media",
           "Campaign"
@@ -118,10 +118,10 @@
       {
         "id": "04",
         "category": "Arabic Ad Design",
-        "title": "Arabic Social Media Ads",
-        "company": "abid saif · Freelance",
+        "title": "Arabic Social Media Ad Design",
+        "company": "Abid Saif · Freelance",
         "year": "2024",
-        "desc": "Arabic-first ad creative for social platforms, balancing bilingual typography and layout for right-to-left audiences.",
+        "desc": "Arabic-first social media advertising that balances bilingual typography with right-to-left layout.",
         "tags": [
           "Social Media",
           "Arabic Typography",
@@ -148,10 +148,10 @@
       {
         "id": "05",
         "category": "Healthcare Social Media",
-        "title": "Kulud Pharmacy Social Media",
+        "title": "Kulud Pharmacy Social Media Design",
         "company": "Kulud Pharmacy · Qatar",
         "year": "2023–Now",
-        "desc": "Ongoing social media design support for Kulud Pharmacy — a healthcare brand with 100+ branches across Qatar — covering promotions, health-awareness posts, and seasonal campaigns.",
+        "desc": "Ongoing social media design for Kulud Pharmacy, a healthcare brand with 100+ branches in Qatar: promotions, health-awareness posts and seasonal campaigns.",
         "tags": [
           "Social Media",
           "Healthcare",
@@ -177,10 +177,10 @@
       {
         "id": "06",
         "category": "Corporate Social Media",
-        "title": "Atlantis BPO Social Media",
+        "title": "Atlantis BPO Social Media Design",
         "company": "Atlantis Tech · USA",
         "year": "2023",
-        "desc": "Social media visuals for Atlantis BPO, positioning the brand's outsourcing services through clean, corporate-friendly design.",
+        "desc": "Clean corporate social media visuals presenting Atlantis BPO’s outsourcing services.",
         "tags": [
           "Social Media",
           "Corporate"
@@ -201,10 +201,10 @@
       {
         "id": "07",
         "category": "App Marketing",
-        "title": "Marcha App Social Media",
+        "title": "Marcha App Launch Campaign",
         "company": "Atlantis Tech · USA",
         "year": "2023",
-        "desc": "Launch-focused social media creative for the Marcha app, introducing the product and its core booking features to a new audience.",
+        "desc": "Launch creative for the Marcha app that introduces the product and its core booking features to new users.",
         "tags": [
           "Social Media",
           "App Marketing"
@@ -222,7 +222,7 @@
         "title": "Nokia Concept Promotional Designs",
         "company": "Personal Project",
         "year": "2023",
-        "desc": "A self-directed concept project reimagining promotional creative for Nokia, exploring product-photography-style compositions and bold typography.",
+        "desc": "A self-initiated, unofficial concept exploring promotional design for Nokia through product-led compositions and bold typography.",
         "tags": [
           "Concept",
           "Art Direction"
@@ -242,10 +242,10 @@
       {
         "id": "09",
         "category": "Concept Project (Unofficial)",
-        "title": "Design Challenge — Famous Brands",
+        "title": "Design Challenge: Famous Brands",
         "company": "Personal Project",
         "year": "2023",
-        "desc": "A personal design exercise reworking the social media presence of well-known global brands, used to explore new layout and branding ideas.",
+        "desc": "An unofficial design exercise rethinking the social media presence of well-known brands to test new layout and identity ideas.",
         "tags": [
           "Concept",
           "Branding"
@@ -263,10 +263,10 @@
       {
         "id": "10",
         "category": "Social Media Design",
-        "title": "Webber Naturals Social Media",
+        "title": "Webber Naturals Social Media Design",
         "company": "Webber Naturals",
         "year": "2023",
-        "desc": "Social media post design for Webber Naturals, translating a wellness and supplements brand into clean, product-led visuals.",
+        "desc": "Product-led social media posts for Webber Naturals, a wellness and supplements brand.",
         "tags": [
           "Social Media",
           "Wellness"
@@ -284,10 +284,10 @@
       {
         "id": "11",
         "category": "Social Media Design",
-        "title": "Rk Organics Social Media",
+        "title": "RK Organics Social Media Design",
         "company": "Rk Organics · Collaboration",
         "year": "2023",
-        "desc": "Social media visual design for Rk Organics, created in collaboration with another designer on the account.",
+        "desc": "Social media visual design for RK Organics, created in collaboration with a fellow designer.",
         "tags": [
           "Social Media",
           "Collaboration"
@@ -300,11 +300,11 @@
       },
       {
         "id": "12",
-        "category": "Real Estate Social Media",
-        "title": "Khuld Builders Social Media",
+        "category": "Real Estate Marketing",
+        "title": "Khuld Builders Real Estate Social Media",
         "company": "Khuld Builders & Developers · Pakistan",
         "year": "2021–2022",
-        "desc": "Social media design system for Khuld Builders & Developers, supporting their real estate campaigns with consistent post templates and brand visuals.",
+        "desc": "A consistent set of post templates and brand visuals supporting real estate campaigns for Khuld Builders & Developers.",
         "tags": [
           "Social Media",
           "Real Estate",
@@ -320,10 +320,10 @@
       {
         "id": "13",
         "category": "UI/UX Design",
-        "title": "Style Guide — Revivee EV Charger App",
+        "title": "Revivee EV Charging App: UI Style Guide",
         "company": "Revivee · Personal Project",
         "year": "2023",
-        "desc": "A complete UI style guide for Revivee, an EV charger-sharing app — covering the colour system, typography, iconography, and component patterns used across the product.",
+        "desc": "A UI style guide for Revivee, an EV charger-sharing app, covering colour, typography, icons and reusable components.",
         "tags": [
           "UI/UX",
           "App Design",
@@ -370,10 +370,10 @@
       {
         "id": "14",
         "category": "UI/UX Design",
-        "title": "RideSharing App UI/UX Design",
+        "title": "Ride-Sharing App UI/UX Design",
         "company": "QIDMS International · Qatar",
         "year": "2023",
-        "desc": "UI/UX design for a ride-sharing app, covering key user flows and screen design in collaboration with QIDMS International.",
+        "desc": "UI/UX design of the key user journeys and screens for a ride-sharing app, with QIDMS International.",
         "tags": [
           "UI/UX",
           "App Design",
@@ -392,10 +392,10 @@
       {
         "id": "15",
         "category": "Social Media Design",
-        "title": "Khaalis Social Media Designs",
+        "title": "Khaalis Social Media Design, Saudi Arabia",
         "company": "Khaalis · Saudi Arabia",
         "year": "2023",
-        "desc": "Social media post design for Khaalis, a Saudi Arabian brand, tailored for the local market and audience.",
+        "desc": "Social media posts for Khaalis, tailored to the Saudi Arabian market and its audience.",
         "tags": [
           "Social Media",
           "Arabic Market",
@@ -412,10 +412,10 @@
       {
         "id": "16",
         "category": "UI/UX Design",
-        "title": "Resumee — Resume Builder App",
+        "title": "Resumee: Resume Builder App UI/UX",
         "company": "QIDMS International · Qatar",
         "year": "2023",
-        "desc": "UI/UX design for Resumee, a professional resume-building app, developed in collaboration with QIDMS International.",
+        "desc": "UI/UX design for Resumee, an app for building professional resumes, with QIDMS International.",
         "tags": [
           "UI/UX",
           "App Design",
@@ -432,10 +432,10 @@
       {
         "id": "17",
         "category": "Infographic Design",
-        "title": "Meat Cuts Chart",
+        "title": "Meat Cuts Infographic",
         "company": "QIDMS International · Qatar",
         "year": "2020",
-        "desc": "An informational chart illustrating meat cuts, designed for clear visual reference and educational use.",
+        "desc": "An illustrated infographic showing cuts of meat as a clear visual and educational reference.",
         "tags": [
           "Infographic",
           "Illustration"
@@ -449,12 +449,17 @@
         ]
       },
       {
-        "category": "",
-        "title": "Metrash",
+        "category": "Concept Project (Unofficial)",
+        "title": "Metrash App Redesign Concept",
         "company": "",
         "year": "",
-        "desc": "",
-        "tags": [],
+        "desc": "An unofficial UI/UX case study rethinking Qatar’s Metrash public services app for speed, clarity and trust, in English and Arabic.",
+        "tags": [
+          "UI/UX",
+          "App Redesign",
+          "Case Study",
+          "Arabic & English"
+        ],
         "accent": "#c9a96e",
         "image": "asset:uploads/932dba5648543d0c915d.webp",
         "screens": [
@@ -505,11 +510,11 @@
         "period": "2023 – 2024",
         "accent": "#c9a96e",
         "current": true,
-        "desc": "Leading UI/UX improvements and full brand strategy revamps for one of Qatar's largest pharmacy chains, covering 100+ branches across the country.",
+        "desc": "Leading UI/UX improvements and brand strategy for Kulud Pharmacy, one of Qatar’s largest pharmacy chains with 100+ branches.",
         "highlights": [
-          "Improved Kulud App UI/UX — complete redesign from research to delivery",
-          "Revamped full branding strategy across print & digital touchpoints",
-          "Designed web and app banners for all 100+ branches",
+          "Redesigned the Kulud app UI/UX from research to delivery",
+          "Refreshed the brand strategy across print and digital touchpoints",
+          "Designed web and app banners for 100+ branches",
           "Achieved 60% growth in online presence through design strategy"
         ],
         "tools": [
@@ -528,12 +533,12 @@
         "period": "2022 – 2023",
         "accent": "#6e9e8f",
         "current": false,
-        "desc": "Led UI/UX design for multiple simultaneous software products — from a revenue cycle management system to an AI chat app — working with cross-functional teams across time zones.",
+        "desc": "Led UI/UX design for several software products at once, from a revenue cycle management system to an AI chat app, with cross-functional teams across time zones.",
         "highlights": [
-          "Atlantis RCM — web-based revenue cycle management system",
-          "Tri Link Wireless Internet Services platform",
-          "RAI AI Relation Chat App — iOS & Android",
-          "Marcha App — iOS & Android ride/service booking platform"
+          "Atlantis RCM: web-based revenue cycle management system",
+          "Tri Link Wireless internet services platform",
+          "RAI AI Relation chat app for iOS and Android",
+          "Marcha booking app for iOS and Android"
         ],
         "tools": [
           "Figma",
@@ -550,12 +555,12 @@
         "period": "2021 – 2022",
         "accent": "#d4826a",
         "current": false,
-        "desc": "Led the creative direction for a real estate developer, producing outdoor campaigns, digital marketing materials, and websites that drove sales results.",
+        "desc": "Led creative direction for a real estate developer, producing outdoor campaigns, digital marketing materials and websites that supported sales.",
         "highlights": [
-          "Led outdoor & digital campaign design end-to-end",
-          "Designed websites and full marketing material suites",
-          "Collaborated directly with sales teams on creative briefs",
-          "Managed and mentored a team of junior designers"
+          "Led outdoor and digital campaign design end to end",
+          "Designed websites and complete marketing material suites",
+          "Worked directly with sales teams on creative briefs",
+          "Managed and mentored junior designers"
         ],
         "tools": [
           "Illustrator",
@@ -572,12 +577,12 @@
         "period": "2019 – 2021",
         "accent": "#c9a96e",
         "current": false,
-        "desc": "Led large-scale design campaigns for Capital Smart City — one of Pakistan's most high-profile real estate projects.",
+        "desc": "Led large-scale design campaigns for Capital Smart City, one of Pakistan’s most high-profile real estate projects.",
         "highlights": [
-          "Led full creative campaigns for Capital Smart City (Islamabad & Lahore)",
-          "Designed all marketing and branding materials for events",
-          "Coordinated design workflow with key stakeholders",
-          "Managed design team output and quality standards"
+          "Led creative campaigns for Capital Smart City in Islamabad and Lahore",
+          "Designed marketing and branding materials for events",
+          "Coordinated the design workflow with key stakeholders",
+          "Managed team output and quality standards"
         ],
         "tools": [
           "Illustrator",
@@ -593,12 +598,12 @@
         "period": "2018 – 2019",
         "accent": "#6e9e8f",
         "current": false,
-        "desc": "Kicked off my career building mobile and web apps, including \"Bfare\" — a ride-sharing app designed to compete with Careem, Uber, and Didi in the Australian market.",
+        "desc": "Started my career designing mobile and web apps, including Bfare, a ride-sharing app built to compete with Careem, Uber and DiDi in Australia.",
         "highlights": [
-          "Designed \"Bfare\" ride-sharing app for the Australian market",
-          "Competed at feature parity with Careem, Uber, and Didi",
-          "Created intuitive UX across complex multi-role flows (driver/rider)",
-          "Led and managed the UI/UX team workflow"
+          "Designed the Bfare ride-sharing app for the Australian market",
+          "Planned features to match leading ride-sharing services",
+          "Created clear driver and rider journeys",
+          "Led the UI/UX team workflow"
         ],
         "tools": [
           "Adobe XD",
@@ -612,7 +617,7 @@
         "number": "01",
         "title": "UI/UX Design",
         "accent": "#c9a96e",
-        "desc": "Creating intuitive, user-centered interfaces for mobile and web products. From wireframes and user flows through to high-fidelity prototypes and design systems.",
+        "desc": "User-centred interface design for mobile apps and websites, from wireframes and user flows to interactive prototypes and design systems.",
         "tags": [
           "Wireframing",
           "Prototyping",
@@ -625,7 +630,7 @@
         "number": "02",
         "title": "Product Design",
         "accent": "#6e9e8f",
-        "desc": "End-to-end product thinking — from defining the problem and mapping user journeys to shipping pixel-perfect interfaces that scale.",
+        "desc": "End-to-end digital product design: defining the problem, mapping user journeys, testing ideas and delivering interfaces that scale.",
         "tags": [
           "Product Strategy",
           "UX Research",
@@ -635,9 +640,9 @@
       },
       {
         "number": "03",
-        "title": "Brand Identity & Branding",
+        "title": "Branding & Visual Identity",
         "accent": "#d4826a",
-        "desc": "Building cohesive visual identities that communicate a brand's soul — logos, typography, colour systems, brand guidelines, and everything in between.",
+        "desc": "Cohesive brand identity design: logos, typography, colour systems and brand guidelines that keep your business consistent everywhere.",
         "tags": [
           "Logo Design",
           "Brand Guidelines",
@@ -650,7 +655,7 @@
         "number": "04",
         "title": "Creative Direction",
         "accent": "#c9a96e",
-        "desc": "Leading the creative vision across campaigns, shoots, and editorial projects. I guide concepts from ideation to final output.",
+        "desc": "Creative leadership for campaigns, shoots and editorial work, guiding each concept from the first idea to the final output.",
         "tags": [
           "Campaign Design",
           "Art Direction",
@@ -662,7 +667,7 @@
         "number": "05",
         "title": "Social Media & Marketing Design",
         "accent": "#6e9e8f",
-        "desc": "Designing high-performing visual content for digital marketing — social media posts, animated banners, web ads, and campaign assets.",
+        "desc": "Social media design and digital marketing visuals, including posts, animated banners, web ads and campaign assets.",
         "tags": [
           "Social Media",
           "Digital Marketing",
@@ -682,7 +687,7 @@
       "location": "Doha, Qatar",
       "availability": "Available worldwide",
       "heading": "Have a project in mind?",
-      "subtext": "Currently available for new projects and collaborations. Whether it's a brand identity, a product design, or a creative campaign — let's make it happen.",
+      "subtext": "I am open to new projects and collaborations in Qatar and worldwide. Whether you need UI/UX design, a brand identity or a social media campaign, let’s talk about your goals.",
       "formMode": "mailto",
       "formKey": "",
       "formEndpoint": ""
@@ -693,20 +698,20 @@
       "navAbout": "About",
       "navContact": "Contact",
       "hireMe": "Hire Me",
-      "footerBlurb": "Certified UI/UX designer based in",
+      "footerBlurb": "UI/UX designer and creative director based in",
       "workLabel": "— Selected Work",
-      "workHeading": "Projects that\n*define* the work.",
-      "workIntro": "A curated selection spanning branding, digital, editorial, motion, and packaging.",
+      "workHeading": "Design work that\n*delivers* results.",
+      "workIntro": "Selected UI/UX design, branding and social media projects for clients in Qatar, the USA, Saudi Arabia and Pakistan, alongside personal concepts.",
       "workAll": "All Projects",
       "viewProject": "View Project",
       "experienceLabel": "— Work Experience",
-      "experienceHeading": "8 years of\n*leading design.*",
+      "experienceHeading": "8+ years of\n*design leadership.*",
       "highlightsTitle": "Key Highlights",
       "toolsTitle": "Tools Used",
       "aboutLabel": "— About Me",
       "aboutHeading": "Turning ideas into\n*experiences*\nthat connect.",
-      "aboutFirst": "I'm *Abid Saif*, a certified UI/UX designer with a specialization from the *California Institute of Arts, USA*. With 8+ years of experience, I create intuitive interfaces that deliver seamless user experiences.",
-      "aboutSecond": "From mobile apps to full brand strategies, I stay updated with the latest design trends — currently based in *Doha, Qatar*.",
+      "aboutFirst": "I’m *Abid Saif*, a UI/UX designer and creative director with a specialization from the *California Institute of the Arts, USA*. Over 8+ years, I have designed intuitive interfaces for mobile and web products and led brand and campaign design.",
+      "aboutSecond": "My work spans user research, wireframing, prototyping, design systems and brand strategy. I am based in *Doha, Qatar*, and work with teams locally and remotely.",
       "educationTitle": "Education",
       "degree": "Bachelor's in Computer Science",
       "school": "Hazara University Mansehra · July 2014 – January 2018",
@@ -740,13 +745,13 @@
       "formName": "Your Name",
       "formNameHint": "Full name",
       "formProject": "Project Type",
-      "formProjectHint": "e.g. UI/UX Design, Branding, Campaign…",
+      "formProjectHint": "e.g. UI/UX design, branding, social media campaign…",
       "formMessage": "Message",
-      "formMessageHint": "Tell me about your project, timeline, and budget…",
+      "formMessageHint": "Tell me about your project, timeline and budget…",
       "formSend": "Send Message →",
       "formSending": "Sending…",
       "formSentTitle": "Message sent!",
-      "formSentText": "Abid will get back to you within 24 hours.",
+      "formSentText": "Thank you. Abid will get back to you within 24 hours.",
       "formOpenedTitle": "Almost done",
       "formOpenedText": "Your email app should now be open. Press send there to deliver the message.",
       "formFailed": "The message could not be sent. Please email directly:"
@@ -771,32 +776,32 @@
         "blur": 0,
         "overlayStrength": 12
       },
-      "bio": "مصمم UI/UX معتمد من معهد كاليفورنيا للفنون مع أكثر من 8 سنوات من الخبرة في تصميم واجهات مستخدم بديهية وتجارب علامات تجارية حائزة على جوائز.",
+      "bio": "مصمم واجهات وتجربة المستخدم ومدير إبداعي في الدوحة، قطر. بخبرة تتجاوز 8 سنوات وتخصص في تصميم UI/UX من معهد كاليفورنيا للفنون، أصمم تطبيقات ومواقع وهويات بصرية واضحة تتمحور حول المستخدم.",
       "roles": [
         "مصمم UI/UX",
-        "مصمم منتجات",
+        "مصمم منتجات رقمية",
         "مدير إبداعي",
         "باحث تجربة المستخدم",
-        "متخصص تصميم"
+        "مصمم هوية بصرية"
       ],
-      "ctaPrimary": "عرض أعمالي",
-      "ctaSecondary": "← معرض بيهانس",
+      "ctaPrimary": "استعرض أعمالي",
+      "ctaSecondary": "← أعمالي على بيهانس",
       "behanceUrl": "https://www.behance.net/asaif",
-      "location": "الدوحة، قطر · متاح عالمياً",
+      "location": "الدوحة، قطر · متاح للعمل عالمياً",
       "yearsExp": "8+"
     },
     "projects": [
       {
         "id": "01",
-        "category": "حملة وسائل تواصل اجتماعي",
-        "title": "حملة برايم 2024",
-        "company": "abid saif · Freelance",
+        "category": "حملة وسائل التواصل الاجتماعي",
+        "title": "حملة برايم على وسائل التواصل 2024",
+        "company": "عابد سيف · عمل حر",
         "year": "2024",
-        "desc": "حملة كاملة على وسائل التواصل الاجتماعي مبنية على فكرة إبداعية واحدة، امتدت عبر مجموعة متكاملة من المنشورات والقصص والمواد الترويجية.",
+        "desc": "حملة على وسائل التواصل الاجتماعي مبنية على فكرة إبداعية واحدة، نُفذت باتساق عبر المنشورات والقصص والمواد الترويجية.",
         "tags": [
-          "Social Media",
-          "Campaign",
-          "Art Direction"
+          "وسائل التواصل",
+          "حملة إعلانية",
+          "توجيه فني"
         ],
         "accent": "#c9a96e",
         "image": "asset:portfolio/prime-campaign-2024/033c10204572777.66ab37001f2a9.jpg",
@@ -812,15 +817,15 @@
       },
       {
         "id": "02",
-        "category": "هوية بصرية ووسائل تواصل",
-        "title": "إعادة تصميم هوية كلود على وسائل التواصل",
-        "company": "Kulud Pharmacy · Qatar",
+        "category": "الهوية البصرية ووسائل التواصل",
+        "title": "تجديد هوية صيدليات كلود على وسائل التواصل",
+        "company": "صيدليات كلود · قطر",
         "year": "2024",
-        "desc": "تحديث الهوية البصرية لحسابات كلود للصيدليات على وسائل التواصل، بإدخال نظام شبكي جديد ولغة ألوان وقوالب منشورات جديدة تُستخدم عبر جميع القنوات.",
+        "desc": "تجديد الهوية البصرية لصيدليات كلود في قطر على وسائل التواصل، بنظام شبكي ولوحة ألوان وقوالب منشورات جديدة لجميع القنوات.",
         "tags": [
-          "Branding",
-          "Social Media",
-          "Design System"
+          "هوية بصرية",
+          "وسائل التواصل",
+          "نظام تصميم"
         ],
         "accent": "#6e9e8f",
         "image": "asset:portfolio/kulud-social-media-rebranding-2024/04c8ff190363177.65b9de1475f91.jpg",
@@ -840,14 +845,14 @@
       },
       {
         "id": "03",
-        "category": "تصميم وسائل تواصل",
-        "title": "حملات وسائل التواصل 2024",
-        "company": "abid saif · Freelance",
+        "category": "تصميم وسائل التواصل",
+        "title": "حملات وسائل التواصل الاجتماعي 2024",
+        "company": "عابد سيف · عمل حر",
         "year": "2024",
-        "desc": "مجموعة من الحملات المستقلة وسلاسل المنشورات المصممة لعملاء مختلفين وإطلاقات منتجات على مدار العام.",
+        "desc": "أفكار حملات وسلاسل منشورات صُممت لعدد من العملاء وإطلاقات المنتجات خلال عام 2024.",
         "tags": [
-          "Social Media",
-          "Campaign"
+          "وسائل التواصل",
+          "حملة إعلانية"
         ],
         "accent": "#d4826a",
         "image": "asset:portfolio/social-media-campaigns-2024/2293ee204568759.66ab27acf2984.jpg",
@@ -870,15 +875,15 @@
       },
       {
         "id": "04",
-        "category": "تصميم إعلانات عربية",
-        "title": "إعلانات عربية لوسائل التواصل",
-        "company": "abid saif · Freelance",
+        "category": "تصميم الإعلانات العربية",
+        "title": "تصميم إعلانات عربية لوسائل التواصل",
+        "company": "عابد سيف · عمل حر",
         "year": "2024",
-        "desc": "تصاميم إعلانية باللغة العربية أولاً لمنصات التواصل الاجتماعي، مع مراعاة التوازن بين الطباعة والتخطيط ثنائي اللغة للجمهور من اليمين إلى اليسار.",
+        "desc": "إعلانات لوسائل التواصل تبدأ من اللغة العربية، وتوازن بين الخطوط ثنائية اللغة والتخطيط من اليمين إلى اليسار.",
         "tags": [
-          "Social Media",
-          "Arabic Typography",
-          "Ads"
+          "وسائل التواصل",
+          "خطوط عربية",
+          "إعلانات"
         ],
         "accent": "#c9a96e",
         "image": "asset:portfolio/arabic-social-media-ads-2024/024d86191566181.65cdcbfd3821b.jpg",
@@ -900,15 +905,15 @@
       },
       {
         "id": "05",
-        "category": "وسائل تواصل صحية",
-        "title": "وسائل التواصل لصيدليات كلود",
-        "company": "Kulud Pharmacy · Qatar",
+        "category": "وسائل التواصل في القطاع الصحي",
+        "title": "تصاميم التواصل الاجتماعي لصيدليات كلود",
+        "company": "صيدليات كلود · قطر",
         "year": "2023–Now",
-        "desc": "دعم تصميم مستمر لحسابات كلود للصيدليات على وسائل التواصل الاجتماعي — علامة صحية بأكثر من 100 فرع في قطر — يغطي العروض ومنشورات التوعية الصحية والحملات الموسمية.",
+        "desc": "تصميم مستمر لمحتوى صيدليات كلود، وهي علامة صحية لها أكثر من 100 فرع في قطر: العروض والتوعية الصحية والحملات الموسمية.",
         "tags": [
-          "Social Media",
-          "Healthcare",
-          "Branding"
+          "وسائل التواصل",
+          "رعاية صحية",
+          "هوية بصرية"
         ],
         "accent": "#6e9e8f",
         "image": "asset:portfolio/social-media-design-kulud-pharmacy-qatar-2023/13015f187440171.658911b7db1fe.jpg",
@@ -929,14 +934,14 @@
       },
       {
         "id": "06",
-        "category": "وسائل تواصل مؤسسية",
-        "title": "وسائل التواصل لأتلانتس BPO",
+        "category": "وسائل التواصل المؤسسية",
+        "title": "تصاميم التواصل الاجتماعي لأتلانتس BPO",
         "company": "Atlantis Tech · USA",
         "year": "2023",
-        "desc": "تصاميم لوسائل التواصل الاجتماعي لشركة أتلانتس BPO، لإبراز خدمات التعهيد الخاصة بالعلامة التجارية بأسلوب مؤسسي أنيق.",
+        "desc": "تصاميم مؤسسية أنيقة تعرض خدمات التعهيد لشركة Atlantis BPO على وسائل التواصل.",
         "tags": [
-          "Social Media",
-          "Corporate"
+          "وسائل التواصل",
+          "مؤسسي"
         ],
         "accent": "#d4826a",
         "image": "asset:portfolio/atlantis-bpo-social-media-2023/0a74b3161951527.63ce250103775.jpg",
@@ -953,14 +958,14 @@
       },
       {
         "id": "07",
-        "category": "تسويق تطبيقات",
-        "title": "وسائل التواصل لتطبيق مارشا",
+        "category": "تسويق التطبيقات",
+        "title": "حملة إطلاق تطبيق مارشا",
         "company": "Atlantis Tech · USA",
         "year": "2023",
-        "desc": "تصاميم لإطلاق تطبيق Marcha على وسائل التواصل الاجتماعي، لتعريف الجمهور الجديد بالمنتج وميزات الحجز الأساسية فيه.",
+        "desc": "تصاميم لإطلاق تطبيق Marcha تعرّف المستخدمين الجدد بالتطبيق وميزات الحجز الأساسية فيه.",
         "tags": [
-          "Social Media",
-          "App Marketing"
+          "وسائل التواصل",
+          "تسويق التطبيقات"
         ],
         "accent": "#c9a96e",
         "image": "asset:portfolio/social-media-marcha-app-2023/137afa172317131.647da0a61a402.jpg",
@@ -973,12 +978,12 @@
         "id": "08",
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تصاميم ترويجية مفاهيمية لنوكيا",
-        "company": "Personal Project",
+        "company": "مشروع شخصي",
         "year": "2023",
-        "desc": "مشروع مفاهيمي شخصي لإعادة تخيل التصاميم الترويجية لنوكيا، باستكشاف تكوينات بأسلوب تصوير المنتجات وطباعة جريئة.",
+        "desc": "مشروع مفاهيمي شخصي وغير رسمي يستكشف التصاميم الترويجية لنوكيا بتكوينات تبرز المنتج وخطوط جريئة.",
         "tags": [
-          "Concept",
-          "Art Direction"
+          "مشروع مفاهيمي",
+          "توجيه فني"
         ],
         "accent": "#6e9e8f",
         "image": "asset:portfolio/nokia-unofficial-promotional-designs-2023/4230af165588115.6409ec74ad7f3.jpg",
@@ -995,13 +1000,13 @@
       {
         "id": "09",
         "category": "مشروع مفاهيمي (غير رسمي)",
-        "title": "تحدي تصميم — علامات تجارية شهيرة",
-        "company": "Personal Project",
+        "title": "تحدي التصميم: علامات تجارية شهيرة",
+        "company": "مشروع شخصي",
         "year": "2023",
-        "desc": "تمرين تصميم شخصي لإعادة صياغة الحضور الرقمي لعلامات تجارية عالمية معروفة على وسائل التواصل، لاستكشاف أفكار جديدة في التخطيط والهوية البصرية.",
+        "desc": "تمرين تصميم غير رسمي يعيد تصور حضور علامات معروفة على وسائل التواصل لتجربة أفكار جديدة في التخطيط والهوية.",
         "tags": [
-          "Concept",
-          "Branding"
+          "مشروع مفاهيمي",
+          "هوية بصرية"
         ],
         "accent": "#d4826a",
         "image": "asset:portfolio/unofficial-design-challenge-for-famous-brands-2023/131eb1180448753.65cdb0238f8b0.jpg",
@@ -1015,14 +1020,14 @@
       },
       {
         "id": "10",
-        "category": "تصميم وسائل تواصل",
-        "title": "وسائل التواصل لـ Webber Naturals",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لـ Webber Naturals",
         "company": "Webber Naturals",
         "year": "2023",
-        "desc": "تصميم منشورات لوسائل التواصل الاجتماعي لعلامة Webber Naturals، بترجمة هوية علامة المكملات الغذائية إلى تصاميم بصرية نظيفة تركز على المنتج.",
+        "desc": "منشورات تبرز المنتج لعلامة Webber Naturals المتخصصة في العافية والمكملات الغذائية.",
         "tags": [
-          "Social Media",
-          "Wellness"
+          "وسائل التواصل",
+          "العافية"
         ],
         "accent": "#c9a96e",
         "image": "asset:portfolio/webber-naturals-social-media-design/00abd0187441319.65891b2155aca.jpg",
@@ -1036,14 +1041,14 @@
       },
       {
         "id": "11",
-        "category": "تصميم وسائل تواصل",
-        "title": "وسائل التواصل لـ Rk Organics",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لـ RK Organics",
         "company": "Rk Organics · Collaboration",
         "year": "2023",
-        "desc": "تصميم بصري لوسائل التواصل الاجتماعي لعلامة Rk Organics، بالتعاون مع مصمم آخر على الحساب.",
+        "desc": "تصاميم بصرية لعلامة RK Organics على وسائل التواصل، بالتعاون مع مصمم زميل.",
         "tags": [
-          "Social Media",
-          "Collaboration"
+          "وسائل التواصل",
+          "تعاون"
         ],
         "accent": "#6e9e8f",
         "image": "asset:portfolio/social-media-designs-rk-organics/fd701d172142247.6479f40d2dc68.png",
@@ -1053,15 +1058,15 @@
       },
       {
         "id": "12",
-        "category": "وسائل تواصل عقارية",
-        "title": "وسائل التواصل لخلد للإنشاءات",
+        "category": "التسويق العقاري",
+        "title": "التسويق العقاري لشركة خلد للإنشاءات",
         "company": "Khuld Builders & Developers · Pakistan",
         "year": "2021–2022",
-        "desc": "نظام تصميم لوسائل التواصل الاجتماعي لشركة خلد للإنشاءات والتطوير، لدعم حملاتها العقارية بقوالب منشورات وهوية بصرية متسقة.",
+        "desc": "قوالب منشورات وهوية بصرية متسقة تدعم الحملات العقارية لشركة خلد للإنشاءات والتطوير.",
         "tags": [
-          "Social Media",
-          "Real Estate",
-          "Branding"
+          "وسائل التواصل",
+          "عقارات",
+          "هوية بصرية"
         ],
         "accent": "#d4826a",
         "image": "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
@@ -1073,10 +1078,10 @@
       {
         "id": "13",
         "category": "تصميم UI/UX",
-        "title": "دليل الأسلوب — تطبيق Revivee لشحن السيارات الكهربائية",
+        "title": "دليل الأسلوب لتطبيق Revivee لشحن السيارات الكهربائية",
         "company": "Revivee · مشروع شخصي",
         "year": "2023",
-        "desc": "دليل تصميم كامل لواجهة تطبيق Revivee لمشاركة شواحن السيارات الكهربائية — يغطي نظام الألوان والطباعة والأيقونات وأنماط المكونات المستخدمة عبر المنتج.",
+        "desc": "دليل أسلوب لتطبيق Revivee لمشاركة شواحن السيارات الكهربائية، يشمل الألوان والخطوط والأيقونات والمكونات.",
         "tags": [
           "UI/UX",
           "تصميم تطبيقات",
@@ -1123,10 +1128,10 @@
       {
         "id": "14",
         "category": "تصميم UI/UX",
-        "title": "تصميم واجهة تطبيق مشاركة الركوب",
+        "title": "تصميم واجهة تطبيق مشاركة الرحلات",
         "company": "QIDMS International · قطر",
         "year": "2023",
-        "desc": "تصميم واجهة وتجربة مستخدم لتطبيق مشاركة ركوب، يغطي رحلات المستخدم الأساسية وتصميم الشاشات بالتعاون مع QIDMS International.",
+        "desc": "تصميم رحلات المستخدم الأساسية وشاشات تطبيق لمشاركة الرحلات، بالتعاون مع QIDMS International.",
         "tags": [
           "UI/UX",
           "تصميم تطبيقات",
@@ -1144,11 +1149,11 @@
       },
       {
         "id": "15",
-        "category": "تصميم وسائل تواصل",
-        "title": "تصاميم وسائل التواصل لخالص",
+        "category": "تصميم وسائل التواصل",
+        "title": "تصاميم التواصل الاجتماعي لعلامة خالص",
         "company": "Khaalis · السعودية",
         "year": "2023",
-        "desc": "تصميم منشورات وسائل التواصل الاجتماعي لعلامة خالص السعودية، مصممة خصيصاً للسوق والجمهور المحلي.",
+        "desc": "منشورات لعلامة خالص مصممة خصيصاً للسوق السعودي وجمهوره.",
         "tags": [
           "وسائل التواصل",
           "السوق العربي",
@@ -1165,10 +1170,10 @@
       {
         "id": "16",
         "category": "تصميم UI/UX",
-        "title": "Resumee — تطبيق بناء السيرة الذاتية",
+        "title": "تطبيق Resumee لبناء السيرة الذاتية",
         "company": "QIDMS International · قطر",
         "year": "2023",
-        "desc": "تصميم واجهة وتجربة مستخدم لتطبيق Resumee لبناء السير الذاتية الاحترافية، بالتعاون مع QIDMS International.",
+        "desc": "تصميم واجهة وتجربة المستخدم لتطبيق Resumee لإنشاء السير الذاتية الاحترافية، بالتعاون مع QIDMS International.",
         "tags": [
           "UI/UX",
           "تصميم تطبيقات",
@@ -1185,10 +1190,10 @@
       {
         "id": "17",
         "category": "تصميم إنفوجرافيك",
-        "title": "مخطط قطع اللحوم",
+        "title": "إنفوجرافيك قطع اللحوم",
         "company": "QIDMS International · قطر",
         "year": "2020",
-        "desc": "مخطط معلوماتي يوضح قطع اللحوم المختلفة، مصمم لمرجعية بصرية واضحة واستخدام تعليمي.",
+        "desc": "إنفوجرافيك مرسوم يوضح قطع اللحوم بوصفه مرجعاً بصرياً وتعليمياً واضحاً.",
         "tags": [
           "إنفوجرافيك",
           "رسوم توضيحية"
@@ -1202,12 +1207,17 @@
         ]
       },
       {
-        "category": "",
-        "title": "Metrash",
+        "category": "مشروع مفاهيمي (غير رسمي)",
+        "title": "تصور لإعادة تصميم تطبيق مطراش",
         "company": "",
         "year": "",
-        "desc": "",
-        "tags": [],
+        "desc": "دراسة حالة غير رسمية في UI/UX تعيد تصور تطبيق مطراش للخدمات الحكومية في قطر بمزيد من السرعة والوضوح والثقة، بالعربية والإنجليزية.",
+        "tags": [
+          "UI/UX",
+          "إعادة تصميم تطبيق",
+          "دراسة حالة",
+          "عربي وإنجليزي"
+        ],
         "accent": "#c9a96e",
         "image": "asset:uploads/932dba5648543d0c915d.webp",
         "screens": [
@@ -1258,12 +1268,12 @@
         "period": "2023 – الحاضر",
         "accent": "#c9a96e",
         "current": true,
-        "desc": "قيادة تحسينات UI/UX واستراتيجيات العلامة التجارية لإحدى أكبر سلاسل الصيدليات في قطر بأكثر من 100 فرع.",
+        "desc": "قيادة تحسينات UI/UX واستراتيجية العلامة لصيدليات كلود، إحدى أكبر سلاسل الصيدليات في قطر بأكثر من 100 فرع.",
         "highlights": [
-          "إعادة تصميم تطبيق كلود كلياً من البحث حتى التسليم",
-          "تجديد استراتيجية العلامة التجارية عبر نقاط الاتصال الرقمية والمطبوعة",
-          "تصميم البانرات لجميع الفروع",
-          "تحقيق نمو 60٪ في الحضور الرقمي"
+          "إعادة تصميم واجهة وتجربة تطبيق كلود من البحث حتى التسليم",
+          "تجديد استراتيجية العلامة في المواد المطبوعة والرقمية",
+          "تصميم بانرات الويب والتطبيق لأكثر من 100 فرع",
+          "تحقيق نمو 60٪ في الحضور الرقمي من خلال استراتيجية التصميم"
         ],
         "tools": [
           "Figma",
@@ -1281,12 +1291,12 @@
         "period": "2022 – 2023",
         "accent": "#6e9e8f",
         "current": false,
-        "desc": "قيادة تصميم UI/UX لمنتجات برمجية متعددة متزامنة والعمل مع فرق متعددة الوظائف عبر المناطق الزمنية.",
+        "desc": "قيادة تصميم UI/UX لعدة منتجات برمجية في وقت واحد، من نظام لإدارة دورة الإيرادات إلى تطبيق محادثة بالذكاء الاصطناعي، مع فرق متعددة التخصصات في مناطق زمنية مختلفة.",
         "highlights": [
-          "Atlantis RCM — نظام إدارة دورة الإيرادات",
+          "Atlantis RCM: نظام ويب لإدارة دورة الإيرادات",
           "منصة Tri Link لخدمات الإنترنت اللاسلكي",
-          "تطبيق RAI للمحادثة بالذكاء الاصطناعي",
-          "تطبيق Marcha للحجز"
+          "تطبيق المحادثة RAI AI Relation لنظامي iOS وAndroid",
+          "تطبيق الحجز Marcha لنظامي iOS وAndroid"
         ],
         "tools": [
           "Figma",
@@ -1303,12 +1313,12 @@
         "period": "2021 – 2022",
         "accent": "#d4826a",
         "current": false,
-        "desc": "قيادة التوجيه الإبداعي لمطور عقاري وإنتاج حملات خارجية ومواد تسويقية ومواقع إلكترونية.",
+        "desc": "قيادة التوجيه الإبداعي لمطور عقاري، وإنتاج حملات خارجية ومواد تسويق رقمي ومواقع إلكترونية تدعم المبيعات.",
         "highlights": [
-          "قيادة تصميم الحملات الخارجية والرقمية",
-          "تصميم المواقع والمواد التسويقية الكاملة",
-          "التعاون مع فرق المبيعات",
-          "إدارة وتوجيه المصممين"
+          "قيادة تصميم الحملات الخارجية والرقمية من البداية إلى النهاية",
+          "تصميم المواقع ومجموعات المواد التسويقية الكاملة",
+          "العمل المباشر مع فرق المبيعات على المتطلبات الإبداعية",
+          "إدارة المصممين المبتدئين وتوجيههم"
         ],
         "tools": [
           "Illustrator",
@@ -1325,12 +1335,12 @@
         "period": "2019 – 2021",
         "accent": "#c9a96e",
         "current": false,
-        "desc": "قيادة حملات تصميم واسعة النطاق للمدينة الذكية العاصمة — أحد أبرز مشاريع العقارات في باكستان.",
+        "desc": "قيادة حملات تصميم واسعة لمشروع Capital Smart City، أحد أبرز المشاريع العقارية في باكستان.",
         "highlights": [
-          "قيادة الحملات الإبداعية في إسلام آباد ولاهور",
-          "تصميم مواد التسويق والعلامة التجارية",
-          "تنسيق سير عمل التصميم",
-          "إدارة معايير جودة فريق التصميم"
+          "قيادة الحملات الإبداعية للمشروع في إسلام آباد ولاهور",
+          "تصميم المواد التسويقية ومواد الهوية للفعاليات",
+          "تنسيق سير عمل التصميم مع أصحاب المصلحة",
+          "إدارة إنتاج الفريق ومعايير الجودة"
         ],
         "tools": [
           "Illustrator",
@@ -1346,12 +1356,12 @@
         "period": "2018 – 2019",
         "accent": "#6e9e8f",
         "current": false,
-        "desc": "بدأت مسيرتي المهنية ببناء تطبيقات جوال وويب بما في ذلك \"Bfare\" — تطبيق مشاركة الرحلات للسوق الأسترالي.",
+        "desc": "بدأت مسيرتي بتصميم تطبيقات الجوال والويب، ومنها Bfare لمشاركة الرحلات، المصمم لمنافسة كريم وأوبر وديدي في أستراليا.",
         "highlights": [
-          "تصميم تطبيق Bfare للسوق الأسترالي",
-          "منافسة كريم وأوبر وديدي",
-          "إنشاء تجربة مستخدم سهلة لتدفقات متعددة الأدوار",
-          "قيادة وإدارة فريق UI/UX"
+          "تصميم تطبيق Bfare لمشاركة الرحلات للسوق الأسترالي",
+          "تخطيط ميزات تضاهي خدمات مشاركة الرحلات الرائدة",
+          "تصميم رحلات واضحة للسائق والراكب",
+          "قيادة سير عمل فريق UI/UX"
         ],
         "tools": [
           "Adobe XD",
@@ -1363,9 +1373,9 @@
     "services": [
       {
         "number": "01",
-        "title": "تصميم UI/UX",
+        "title": "تصميم واجهات وتجربة المستخدم UI/UX",
         "accent": "#c9a96e",
-        "desc": "إنشاء واجهات بديهية تتمحور حول المستخدم للمنتجات الجوال والويب. من الإطارات السلكية وتدفقات المستخدم إلى النماذج الأولية عالية الدقة وأنظمة التصميم.",
+        "desc": "تصميم واجهات تتمحور حول المستخدم لتطبيقات الجوال والمواقع، من الإطارات السلكية ورحلات المستخدم إلى النماذج التفاعلية وأنظمة التصميم.",
         "tags": [
           "إطارات سلكية",
           "نماذج أولية",
@@ -1376,9 +1386,9 @@
       },
       {
         "number": "02",
-        "title": "تصميم المنتجات",
+        "title": "تصميم المنتجات الرقمية",
         "accent": "#6e9e8f",
-        "desc": "تفكير متكامل في المنتج — من تعريف المشكلة ورسم خرائط رحلات المستخدم إلى تقديم واجهات مصقولة بدقة.",
+        "desc": "تصميم متكامل للمنتج الرقمي: تحديد المشكلة، ورسم رحلات المستخدم، واختبار الأفكار، وتسليم واجهات قابلة للتوسع.",
         "tags": [
           "استراتيجية المنتج",
           "بحث UX",
@@ -1388,9 +1398,9 @@
       },
       {
         "number": "03",
-        "title": "هوية العلامة التجارية",
+        "title": "تصميم الهوية البصرية والعلامة التجارية",
         "accent": "#d4826a",
-        "desc": "بناء هويات بصرية متماسكة تعكس روح العلامة التجارية — شعارات وطباعة وأنظمة ألوان وإرشادات العلامة التجارية.",
+        "desc": "هويات متماسكة تشمل الشعارات والخطوط وأنظمة الألوان ودليل العلامة، لتظهر علامتك باتساق في كل مكان.",
         "tags": [
           "تصميم الشعار",
           "إرشادات العلامة",
@@ -1403,7 +1413,7 @@
         "number": "04",
         "title": "الإدارة الإبداعية",
         "accent": "#c9a96e",
-        "desc": "قيادة الرؤية الإبداعية عبر الحملات والمشاريع التحريرية. أوجه المفاهيم من التفكير حتى المخرج النهائي.",
+        "desc": "قيادة إبداعية للحملات وجلسات التصوير والأعمال التحريرية، من الفكرة الأولى حتى المخرج النهائي.",
         "tags": [
           "تصميم الحملات",
           "توجيه فني",
@@ -1413,9 +1423,9 @@
       },
       {
         "number": "05",
-        "title": "تصميم وسائل التواصل والتسويق",
+        "title": "تصميم وسائل التواصل والتسويق الرقمي",
         "accent": "#6e9e8f",
-        "desc": "تصميم محتوى بصري عالي الأداء للتسويق الرقمي — منشورات وسائل التواصل والبانرات المتحركة وأصول الحملات.",
+        "desc": "تصميم محتوى التسويق الرقمي، من منشورات التواصل والبانرات المتحركة إلى إعلانات الويب ومواد الحملات.",
         "tags": [
           "وسائل التواصل",
           "التسويق الرقمي",
@@ -1433,9 +1443,9 @@
       "facebook": "https://facebook.com/themercurytech",
       "youtube": "https://youtube.com/@channel/UCAABDtm19JTD-wW1QIvYMsA",
       "location": "الدوحة، قطر",
-      "availability": "متاح عالمياً",
+      "availability": "متاح للعمل عالمياً",
       "heading": "هل لديك مشروع؟",
-      "subtext": "متاح حالياً لمشاريع وتعاونات جديدة. سواء كانت هوية بصرية أو تصميم منتج أو حملة إبداعية — دعنا نصنعها معاً.",
+      "subtext": "أرحب بالمشاريع والتعاونات الجديدة في قطر وخارجها. سواء كنت تحتاج إلى تصميم واجهات وتجربة مستخدم، أو هوية بصرية، أو حملة على وسائل التواصل الاجتماعي، دعنا نتحدث عن أهدافك.",
       "formMode": "mailto",
       "formKey": "",
       "formEndpoint": ""
@@ -1446,20 +1456,20 @@
       "navAbout": "عني",
       "navContact": "تواصل",
       "hireMe": "وظفني",
-      "footerBlurb": "مصمم UI/UX معتمد، مقيم في",
+      "footerBlurb": "مصمم UI/UX ومدير إبداعي، مقيم في",
       "workLabel": "— أعمال مختارة",
-      "workHeading": "مشاريع تحدد\n*معايير* العمل.",
-      "workIntro": "مجموعة مختارة تشمل العلامات التجارية، الرقمية، التحرير، الموشن جرافيك، والتغليف.",
+      "workHeading": "تصاميم تحقق\n*نتائج* ملموسة.",
+      "workIntro": "مختارات من مشاريع تصميم الواجهات والهوية البصرية ووسائل التواصل الاجتماعي لعملاء في قطر والولايات المتحدة والسعودية وباكستان، إلى جانب مشاريع مفاهيمية شخصية.",
       "workAll": "جميع المشاريع",
       "viewProject": "عرض المشروع",
       "experienceLabel": "— الخبرات المهنية",
-      "experienceHeading": "٨ سنوات من\n*قيادة التصميم.*",
+      "experienceHeading": "أكثر من 8 سنوات في\n*قيادة التصميم.*",
       "highlightsTitle": "أبرز الإنجازات",
       "toolsTitle": "الأدوات المستخدمة",
       "aboutLabel": "— عني",
-      "aboutHeading": "تحويل الأفكار إلى\n*تجارب*\nتترك أثراً.",
-      "aboutFirst": "أنا *عابد سيف*، مصمم UI/UX معتمد من *معهد كاليفورنيا للفنون، الولايات المتحدة*. بخبرة تتجاوز 8 سنوات في تصميم واجهات مستخدم بديهية تقدم تجارب سلسة.",
-      "aboutSecond": "من تطبيقات الجوال إلى استراتيجيات العلامة التجارية الكاملة، أبقى على اطلاع بأحدث اتجاهات التصميم — ومقيم حالياً في *الدوحة، قطر*.",
+      "aboutHeading": "أحوّل الأفكار إلى\n*تجارب*\nتترك أثراً.",
+      "aboutFirst": "أنا *عابد سيف*، مصمم UI/UX ومدير إبداعي حاصل على تخصص من *معهد كاليفورنيا للفنون، الولايات المتحدة*. على مدى أكثر من 8 سنوات، صممت واجهات سهلة الاستخدام لتطبيقات الجوال والويب، وقدت تصميم الهويات والحملات.",
+      "aboutSecond": "يشمل عملي بحث المستخدم، والإطارات السلكية، والنماذج الأولية، وأنظمة التصميم، واستراتيجية العلامة التجارية. أقيم في *الدوحة، قطر*، وأعمل مع الفرق حضورياً وعن بُعد.",
       "educationTitle": "التعليم",
       "degree": "بكالوريوس في علوم الحاسب",
       "school": "جامعة هزارة مانسهرا · يوليو 2014 – يناير 2018",
@@ -1480,12 +1490,12 @@
       "certsTitle": "الشهادات المهنية",
       "certs": "2023 | تخصص في تصميم UI/UX | معهد كاليفورنيا للفنون، الولايات المتحدة\n2023 | مبادئ تصميم UX/UI | ميتا\n2023 | أجايل مع Atlassian Jira | أتلاسيان\n2023 | عمليات البرمجيات وممارسات أجايل | أتلاسيان",
       "servicesLabel": "— ما أقدمه",
-      "servicesHeading": "حيث تلتقي الاستراتيجية\nبـ*الحرفية.*",
-      "reviewsLabel": "— ماذا يقول العملاء",
-      "reviewsHeading": "الثقة تُبنى\nبـ*النتائج.*",
+      "servicesHeading": "حيث تلتقي الاستراتيجية\nبـ*الإتقان.*",
+      "reviewsLabel": "— آراء العملاء",
+      "reviewsHeading": "ثقة تُبنى\nبـ*النتائج.*",
       "reviewsSummary": "مبني على 58 تقييمات Google",
       "contactLabel": "— تواصل معي",
-      "contactHeading": "هل لديك\n*مشروع*\nفي الذهن؟",
+      "contactHeading": "هل لديك\n*مشروع*\nفي ذهنك؟",
       "emailLabel": "بريد إلكتروني",
       "phoneLabel": "هاتف",
       "portfolioLabel": "معرض الأعمال",
@@ -1493,13 +1503,13 @@
       "formName": "الاسم",
       "formNameHint": "الاسم الكامل",
       "formProject": "نوع المشروع",
-      "formProjectHint": "مثال: UI/UX، هوية بصرية...",
+      "formProjectHint": "مثال: تصميم UI/UX، هوية بصرية، حملة تسويقية…",
       "formMessage": "رسالتك",
-      "formMessageHint": "أخبرني عن مشروعك والجدول الزمني…",
+      "formMessageHint": "حدثني عن مشروعك والجدول الزمني والميزانية…",
       "formSend": "إرسال الرسالة ←",
       "formSending": "جارٍ الإرسال…",
       "formSentTitle": "تم إرسال الرسالة!",
-      "formSentText": "سيرد عليك عابد خلال 24 ساعة.",
+      "formSentText": "شكراً لك. سيتواصل معك عابد خلال 24 ساعة.",
       "formOpenedTitle": "خطوة أخيرة",
       "formOpenedText": "يُفترض أن تطبيق البريد قد فُتح. اضغط إرسال هناك لتصل رسالتك.",
       "formFailed": "تعذر إرسال الرسالة. راسلني مباشرة:"
@@ -2532,11 +2542,19 @@
     "headingSize": "normal"
   },
   "seo": {
-    "title": "",
-    "description": "",
-    "titleAr": "",
-    "descriptionAr": "",
-    "keywords": [],
+    "title": "Abid Saif | UI/UX & Product Designer in Doha, Qatar",
+    "description": "UI/UX designer and creative director in Doha, Qatar with 8+ years in app design, web design, branding and social media. View the portfolio and get in touch.",
+    "titleAr": "عابد سيف | مصمم UI/UX ومصمم منتجات في الدوحة، قطر",
+    "descriptionAr": "مصمم UI/UX ومدير إبداعي في الدوحة، قطر، بخبرة تتجاوز 8 سنوات في تصميم التطبيقات والمواقع والهوية البصرية ووسائل التواصل. استعرض الأعمال وتواصل معي.",
+    "keywords": [
+      "UI/UX designer",
+      "Product designer",
+      "Creative director",
+      "Doha",
+      "Qatar",
+      "Branding",
+      "App design"
+    ],
     "image": "",
     "siteUrl": "https://abidsaif697-sketch.github.io/Portfolio-Website/",
     "hideFromSearch": false
@@ -2560,7 +2578,7 @@
     },
     {
       "id": "testimonials",
-      "visible": true
+      "visible": false
     },
     {
       "id": "contact",
