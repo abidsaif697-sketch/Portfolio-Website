@@ -295,6 +295,7 @@ export default function ProjectModal({ project, onClose }) {
                   <motion.img
                     src={screens[activeScreen]}
                     alt={`${project.title} screen ${activeScreen + 1}`}
+                    decoding="sync"
                     onDoubleClick={toggleZoom}
                     drag
                     dragListener={zoom > 1}
@@ -305,12 +306,11 @@ export default function ProjectModal({ project, onClose }) {
                       width: '100%', height: '100%',
                       objectFit: 'contain', objectPosition: 'center',
                       x: panX, y: panY, scale: scaleMV,
+                      willChange: zoom > 1 ? 'transform' : 'auto',
                       cursor: zoom > 1 ? 'grab' : 'zoom-in',
                       touchAction: 'none',
                     }}
                   />
-                  {/* Subtle vignette */}
-                  <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, transparent 30%, rgba(8,8,8,0.3) 100%)', pointerEvents: 'none' }} />
                 </motion.div>
               </AnimatePresence>
 
