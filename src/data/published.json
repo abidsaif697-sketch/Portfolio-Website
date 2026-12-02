@@ -631,6 +631,41 @@
         ]
       },
       {
+        "id": "29",
+        "category": "Brand Identity",
+        "title": "Halfur Tech: Brand Guidelines",
+        "desc": "Brand guidelines for Halfur Tech, a technology and digital services company, covering the logo, red and black palette, typography, graphic language and slide layouts.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
+          "Technology",
+          "Slides"
+        ],
+        "company": "Halfur Tech",
+        "year": "",
+        "accent": "#B8140C",
+        "featured": false,
+        "image": "asset:uploads/abb76f69d1dd92e3738e.jpg",
+        "screens": [
+          "asset:uploads/95d25735d1629efd1b4b.jpg",
+          "asset:uploads/cc868bd32df4dcf42b27.jpg",
+          "asset:uploads/df5db520e4ed66eae910.jpg",
+          "asset:uploads/2f86d691d60306d42ec2.jpg",
+          "asset:uploads/865d093a81fea76875fc.jpg",
+          "asset:uploads/67a79fb401bfbaea6df9.jpg",
+          "asset:uploads/cd832ea5bf8846b7997e.jpg",
+          "asset:uploads/ff8c7a321c23068530e7.jpg",
+          "asset:uploads/c43a8a4a735f25041601.jpg",
+          "asset:uploads/4dbe7e9503bb7ccd8274.jpg",
+          "asset:uploads/ea54ee91de12ce28c04a.jpg",
+          "asset:uploads/8178b7c2d069a5d2234a.jpg",
+          "asset:uploads/b6dfa1c9e87ef1b16218.jpg",
+          "asset:uploads/a674ecea4d8f7ae61f2a.jpg",
+          "asset:uploads/19a0d3c6abeebe5c5332.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -1956,6 +1991,41 @@
           "asset:uploads/4ccb2366cd5cd19cc3b5.jpg",
           "asset:uploads/d761a2738981d8104ff7.jpg",
           "asset:uploads/f9dd0244405d5832e62e.jpg"
+        ]
+      },
+      {
+        "id": "29",
+        "category": "هوية بصرية",
+        "title": "هالفر تك: دليل الهوية",
+        "desc": "دليل هوية هالفر تك، شركة التقنية والخدمات الرقمية، يشمل الشعار والألوان والخطوط واللغة البصرية وتصاميم العروض.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "شعار",
+          "تقنية",
+          "عروض"
+        ],
+        "company": "Halfur Tech",
+        "year": "",
+        "accent": "#B8140C",
+        "featured": false,
+        "image": "asset:uploads/abb76f69d1dd92e3738e.jpg",
+        "screens": [
+          "asset:uploads/95d25735d1629efd1b4b.jpg",
+          "asset:uploads/cc868bd32df4dcf42b27.jpg",
+          "asset:uploads/df5db520e4ed66eae910.jpg",
+          "asset:uploads/2f86d691d60306d42ec2.jpg",
+          "asset:uploads/865d093a81fea76875fc.jpg",
+          "asset:uploads/67a79fb401bfbaea6df9.jpg",
+          "asset:uploads/cd832ea5bf8846b7997e.jpg",
+          "asset:uploads/ff8c7a321c23068530e7.jpg",
+          "asset:uploads/c43a8a4a735f25041601.jpg",
+          "asset:uploads/4dbe7e9503bb7ccd8274.jpg",
+          "asset:uploads/ea54ee91de12ce28c04a.jpg",
+          "asset:uploads/8178b7c2d069a5d2234a.jpg",
+          "asset:uploads/b6dfa1c9e87ef1b16218.jpg",
+          "asset:uploads/a674ecea4d8f7ae61f2a.jpg",
+          "asset:uploads/19a0d3c6abeebe5c5332.jpg"
         ]
       },
       {
