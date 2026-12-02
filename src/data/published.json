@@ -235,7 +235,7 @@
           "asset:uploads/5d829151a5261a8bb94e.jpg"
         ],
         "featured": true,
-        "hidden": true
+        "hidden": false
       },
       {
         "id": "05",
@@ -1131,7 +1131,7 @@
           "asset:uploads/5d829151a5261a8bb94e.jpg"
         ],
         "featured": true,
-        "hidden": true
+        "hidden": false
       },
       {
         "id": "05",
