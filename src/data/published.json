@@ -90,7 +90,7 @@
         "company": "",
         "year": "",
         "accent": "#14d3a4",
-        "image": "asset:uploads/26d822d95247be11a4e2.webp",
+        "image": "asset:uploads/6fec6478b95e2233c4c4.jpg",
         "screens": [
           "asset:uploads/3e5694adc724ec6d759f.jpg",
           "asset:uploads/e48c8bcf67f5a44ddf7a.jpg",
@@ -136,15 +136,15 @@
         ],
         "hidden": false,
         "featured": true,
-        "category": "UI/UX Design",
-        "title": "Bfare: Ride-Hailing & Delivery Platform",
-        "desc": "A UI/UX design concept for Bfare, a ride-hailing and package delivery platform. It covers the rider app, proposed driver and delivery journeys, admin and fleet dashboards, a website and one shared design system.",
+        "category": "Brand Identity",
+        "title": "Bfare: Brand Guidelines",
+        "desc": "The complete brand guidelines for Bfare, a ride-hailing and delivery platform: logo, colour, typography, imagery, interface and applications, in 41 pages.",
         "tags": [
-          "UI/UX",
-          "Mobile App",
-          "Web Dashboard",
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
           "Design System",
-          "Website"
+          "Typography"
         ]
       },
       {
@@ -985,7 +985,7 @@
         "company": "",
         "year": "",
         "accent": "#14d3a4",
-        "image": "asset:uploads/26d822d95247be11a4e2.webp",
+        "image": "asset:uploads/6fec6478b95e2233c4c4.jpg",
         "screens": [
           "asset:uploads/3e5694adc724ec6d759f.jpg",
           "asset:uploads/e48c8bcf67f5a44ddf7a.jpg",
@@ -1031,15 +1031,15 @@
         ],
         "hidden": false,
         "featured": true,
-        "category": "تصميم واجهات وتجربة المستخدم",
-        "title": "Bfare: منصة لطلب الرحلات وتوصيل الطرود",
-        "desc": "تصور تصميمي لواجهات وتجربة المستخدم لمنصة Bfare لطلب الرحلات وتوصيل الطرود. يشمل تطبيق الراكب، ورحلات مقترحة للسائق والتوصيل، ولوحات تحكم للإدارة وأصحاب الأساطيل، وموقعًا إلكترونيًا، ونظام تصميم موحدًا.",
+        "category": "هوية بصرية",
+        "title": "بيفير: دليل الهوية البصرية",
+        "desc": "دليل الهوية البصرية الكامل لبيفير، منصة توصيل الركاب والطرود: الشعار والألوان والخطوط والصور والواجهة والتطبيقات في ٤١ صفحة.",
         "tags": [
-          "UI/UX",
-          "تطبيق جوال",
-          "لوحة تحكم",
-          "نظام تصميم",
-          "موقع إلكتروني"
+          "هوية بصرية",
+          "دليل الهوية",
+          "الشعار",
+          "نظام التصميم",
+          "الخطوط"
         ]
       },
       {
