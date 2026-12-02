@@ -600,6 +600,43 @@
         ]
       },
       {
+        "id": "28",
+        "category": "Brand Identity",
+        "title": "Khaalis: Brand Guidelines",
+        "desc": "Brand guidelines for Khaalis, a pure fruit brand, covering the leaf logo, colour palette, Poppins typography and the fruit-cut social post system.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Social Media",
+          "Logo",
+          "Fruit"
+        ],
+        "company": "Khaalis",
+        "year": "",
+        "accent": "#3F8F1E",
+        "featured": false,
+        "image": "asset:uploads/6decb44ed4fd2a7f7b80.jpg",
+        "screens": [
+          "asset:uploads/36146d05a358b1f442c9.jpg",
+          "asset:uploads/017a224cb6a4836da4b6.jpg",
+          "asset:uploads/754928f6562e9e25365c.jpg",
+          "asset:uploads/e4b9fc119538f03a9a82.jpg",
+          "asset:uploads/17537f64e3f7446a8406.jpg",
+          "asset:uploads/15efc4e7fa2702d14371.jpg",
+          "asset:uploads/6741b872ea218aa3c50a.jpg",
+          "asset:uploads/f3dae49e6735cf4ea8c4.jpg",
+          "asset:uploads/8ce82e3153ba17565dfe.jpg",
+          "asset:uploads/521a65ffd99e10f72da6.jpg",
+          "asset:uploads/f8572090f9ded8193e79.jpg",
+          "asset:uploads/503bfeba0162724693c7.jpg",
+          "asset:uploads/c485796d786f9b8198de.jpg",
+          "asset:uploads/d6327695325ce0b6c93f.jpg",
+          "asset:uploads/4ecab3ef1fb69864ef08.jpg",
+          "asset:uploads/e2bada6719c5076b62f4.jpg",
+          "asset:uploads/ce630becc708fe6d3165.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -1894,6 +1931,43 @@
           "asset:uploads/cb82cb5a9d2082dce047.jpg",
           "asset:uploads/233f68137f1bfe96944a.jpg",
           "asset:uploads/d379589517780e617544.jpg"
+        ]
+      },
+      {
+        "id": "28",
+        "category": "هوية بصرية",
+        "title": "خالص: دليل الهوية",
+        "desc": "دليل هوية خالص للفواكه الطبيعية، يشمل الشعار والألوان والخطوط ونظام منشورات الفواكه على وسائل التواصل.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "تواصل اجتماعي",
+          "شعار",
+          "فواكه"
+        ],
+        "company": "Khaalis",
+        "year": "",
+        "accent": "#3F8F1E",
+        "featured": false,
+        "image": "asset:uploads/6decb44ed4fd2a7f7b80.jpg",
+        "screens": [
+          "asset:uploads/36146d05a358b1f442c9.jpg",
+          "asset:uploads/017a224cb6a4836da4b6.jpg",
+          "asset:uploads/754928f6562e9e25365c.jpg",
+          "asset:uploads/e4b9fc119538f03a9a82.jpg",
+          "asset:uploads/17537f64e3f7446a8406.jpg",
+          "asset:uploads/15efc4e7fa2702d14371.jpg",
+          "asset:uploads/6741b872ea218aa3c50a.jpg",
+          "asset:uploads/f3dae49e6735cf4ea8c4.jpg",
+          "asset:uploads/8ce82e3153ba17565dfe.jpg",
+          "asset:uploads/521a65ffd99e10f72da6.jpg",
+          "asset:uploads/f8572090f9ded8193e79.jpg",
+          "asset:uploads/503bfeba0162724693c7.jpg",
+          "asset:uploads/c485796d786f9b8198de.jpg",
+          "asset:uploads/d6327695325ce0b6c93f.jpg",
+          "asset:uploads/4ecab3ef1fb69864ef08.jpg",
+          "asset:uploads/e2bada6719c5076b62f4.jpg",
+          "asset:uploads/ce630becc708fe6d3165.jpg"
         ]
       },
       {
