@@ -81,7 +81,7 @@
           "asset:uploads/1bc0979bdd0effcd2752.webp",
           "asset:uploads/f91de3f82a65cda62b6f.webp"
         ],
-        "hidden": false,
+        "hidden": true,
         "featured": true,
         "id": "01"
       },
@@ -1005,7 +1005,7 @@
           "asset:uploads/1bc0979bdd0effcd2752.webp",
           "asset:uploads/f91de3f82a65cda62b6f.webp"
         ],
-        "hidden": false,
+        "hidden": true,
         "featured": true,
         "id": "01"
       },
