@@ -563,6 +563,43 @@
         ]
       },
       {
+        "id": "27",
+        "category": "Brand Identity",
+        "title": "Seven Oceans Digital Marketing: Brand Guidelines",
+        "desc": "Brand guidelines for Seven Oceans Digital Marketing Private Ltd., covering the wave-striped 7 logo, ocean palette, typography and a social media post system.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Social Media",
+          "Logo",
+          "Marketing"
+        ],
+        "company": "Seven Oceans",
+        "year": "",
+        "accent": "#C8A870",
+        "featured": false,
+        "image": "asset:uploads/5b24cf8847ace2a04def.jpg",
+        "screens": [
+          "asset:uploads/2eedd05481544acf55c1.jpg",
+          "asset:uploads/78b94070020b44f61b39.jpg",
+          "asset:uploads/c7e6d4efa569344fd3ef.jpg",
+          "asset:uploads/99bff6e44eeb00a6057a.jpg",
+          "asset:uploads/94274fd5d52b8f10b4ed.jpg",
+          "asset:uploads/d55b018b3aedcc036009.jpg",
+          "asset:uploads/f2bab3230239dc00c75d.jpg",
+          "asset:uploads/b44bf9d5f7c1cd743a86.jpg",
+          "asset:uploads/427f60b4f63b2930c742.jpg",
+          "asset:uploads/f7b33bb534732c52f233.jpg",
+          "asset:uploads/b4fbf7db768a70824e4a.jpg",
+          "asset:uploads/41089eab8a45abd00bf2.jpg",
+          "asset:uploads/b0719adb243f01723f20.jpg",
+          "asset:uploads/52844dea578364e6cca7.jpg",
+          "asset:uploads/cb82cb5a9d2082dce047.jpg",
+          "asset:uploads/233f68137f1bfe96944a.jpg",
+          "asset:uploads/d379589517780e617544.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -1820,6 +1857,43 @@
           "asset:uploads/56407c55cd9249c9440f.jpg",
           "asset:uploads/675ef07978d5b82e9a25.jpg",
           "asset:uploads/3a8a8236c503c0e08e6f.jpg"
+        ]
+      },
+      {
+        "id": "27",
+        "category": "هوية بصرية",
+        "title": "سفن أوشنز للتسويق الرقمي: دليل الهوية",
+        "desc": "دليل هوية سفن أوشنز للتسويق الرقمي، يشمل الشعار والألوان والخطوط ونظام منشورات التواصل الاجتماعي.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "تواصل اجتماعي",
+          "شعار",
+          "تسويق"
+        ],
+        "company": "Seven Oceans",
+        "year": "",
+        "accent": "#C8A870",
+        "featured": false,
+        "image": "asset:uploads/5b24cf8847ace2a04def.jpg",
+        "screens": [
+          "asset:uploads/2eedd05481544acf55c1.jpg",
+          "asset:uploads/78b94070020b44f61b39.jpg",
+          "asset:uploads/c7e6d4efa569344fd3ef.jpg",
+          "asset:uploads/99bff6e44eeb00a6057a.jpg",
+          "asset:uploads/94274fd5d52b8f10b4ed.jpg",
+          "asset:uploads/d55b018b3aedcc036009.jpg",
+          "asset:uploads/f2bab3230239dc00c75d.jpg",
+          "asset:uploads/b44bf9d5f7c1cd743a86.jpg",
+          "asset:uploads/427f60b4f63b2930c742.jpg",
+          "asset:uploads/f7b33bb534732c52f233.jpg",
+          "asset:uploads/b4fbf7db768a70824e4a.jpg",
+          "asset:uploads/41089eab8a45abd00bf2.jpg",
+          "asset:uploads/b0719adb243f01723f20.jpg",
+          "asset:uploads/52844dea578364e6cca7.jpg",
+          "asset:uploads/cb82cb5a9d2082dce047.jpg",
+          "asset:uploads/233f68137f1bfe96944a.jpg",
+          "asset:uploads/d379589517780e617544.jpg"
         ]
       },
       {
