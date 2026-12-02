@@ -746,6 +746,46 @@
         ]
       },
       {
+        "id": "32",
+        "category": "Brand Identity",
+        "title": "Atlantis RCM: Brand Guidelines",
+        "desc": "Brand guidelines for Atlantis Revenue Cycle Management, covering the logo and lockups, blue and teal palette, Poppins typography, graphic language, interface elements and applications.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
+          "Healthcare",
+          "Typography"
+        ],
+        "company": "Atlantis RCM",
+        "year": "",
+        "accent": "#1F6FDC",
+        "featured": false,
+        "image": "asset:uploads/3a07b489c8f55945cacb.jpg",
+        "screens": [
+          "asset:uploads/1e330abcc1b8cfdf8a51.jpg",
+          "asset:uploads/c6a92ced041f0e20f7e2.jpg",
+          "asset:uploads/ce035f0c35ff8bcb4e8f.jpg",
+          "asset:uploads/6e1ac5b05a0a77e90621.jpg",
+          "asset:uploads/24d1283a2b3c8f314f0a.jpg",
+          "asset:uploads/46ab798e00b40ffcc836.jpg",
+          "asset:uploads/04f8d9b61041a9bea629.jpg",
+          "asset:uploads/e4cfeebd0b73c8f3220d.jpg",
+          "asset:uploads/a20237e00acc67c59d35.jpg",
+          "asset:uploads/486bb41ae7967aa3338e.jpg",
+          "asset:uploads/49de0ba7c578870bc6a3.jpg",
+          "asset:uploads/4a59857446e6f605bb8c.jpg",
+          "asset:uploads/4ac4cb3bb43ce33f6550.jpg",
+          "asset:uploads/d19ee60ce8abc916e7cf.jpg",
+          "asset:uploads/8adee077805d4a9afcd5.jpg",
+          "asset:uploads/f0a9b05018e764868acf.jpg",
+          "asset:uploads/2d18d4c600575a67091a.jpg",
+          "asset:uploads/e37d11264abeb4790a0f.jpg",
+          "asset:uploads/ef50977edba318fe88a5.jpg",
+          "asset:uploads/870a27ea0aed4facad8b.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -2186,6 +2226,46 @@
           "asset:uploads/6e959671d9afbbad4b8c.jpg",
           "asset:uploads/4137474c92ee9c2465c0.jpg",
           "asset:uploads/fc1f4539fe01445e3dab.jpg"
+        ]
+      },
+      {
+        "id": "32",
+        "category": "هوية بصرية",
+        "title": "أتلانتس لإدارة دورة الإيرادات: دليل الهوية",
+        "desc": "دليل هوية أتلانتس لإدارة دورة الإيرادات، يشمل الشعار وتركيباته والألوان والخطوط واللغة البصرية وعناصر الواجهة والتطبيقات.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "شعار",
+          "رعاية صحية",
+          "خطوط"
+        ],
+        "company": "Atlantis RCM",
+        "year": "",
+        "accent": "#1F6FDC",
+        "featured": false,
+        "image": "asset:uploads/3a07b489c8f55945cacb.jpg",
+        "screens": [
+          "asset:uploads/1e330abcc1b8cfdf8a51.jpg",
+          "asset:uploads/c6a92ced041f0e20f7e2.jpg",
+          "asset:uploads/ce035f0c35ff8bcb4e8f.jpg",
+          "asset:uploads/6e1ac5b05a0a77e90621.jpg",
+          "asset:uploads/24d1283a2b3c8f314f0a.jpg",
+          "asset:uploads/46ab798e00b40ffcc836.jpg",
+          "asset:uploads/04f8d9b61041a9bea629.jpg",
+          "asset:uploads/e4cfeebd0b73c8f3220d.jpg",
+          "asset:uploads/a20237e00acc67c59d35.jpg",
+          "asset:uploads/486bb41ae7967aa3338e.jpg",
+          "asset:uploads/49de0ba7c578870bc6a3.jpg",
+          "asset:uploads/4a59857446e6f605bb8c.jpg",
+          "asset:uploads/4ac4cb3bb43ce33f6550.jpg",
+          "asset:uploads/d19ee60ce8abc916e7cf.jpg",
+          "asset:uploads/8adee077805d4a9afcd5.jpg",
+          "asset:uploads/f0a9b05018e764868acf.jpg",
+          "asset:uploads/2d18d4c600575a67091a.jpg",
+          "asset:uploads/e37d11264abeb4790a0f.jpg",
+          "asset:uploads/ef50977edba318fe88a5.jpg",
+          "asset:uploads/870a27ea0aed4facad8b.jpg"
         ]
       },
       {
