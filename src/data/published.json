@@ -786,6 +786,44 @@
         ]
       },
       {
+        "id": "33",
+        "category": "Brand Identity",
+        "title": "Cable Internet USA: Brand Guidelines",
+        "desc": "Brand guidelines for Cable Internet USA, an internet and cable TV comparison service, covering the logo, navy and red palette, typography, graphic language, icons, social templates and stationery.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
+          "Telecom",
+          "Social Media"
+        ],
+        "company": "Cable Internet USA",
+        "year": "",
+        "accent": "#B71615",
+        "featured": false,
+        "image": "asset:uploads/f63654c7b5e506fc55c2.jpg",
+        "screens": [
+          "asset:uploads/3e684b308bd199f94a3e.jpg",
+          "asset:uploads/bb23633b521b0a28a8ee.jpg",
+          "asset:uploads/66a333095c828db36a6c.jpg",
+          "asset:uploads/3e11f08dbfd2557b5e55.jpg",
+          "asset:uploads/93ce25da6f5a4ff01201.jpg",
+          "asset:uploads/9ad549cae4b733863d3e.jpg",
+          "asset:uploads/e708ef77646f08f6f172.jpg",
+          "asset:uploads/ed7e0819d63d6decb4f5.jpg",
+          "asset:uploads/b2e90d6e7854acf0f2dc.jpg",
+          "asset:uploads/e547fa2980debd97be1d.jpg",
+          "asset:uploads/e1bd0b7f99c16a1d84d8.jpg",
+          "asset:uploads/e1a619d7329f371dbe1a.jpg",
+          "asset:uploads/e552e0e593f54295a215.jpg",
+          "asset:uploads/abc75650ab8d3cec05ba.jpg",
+          "asset:uploads/825615d1f9ec4d7ff8db.jpg",
+          "asset:uploads/b5ab5aa3f16e0aa6138b.jpg",
+          "asset:uploads/dad28984060f3d7fee74.jpg",
+          "asset:uploads/309c5bee3b2a6f69a54a.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -2266,6 +2304,44 @@
           "asset:uploads/e37d11264abeb4790a0f.jpg",
           "asset:uploads/ef50977edba318fe88a5.jpg",
           "asset:uploads/870a27ea0aed4facad8b.jpg"
+        ]
+      },
+      {
+        "id": "33",
+        "category": "هوية بصرية",
+        "title": "كيبل إنترنت يو إس إيه: دليل الهوية",
+        "desc": "دليل هوية كيبل إنترنت يو إس إيه، خدمة مقارنة عروض الإنترنت والتلفزيون، يشمل الشعار والألوان والخطوط واللغة البصرية والأيقونات وقوالب التواصل والقرطاسية.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "شعار",
+          "اتصالات",
+          "تواصل اجتماعي"
+        ],
+        "company": "Cable Internet USA",
+        "year": "",
+        "accent": "#B71615",
+        "featured": false,
+        "image": "asset:uploads/f63654c7b5e506fc55c2.jpg",
+        "screens": [
+          "asset:uploads/3e684b308bd199f94a3e.jpg",
+          "asset:uploads/bb23633b521b0a28a8ee.jpg",
+          "asset:uploads/66a333095c828db36a6c.jpg",
+          "asset:uploads/3e11f08dbfd2557b5e55.jpg",
+          "asset:uploads/93ce25da6f5a4ff01201.jpg",
+          "asset:uploads/9ad549cae4b733863d3e.jpg",
+          "asset:uploads/e708ef77646f08f6f172.jpg",
+          "asset:uploads/ed7e0819d63d6decb4f5.jpg",
+          "asset:uploads/b2e90d6e7854acf0f2dc.jpg",
+          "asset:uploads/e547fa2980debd97be1d.jpg",
+          "asset:uploads/e1bd0b7f99c16a1d84d8.jpg",
+          "asset:uploads/e1a619d7329f371dbe1a.jpg",
+          "asset:uploads/e552e0e593f54295a215.jpg",
+          "asset:uploads/abc75650ab8d3cec05ba.jpg",
+          "asset:uploads/825615d1f9ec4d7ff8db.jpg",
+          "asset:uploads/b5ab5aa3f16e0aa6138b.jpg",
+          "asset:uploads/dad28984060f3d7fee74.jpg",
+          "asset:uploads/309c5bee3b2a6f69a54a.jpg"
         ]
       },
       {
