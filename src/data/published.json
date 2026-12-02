@@ -707,6 +707,45 @@
         ]
       },
       {
+        "id": "31",
+        "category": "Brand Identity",
+        "title": "RAMC Events Arabia: Brand Guidelines",
+        "desc": "Brand guidelines for RAMC Events Arabia, an event management company in Riyadh, covering the logo, colour, typography, graphic devices, service icons and applications.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
+          "Events",
+          "Saudi Arabia"
+        ],
+        "company": "RAMC Events Arabia",
+        "year": "",
+        "accent": "#F89830",
+        "featured": false,
+        "image": "asset:uploads/9a5bd0d7a658ade01563.jpg",
+        "screens": [
+          "asset:uploads/0d684a7601210df2f011.jpg",
+          "asset:uploads/49a700f39b068acd0ebb.jpg",
+          "asset:uploads/8faaeed4b5e6875193a4.jpg",
+          "asset:uploads/e9d239c45450e1efe9eb.jpg",
+          "asset:uploads/c1a2495e99df232ab785.jpg",
+          "asset:uploads/bf8926370826e8f8d19e.jpg",
+          "asset:uploads/9c7d4ac69966990bdf43.jpg",
+          "asset:uploads/09f35c3900c6011055c3.jpg",
+          "asset:uploads/e1c203a7a78d46689374.jpg",
+          "asset:uploads/f2810d5d8e7fec9e1d4f.jpg",
+          "asset:uploads/34222da9bf59c62f800f.jpg",
+          "asset:uploads/0bc018e1bc3603389c94.jpg",
+          "asset:uploads/dec3bb86c40ddd766540.jpg",
+          "asset:uploads/560979f37955e241734a.jpg",
+          "asset:uploads/ea1b2300606924ffb2b0.jpg",
+          "asset:uploads/12f38e0bfdd7a2f62c60.jpg",
+          "asset:uploads/6e959671d9afbbad4b8c.jpg",
+          "asset:uploads/4137474c92ee9c2465c0.jpg",
+          "asset:uploads/fc1f4539fe01445e3dab.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -2108,6 +2147,45 @@
           "asset:uploads/25eabd40160307253e4f.jpg",
           "asset:uploads/326a878ca34a213852ef.jpg",
           "asset:uploads/0e4528ee921a23ad5e65.jpg"
+        ]
+      },
+      {
+        "id": "31",
+        "category": "هوية بصرية",
+        "title": "رامك للفعاليات العربية: دليل الهوية",
+        "desc": "دليل هوية رامك للفعاليات العربية، شركة إدارة الفعاليات في الرياض، يشمل الشعار والألوان والخطوط والعناصر الرسومية وأيقونات الخدمات والتطبيقات.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "شعار",
+          "فعاليات",
+          "السعودية"
+        ],
+        "company": "RAMC Events Arabia",
+        "year": "",
+        "accent": "#F89830",
+        "featured": false,
+        "image": "asset:uploads/9a5bd0d7a658ade01563.jpg",
+        "screens": [
+          "asset:uploads/0d684a7601210df2f011.jpg",
+          "asset:uploads/49a700f39b068acd0ebb.jpg",
+          "asset:uploads/8faaeed4b5e6875193a4.jpg",
+          "asset:uploads/e9d239c45450e1efe9eb.jpg",
+          "asset:uploads/c1a2495e99df232ab785.jpg",
+          "asset:uploads/bf8926370826e8f8d19e.jpg",
+          "asset:uploads/9c7d4ac69966990bdf43.jpg",
+          "asset:uploads/09f35c3900c6011055c3.jpg",
+          "asset:uploads/e1c203a7a78d46689374.jpg",
+          "asset:uploads/f2810d5d8e7fec9e1d4f.jpg",
+          "asset:uploads/34222da9bf59c62f800f.jpg",
+          "asset:uploads/0bc018e1bc3603389c94.jpg",
+          "asset:uploads/dec3bb86c40ddd766540.jpg",
+          "asset:uploads/560979f37955e241734a.jpg",
+          "asset:uploads/ea1b2300606924ffb2b0.jpg",
+          "asset:uploads/12f38e0bfdd7a2f62c60.jpg",
+          "asset:uploads/6e959671d9afbbad4b8c.jpg",
+          "asset:uploads/4137474c92ee9c2465c0.jpg",
+          "asset:uploads/fc1f4539fe01445e3dab.jpg"
         ]
       },
       {
