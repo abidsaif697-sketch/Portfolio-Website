@@ -172,7 +172,7 @@
           "asset:uploads/24da6bb0784429eb4e45.jpg",
           "asset:uploads/c71fad6227c0272337bf.jpg"
         ],
-        "hidden": false,
+        "hidden": true,
         "featured": true,
         "category": "UI/UX Design",
         "title": "Revivee EV Charging: Driver & Provider Case Study",
@@ -1068,7 +1068,7 @@
           "asset:uploads/24da6bb0784429eb4e45.jpg",
           "asset:uploads/c71fad6227c0272337bf.jpg"
         ],
-        "hidden": false,
+        "hidden": true,
         "featured": true,
         "category": "تصميم UI/UX",
         "title": "Revivee لشحن السيارات الكهربائية: دراسة حالة للسائقين ومزوّدي الشحن",
