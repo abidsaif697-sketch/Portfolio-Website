@@ -47,7 +47,7 @@
           "Typography",
           "App Design"
         ],
-        "accent": "#c9a96e",
+        "accent": "#7B4DF0",
         "image": "asset:uploads/b5f8ffeb877ae457ef96.jpg",
         "screens": [
           "asset:uploads/a7c02d739468d623b2f4.jpg",
@@ -78,9 +78,12 @@
           "asset:uploads/348b444e608ebab1049f.jpg",
           "asset:uploads/ad1ca3d7d11b80f7eeb5.jpg",
           "asset:uploads/769666b0b783dd413fc3.jpg",
+          "asset:uploads/898dac211ba76931404f.jpg",
+          "asset:uploads/9186a64ae83aec1d77c8.jpg",
           "asset:uploads/ec0fbeac8743eece19d5.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "industry": "Resume builder"
       },
       {
         "id": "02",
@@ -96,7 +99,7 @@
           "Typography",
           "Style Guide"
         ],
-        "accent": "#c9a96e",
+        "accent": "#519AD3",
         "image": "asset:uploads/d0ecd09bef708ad6518b.jpg",
         "screens": [
           "asset:uploads/2fbd86e316eeb83246b0.jpg",
@@ -133,7 +136,8 @@
           "asset:uploads/6051e700985d12d61cc9.jpg"
         ],
         "featured": true,
-        "hidden": false
+        "hidden": false,
+        "industry": "EV charging"
       },
       {
         "id": "03",
@@ -182,6 +186,8 @@
           "asset:uploads/013d3bcd7070bf862786.jpg",
           "asset:uploads/690572f50d9a8df6a031.jpg",
           "asset:uploads/cb69921ca78b86b4be07.jpg",
+          "asset:uploads/dfcfa8d67edbfc19a8bf.jpg",
+          "asset:uploads/2eb7a2fb29d964b43855.jpg",
           "asset:uploads/decc6b63ba9f0f6d351d.jpg"
         ],
         "hidden": false,
@@ -195,7 +201,8 @@
           "Logo",
           "Design System",
           "Typography"
-        ]
+        ],
+        "industry": "Ride hailing & delivery"
       },
       {
         "id": "04",
@@ -211,7 +218,7 @@
           "Social Media",
           "Bilingual"
         ],
-        "accent": "#6e9e8f",
+        "accent": "#B8404F",
         "image": "asset:uploads/5a6a0bd7ecbf620911fd.jpg",
         "screens": [
           "asset:uploads/6416458aa2da5812601c.jpg",
@@ -248,9 +255,12 @@
           "asset:uploads/2a56d97141b8c869f94f.jpg",
           "asset:uploads/0cf0b325b8d15ae5b2ff.jpg",
           "asset:uploads/583d8ff5310c2f35c5a5.jpg",
+          "asset:uploads/58feee4472c5aa72f2e1.jpg",
+          "asset:uploads/5ccbafff0a7702486fe3.jpg",
           "asset:uploads/a268bd7c29774e4e2649.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "industry": "Pharmacy"
       },
       {
         "id": "05",
@@ -266,7 +276,7 @@
         ],
         "company": "GlowJoin",
         "year": "2023",
-        "accent": "#c9a96e",
+        "accent": "#4A9BD6",
         "featured": false,
         "image": "asset:uploads/21c10e8ae34951302a37.jpg",
         "screens": [
@@ -303,7 +313,8 @@
           "asset:uploads/e8cf7933b8c28155e294.jpg",
           "asset:uploads/f773ea7f5d0edba943a9.jpg",
           "asset:uploads/dd168a5afb633c3f3759.jpg"
-        ]
+        ],
+        "industry": "Social app"
       },
       {
         "id": "06",
@@ -319,7 +330,7 @@
         ],
         "company": "Riding Pink Network · Malaysia",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#FF74B8",
         "featured": false,
         "image": "asset:uploads/e10a78274759540a97e6.jpg",
         "screens": [
@@ -355,7 +366,8 @@
           "asset:uploads/712fa23e298d3f5342ed.jpg",
           "asset:uploads/36d09feaf9d7a01ecc62.jpg",
           "asset:uploads/26d7973c3f80956bf7c4.jpg"
-        ]
+        ],
+        "industry": "Women's ride hailing"
       },
       {
         "id": "07",
@@ -371,7 +383,7 @@
         ],
         "company": "RAI",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#A370F0",
         "featured": false,
         "image": "asset:uploads/1f48fdf988da7a6d24b3.jpg",
         "screens": [
@@ -405,7 +417,8 @@
           "asset:uploads/db0cf010e21242d7b703.jpg",
           "asset:uploads/5c7755d212a9ddcc2dc5.jpg",
           "asset:uploads/6b923cb274da8b5e2a0b.jpg"
-        ]
+        ],
+        "industry": "Relationship AI"
       },
       {
         "id": "08",
@@ -421,7 +434,7 @@
         ],
         "company": "Pacha",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#6CC35F",
         "featured": false,
         "image": "asset:uploads/9ed243b69f7343c027bb.jpg",
         "screens": [
@@ -455,7 +468,8 @@
           "asset:uploads/00928634f517e9428515.jpg",
           "asset:uploads/83bb5010ac2af9a04145.jpg",
           "asset:uploads/d730e7d2eb7fcd824e73.jpg"
-        ]
+        ],
+        "industry": "E-commerce"
       },
       {
         "id": "09",
@@ -471,7 +485,7 @@
         ],
         "company": "Khuld Builders & Developers",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#C9A15F",
         "featured": false,
         "image": "asset:uploads/8b37e903cee3cbfe692b.jpg",
         "screens": [
@@ -508,7 +522,8 @@
           "asset:uploads/b456a216d80182c2eedb.jpg",
           "asset:uploads/6611cbaa2021cb81f758.jpg",
           "asset:uploads/49127f7c582b976d86c3.jpg"
-        ]
+        ],
+        "industry": "Real estate"
       },
       {
         "id": "10",
@@ -524,7 +539,7 @@
         ],
         "company": "Atlantis Tech",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#FAE013",
         "featured": false,
         "image": "asset:uploads/9f8dff4dc04ff6327022.jpg",
         "screens": [
@@ -560,7 +575,8 @@
           "asset:uploads/56407c55cd9249c9440f.jpg",
           "asset:uploads/675ef07978d5b82e9a25.jpg",
           "asset:uploads/7e0c08328dbfaaaf555e.jpg"
-        ]
+        ],
+        "industry": "Recruitment"
       },
       {
         "id": "11",
@@ -597,7 +613,8 @@
           "asset:uploads/cb82cb5a9d2082dce047.jpg",
           "asset:uploads/233f68137f1bfe96944a.jpg",
           "asset:uploads/d379589517780e617544.jpg"
-        ]
+        ],
+        "industry": "Digital marketing"
       },
       {
         "id": "12",
@@ -628,7 +645,8 @@
           "asset:uploads/4ccb2366cd5cd19cc3b5.jpg",
           "asset:uploads/d761a2738981d8104ff7.jpg",
           "asset:uploads/f9dd0244405d5832e62e.jpg"
-        ]
+        ],
+        "industry": "Natural products"
       },
       {
         "id": "13",
@@ -665,7 +683,8 @@
           "asset:uploads/05b2640845ece910be5f.jpg",
           "asset:uploads/c7af6d30a2f649111d8e.jpg",
           "asset:uploads/d4d8ff72eb588b7b68fd.jpg"
-        ]
+        ],
+        "industry": "Technology"
       },
       {
         "id": "14",
@@ -704,7 +723,8 @@
           "asset:uploads/25eabd40160307253e4f.jpg",
           "asset:uploads/326a878ca34a213852ef.jpg",
           "asset:uploads/0e4528ee921a23ad5e65.jpg"
-        ]
+        ],
+        "industry": "Internet provider"
       },
       {
         "id": "15",
@@ -743,7 +763,8 @@
           "asset:uploads/6e959671d9afbbad4b8c.jpg",
           "asset:uploads/4137474c92ee9c2465c0.jpg",
           "asset:uploads/fc1f4539fe01445e3dab.jpg"
-        ]
+        ],
+        "industry": "Events"
       },
       {
         "id": "16",
@@ -783,7 +804,8 @@
           "asset:uploads/e37d11264abeb4790a0f.jpg",
           "asset:uploads/ef50977edba318fe88a5.jpg",
           "asset:uploads/870a27ea0aed4facad8b.jpg"
-        ]
+        ],
+        "industry": "Healthcare billing"
       },
       {
         "id": "17",
@@ -821,7 +843,8 @@
           "asset:uploads/2f5394fdd16f41bf7108.jpg",
           "asset:uploads/474de1431bc1b627f71d.jpg",
           "asset:uploads/1a7b883e547588cdf42a.jpg"
-        ]
+        ],
+        "industry": "Internet & TV"
       },
       {
         "id": "18",
@@ -859,7 +882,8 @@
           "asset:uploads/528cc068c4f2b11e6602.jpg",
           "asset:uploads/af494dbdb00dc8469ecd.jpg",
           "asset:uploads/e62442d4ed118916c36c.jpg"
-        ]
+        ],
+        "industry": "Swap marketplace"
       },
       {
         "id": "19",
@@ -918,7 +942,8 @@
           "asset:uploads/fd67125f7075e340c0b4.jpg",
           "asset:uploads/8a7ad4fe80f99e936836.jpg",
           "asset:uploads/03b2d4010624f26d06c7.jpg"
-        ]
+        ],
+        "industry": "Drinks concept"
       },
       {
         "id": "36",
@@ -964,7 +989,8 @@
           "asset:uploads/743234d2e22b50eb846f.jpg"
         ],
         "featured": false,
-        "hidden": false
+        "hidden": false,
+        "industry": "Education"
       },
       {
         "id": "37",
@@ -1005,7 +1031,8 @@
           "asset:uploads/05142e1efe219469e6ad.jpg"
         ],
         "featured": false,
-        "hidden": false
+        "hidden": false,
+        "industry": "Bookkeeping"
       },
       {
         "id": "20",
@@ -1756,7 +1783,7 @@
           "الخطوط",
           "تصميم التطبيقات"
         ],
-        "accent": "#c9a96e",
+        "accent": "#7B4DF0",
         "image": "asset:uploads/b5f8ffeb877ae457ef96.jpg",
         "screens": [
           "asset:uploads/a7c02d739468d623b2f4.jpg",
@@ -1787,9 +1814,12 @@
           "asset:uploads/348b444e608ebab1049f.jpg",
           "asset:uploads/ad1ca3d7d11b80f7eeb5.jpg",
           "asset:uploads/769666b0b783dd413fc3.jpg",
+          "asset:uploads/898dac211ba76931404f.jpg",
+          "asset:uploads/9186a64ae83aec1d77c8.jpg",
           "asset:uploads/ec0fbeac8743eece19d5.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "industry": "منشئ السيرة الذاتية"
       },
       {
         "id": "02",
@@ -1805,7 +1835,7 @@
           "الخطوط",
           "دليل الأسلوب"
         ],
-        "accent": "#c9a96e",
+        "accent": "#519AD3",
         "image": "asset:uploads/d0ecd09bef708ad6518b.jpg",
         "screens": [
           "asset:uploads/2fbd86e316eeb83246b0.jpg",
@@ -1842,7 +1872,8 @@
           "asset:uploads/6051e700985d12d61cc9.jpg"
         ],
         "featured": true,
-        "hidden": false
+        "hidden": false,
+        "industry": "شحن السيارات الكهربائية"
       },
       {
         "id": "03",
@@ -1891,6 +1922,8 @@
           "asset:uploads/013d3bcd7070bf862786.jpg",
           "asset:uploads/690572f50d9a8df6a031.jpg",
           "asset:uploads/cb69921ca78b86b4be07.jpg",
+          "asset:uploads/dfcfa8d67edbfc19a8bf.jpg",
+          "asset:uploads/2eb7a2fb29d964b43855.jpg",
           "asset:uploads/decc6b63ba9f0f6d351d.jpg"
         ],
         "hidden": false,
@@ -1904,7 +1937,8 @@
           "الشعار",
           "نظام التصميم",
           "الخطوط"
-        ]
+        ],
+        "industry": "النقل والتوصيل"
       },
       {
         "id": "04",
@@ -1920,7 +1954,7 @@
           "وسائل التواصل",
           "ثنائي اللغة"
         ],
-        "accent": "#6e9e8f",
+        "accent": "#B8404F",
         "image": "asset:uploads/5a6a0bd7ecbf620911fd.jpg",
         "screens": [
           "asset:uploads/6416458aa2da5812601c.jpg",
@@ -1957,9 +1991,12 @@
           "asset:uploads/2a56d97141b8c869f94f.jpg",
           "asset:uploads/0cf0b325b8d15ae5b2ff.jpg",
           "asset:uploads/583d8ff5310c2f35c5a5.jpg",
+          "asset:uploads/58feee4472c5aa72f2e1.jpg",
+          "asset:uploads/5ccbafff0a7702486fe3.jpg",
           "asset:uploads/a268bd7c29774e4e2649.jpg"
         ],
-        "featured": true
+        "featured": true,
+        "industry": "صيدلية"
       },
       {
         "id": "05",
@@ -1975,7 +2012,7 @@
         ],
         "company": "GlowJoin",
         "year": "2023",
-        "accent": "#c9a96e",
+        "accent": "#4A9BD6",
         "featured": false,
         "image": "asset:uploads/21c10e8ae34951302a37.jpg",
         "screens": [
@@ -2012,7 +2049,8 @@
           "asset:uploads/e8cf7933b8c28155e294.jpg",
           "asset:uploads/f773ea7f5d0edba943a9.jpg",
           "asset:uploads/dd168a5afb633c3f3759.jpg"
-        ]
+        ],
+        "industry": "تطبيق تواصل"
       },
       {
         "id": "06",
@@ -2028,7 +2066,7 @@
         ],
         "company": "Riding Pink Network · Malaysia",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#FF74B8",
         "featured": false,
         "image": "asset:uploads/e10a78274759540a97e6.jpg",
         "screens": [
@@ -2064,7 +2102,8 @@
           "asset:uploads/712fa23e298d3f5342ed.jpg",
           "asset:uploads/36d09feaf9d7a01ecc62.jpg",
           "asset:uploads/26d7973c3f80956bf7c4.jpg"
-        ]
+        ],
+        "industry": "نقل خاص بالنساء"
       },
       {
         "id": "07",
@@ -2080,7 +2119,7 @@
         ],
         "company": "RAI",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#A370F0",
         "featured": false,
         "image": "asset:uploads/1f48fdf988da7a6d24b3.jpg",
         "screens": [
@@ -2114,7 +2153,8 @@
           "asset:uploads/db0cf010e21242d7b703.jpg",
           "asset:uploads/5c7755d212a9ddcc2dc5.jpg",
           "asset:uploads/6b923cb274da8b5e2a0b.jpg"
-        ]
+        ],
+        "industry": "ذكاء اصطناعي للعلاقات"
       },
       {
         "id": "08",
@@ -2130,7 +2170,7 @@
         ],
         "company": "Pacha",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#6CC35F",
         "featured": false,
         "image": "asset:uploads/9ed243b69f7343c027bb.jpg",
         "screens": [
@@ -2164,7 +2204,8 @@
           "asset:uploads/00928634f517e9428515.jpg",
           "asset:uploads/83bb5010ac2af9a04145.jpg",
           "asset:uploads/d730e7d2eb7fcd824e73.jpg"
-        ]
+        ],
+        "industry": "التجارة الإلكترونية"
       },
       {
         "id": "09",
@@ -2180,7 +2221,7 @@
         ],
         "company": "Khuld Builders & Developers",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#C9A15F",
         "featured": false,
         "image": "asset:uploads/8b37e903cee3cbfe692b.jpg",
         "screens": [
@@ -2217,7 +2258,8 @@
           "asset:uploads/b456a216d80182c2eedb.jpg",
           "asset:uploads/6611cbaa2021cb81f758.jpg",
           "asset:uploads/49127f7c582b976d86c3.jpg"
-        ]
+        ],
+        "industry": "العقارات"
       },
       {
         "id": "10",
@@ -2233,7 +2275,7 @@
         ],
         "company": "Atlantis Tech",
         "year": "",
-        "accent": "#c9a96e",
+        "accent": "#FAE013",
         "featured": false,
         "image": "asset:uploads/9f8dff4dc04ff6327022.jpg",
         "screens": [
@@ -2269,7 +2311,8 @@
           "asset:uploads/56407c55cd9249c9440f.jpg",
           "asset:uploads/675ef07978d5b82e9a25.jpg",
           "asset:uploads/7e0c08328dbfaaaf555e.jpg"
-        ]
+        ],
+        "industry": "التوظيف"
       },
       {
         "id": "11",
@@ -2306,7 +2349,8 @@
           "asset:uploads/cb82cb5a9d2082dce047.jpg",
           "asset:uploads/233f68137f1bfe96944a.jpg",
           "asset:uploads/d379589517780e617544.jpg"
-        ]
+        ],
+        "industry": "التسويق الرقمي"
       },
       {
         "id": "12",
@@ -2337,7 +2381,8 @@
           "asset:uploads/4ccb2366cd5cd19cc3b5.jpg",
           "asset:uploads/d761a2738981d8104ff7.jpg",
           "asset:uploads/f9dd0244405d5832e62e.jpg"
-        ]
+        ],
+        "industry": "منتجات طبيعية"
       },
       {
         "id": "13",
@@ -2374,7 +2419,8 @@
           "asset:uploads/05b2640845ece910be5f.jpg",
           "asset:uploads/c7af6d30a2f649111d8e.jpg",
           "asset:uploads/d4d8ff72eb588b7b68fd.jpg"
-        ]
+        ],
+        "industry": "التقنية"
       },
       {
         "id": "14",
@@ -2413,7 +2459,8 @@
           "asset:uploads/25eabd40160307253e4f.jpg",
           "asset:uploads/326a878ca34a213852ef.jpg",
           "asset:uploads/0e4528ee921a23ad5e65.jpg"
-        ]
+        ],
+        "industry": "مزود إنترنت"
       },
       {
         "id": "15",
@@ -2452,7 +2499,8 @@
           "asset:uploads/6e959671d9afbbad4b8c.jpg",
           "asset:uploads/4137474c92ee9c2465c0.jpg",
           "asset:uploads/fc1f4539fe01445e3dab.jpg"
-        ]
+        ],
+        "industry": "الفعاليات"
       },
       {
         "id": "16",
@@ -2492,7 +2540,8 @@
           "asset:uploads/e37d11264abeb4790a0f.jpg",
           "asset:uploads/ef50977edba318fe88a5.jpg",
           "asset:uploads/870a27ea0aed4facad8b.jpg"
-        ]
+        ],
+        "industry": "إدارة الإيرادات الطبية"
       },
       {
         "id": "17",
@@ -2530,7 +2579,8 @@
           "asset:uploads/2f5394fdd16f41bf7108.jpg",
           "asset:uploads/474de1431bc1b627f71d.jpg",
           "asset:uploads/1a7b883e547588cdf42a.jpg"
-        ]
+        ],
+        "industry": "الإنترنت والتلفزيون"
       },
       {
         "id": "18",
@@ -2568,7 +2618,8 @@
           "asset:uploads/528cc068c4f2b11e6602.jpg",
           "asset:uploads/af494dbdb00dc8469ecd.jpg",
           "asset:uploads/e62442d4ed118916c36c.jpg"
-        ]
+        ],
+        "industry": "سوق المقايضة"
       },
       {
         "id": "19",
@@ -2627,7 +2678,8 @@
           "asset:uploads/fd67125f7075e340c0b4.jpg",
           "asset:uploads/8a7ad4fe80f99e936836.jpg",
           "asset:uploads/03b2d4010624f26d06c7.jpg"
-        ]
+        ],
+        "industry": "مفهوم مشروبات"
       },
       {
         "id": "36",
@@ -2673,7 +2725,8 @@
           "asset:uploads/743234d2e22b50eb846f.jpg"
         ],
         "featured": false,
-        "hidden": false
+        "hidden": false,
+        "industry": "التعليم"
       },
       {
         "id": "37",
@@ -2714,7 +2767,8 @@
           "asset:uploads/05142e1efe219469e6ad.jpg"
         ],
         "featured": false,
-        "hidden": false
+        "hidden": false,
+        "industry": "مسك الدفاتر"
       },
       {
         "id": "20",

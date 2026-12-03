@@ -314,6 +314,22 @@ export default function ProjectModal({ project, onClose }) {
                 </motion.div>
               </AnimatePresence>
 
+              {/* Side arrows: on the image itself, so they never scroll out of view */}
+              {screens.length > 1 && [
+                ['left', '←', prevScreen, 'Previous slide'],
+                ['right', '→', nextScreen, 'Next slide'],
+              ].map(([side, glyph, go, label]) => (
+                <button key={side} type="button" onClick={go} aria-label={label}
+                  style={{
+                    position: 'absolute', [side]: '16px', top: '50%', transform: 'translateY(-50%)', zIndex: 20,
+                    width: '52px', height: '52px', borderRadius: '50%', cursor: 'pointer',
+                    background: 'rgba(8,8,8,0.72)', backdropFilter: 'blur(8px)',
+                    border: `1px solid ${project.accent}`, color: '#f2ede8', fontSize: '20px',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center', direction: 'ltr',
+                  }}
+                >{glyph}</button>
+              ))}
+
               {/* Zoom controls */}
               <div style={{
                 position: 'absolute', bottom: '24px', left: '50%', transform: 'translateX(-50%)',

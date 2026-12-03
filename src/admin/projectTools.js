@@ -1,6 +1,6 @@
 // Pure helpers for the Projects page.
 
-const TRANSLATABLE = ['title', 'category', 'company', 'desc', 'tags'];
+const TRANSLATABLE = ['title', 'category', 'industry', 'company', 'desc', 'tags'];
 const isEmpty = value => (Array.isArray(value) ? !value.length : !String(value ?? '').trim());
 
 /** What a project still needs before it looks finished. */

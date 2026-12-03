@@ -40,10 +40,10 @@ FORMS.text = { group: 'text', fields: [
 export const LISTS = {
   projects: {
     title: 'Projects', one: 'project', label: i => i.title, meta: i => [i.category, i.year].filter(Boolean).join(' · '), thumb: i => i.image,
-    blank: { category: '', title: 'New project', company: '', year: '', desc: '', tags: [], accent: '#c9a96e', image: '', screens: [], hidden: false, featured: false },
+    blank: { category: '', title: 'New project', industry: '', company: '', year: '', desc: '', tags: [], accent: '#c9a96e', image: '', screens: [], hidden: false, featured: false },
     fields: [
       f('hidden', 'Hidden from visitors', 'toggle', shared), f('featured', 'Featured (shown first)', 'toggle', shared),
-      f('image', 'Cover image', 'image', shared), f('screens', 'Slideshow screens', 'gallery', shared), f('title', 'Title'), f('category', 'Category'),
+      f('image', 'Cover image', 'image', shared), f('screens', 'Slideshow screens', 'gallery', shared), f('title', 'Title'), f('category', 'Category'), f('industry', 'Industry (shown in the work list)'),
       f('company', 'Company'), f('year', 'Year', 'text', shared), f('desc', 'Description', 'textarea'), f('tags', 'Tags', 'tags'), f('accent', 'Accent colour', 'color', shared),
     ],
   },

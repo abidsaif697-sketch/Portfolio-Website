@@ -1,38 +1,47 @@
 import { motion, useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLocale } from '../hooks/useLocale';
 import { useAdmin } from '../hooks/useAdmin';
 import ProjectModal from './ProjectModal';
 import Rich from './Rich';
 import { PROJECT_GROUPS, projectGroups, visibleProjects } from '../data/siteModel';
+import { previewFor } from '../data/previews';
+import WorkSlides from './WorkSlides';
 import './Work.css';
 
 const FIRST_COUNT = 12;
 const GROUP_LABEL = { uiux: 'filterUiux', social: 'filterSocial', branding: 'filterBranding', concepts: 'filterConcepts' };
 
-// "Bfare: Brand Guidelines" reads as "Bfare" in the list; the category sits beside it.
+// "Bfare: Brand Guidelines" reads as "Bfare" in the list; the industry sits beside it.
 const shortName = title => title.split(/[:：]/)[0].trim();
+const small = project => previewFor(project, import.meta.env.BASE_URL);
+// Each project lends its own colour to the row and preview while it is active.
+const tint = project => ({ '--tint': project.accent || 'var(--accent)' });
 
 function Row({ project, number, active, onActivate, onOpen }) {
   return (
-    <li className={active ? 'work-row active' : 'work-row'}>
+    <li className={active ? 'work-row active' : 'work-row'} style={tint(project)}>
       <button type="button" onPointerEnter={onActivate} onFocus={onActivate} onClick={() => onOpen(project)}>
         <span className="work-num" aria-hidden="true">{String(number).padStart(2, '0')}</span>
         {/* Small cover for touch screens, where there is nothing to hover. */}
-        <img className="work-thumb" src={project.image} alt="" loading="lazy" decoding="async" />
+        <img className="work-thumb" src={small(project).cover} alt="" loading="lazy" decoding="async" />
         <span className="work-name">{shortName(project.title)}</span>
-        <small>{project.category}</small>
+        <small>{project.industry || project.category}</small>
       </button>
     </li>
   );
 }
 
 function Preview({ project, viewLabel, onOpen }) {
+  const { cover, pages } = small(project);
   return (
-    <aside className="work-preview">
-      <button type="button" className="work-art" onClick={() => onOpen(project)} tabIndex={-1} aria-hidden="true">
-        <img key={project.id} src={project.image} alt="" decoding="async" />
-      </button>
+    <aside className="work-preview" style={tint(project)}>
+      <WorkSlides key={project.id} project={project} cover={cover} onOpen={onOpen} />
+      {pages.length > 0 && (
+        <button type="button" className="work-pages" onClick={() => onOpen(project)} tabIndex={-1} aria-hidden="true">
+          {pages.map(src => <img key={src} src={src} alt="" decoding="async" />)}
+        </button>
+      )}
       <h3>{project.title}</h3>
       <p>{project.desc}</p>
       <button type="button" className="work-view" onClick={() => onOpen(project)}>{viewLabel}</button>
@@ -61,6 +70,13 @@ export default function WorkSection() {
   const canExpand = list.length > FIRST_COUNT;
   const shown = expanded ? list : list.slice(0, FIRST_COUNT);
   const active = shown.find(p => p.id === activeId) || shown[0];
+
+  // Fetch the small previews before the first hover, so the frame is never empty.
+  const wanted = inView ? shown.flatMap(p => { const s = small(p); return [s.cover, ...s.pages]; }).join('\n') : '';
+  useEffect(() => {
+    if (!wanted || !window.matchMedia('(min-width: 901px)').matches) return;
+    wanted.split('\n').forEach(src => { new Image().src = src; });
+  }, [wanted]);
 
   return (
     <section id="work" ref={ref} className="work">

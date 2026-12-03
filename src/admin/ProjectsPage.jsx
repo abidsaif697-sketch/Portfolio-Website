@@ -10,7 +10,7 @@ import { duplicateIndexes, thumbnail } from './dedupe';
 const CONFIG = LISTS.projects;
 const FIELD = Object.fromEntries(CONFIG.fields.map(f => [f.key, f]));
 const TABS = [['details', 'Details'], ['images', 'Images'], ['settings', 'Settings']];
-const DETAILS = ['title', 'category', 'company', 'year', 'desc', 'tags'];
+const DETAILS = ['title', 'category', 'industry', 'company', 'year', 'desc', 'tags'];
 
 function useImport(state, edit, onCreated) {
   const [status, setStatus] = useState('');
