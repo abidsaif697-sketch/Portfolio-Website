@@ -862,6 +862,45 @@
         ]
       },
       {
+        "id": "35",
+        "category": "Social Media Campaign",
+        "title": "PRIME: Bold Campaign Concept",
+        "desc": "Unofficial campaign concept for PRIME hydration drinks: oversized typography, one colour per flavour, social posters, a story, outdoor and a type and colour system.",
+        "tags": [
+          "Campaign Concept",
+          "Typography",
+          "Social Media",
+          "Poster Design",
+          "Drinks"
+        ],
+        "company": "Personal concept",
+        "year": "",
+        "accent": "#F9E500",
+        "featured": false,
+        "image": "asset:uploads/6636a15b73964e85a6c3.jpg",
+        "screens": [
+          "asset:uploads/940efe74c8f44418b1cd.jpg",
+          "asset:uploads/e191a96a9547b46bf6f5.jpg",
+          "asset:uploads/ad49003ac0afe790dd17.jpg",
+          "asset:uploads/8724f4e02e730d351128.jpg",
+          "asset:uploads/47dd6a4c35eda966d87f.jpg",
+          "asset:uploads/c7109070c6c4182f741c.jpg",
+          "asset:uploads/6a940597589734782286.jpg",
+          "asset:uploads/ad61b2371ec4fd3a1ee0.jpg",
+          "asset:uploads/05a8fe38fe3e39e78851.jpg",
+          "asset:uploads/b19d62b6402d72419183.jpg",
+          "asset:uploads/2aaaaff3ad1464f20b48.jpg",
+          "asset:uploads/d3acc8329eaa8706c694.jpg",
+          "asset:uploads/d5fa01791ca4da56836f.jpg",
+          "asset:uploads/ac72944ba9c088300f8a.jpg",
+          "asset:uploads/f7afc4e7eb408820e058.jpg",
+          "asset:uploads/a836fc6ef694c37234f1.jpg",
+          "asset:uploads/bd64dd8975600bdfac64.jpg",
+          "asset:uploads/2b2620265104462cd495.jpg",
+          "asset:uploads/e9ef0e7c0d20ca842c24.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -2418,6 +2457,45 @@
           "asset:uploads/528cc068c4f2b11e6602.jpg",
           "asset:uploads/af494dbdb00dc8469ecd.jpg",
           "asset:uploads/e62442d4ed118916c36c.jpg"
+        ]
+      },
+      {
+        "id": "35",
+        "category": "حملة وسائل التواصل الاجتماعي",
+        "title": "برايم: مفهوم حملة جريء",
+        "desc": "مفهوم حملة غير رسمي لمشروبات برايم: خطوط ضخمة، لون لكل نكهة، ملصقات للتواصل وقصة وإعلان خارجي ونظام للخطوط والألوان.",
+        "tags": [
+          "مفهوم حملة",
+          "خطوط",
+          "تواصل اجتماعي",
+          "ملصقات",
+          "مشروبات"
+        ],
+        "company": "Personal concept",
+        "year": "",
+        "accent": "#F9E500",
+        "featured": false,
+        "image": "asset:uploads/6636a15b73964e85a6c3.jpg",
+        "screens": [
+          "asset:uploads/940efe74c8f44418b1cd.jpg",
+          "asset:uploads/e191a96a9547b46bf6f5.jpg",
+          "asset:uploads/ad49003ac0afe790dd17.jpg",
+          "asset:uploads/8724f4e02e730d351128.jpg",
+          "asset:uploads/47dd6a4c35eda966d87f.jpg",
+          "asset:uploads/c7109070c6c4182f741c.jpg",
+          "asset:uploads/6a940597589734782286.jpg",
+          "asset:uploads/ad61b2371ec4fd3a1ee0.jpg",
+          "asset:uploads/05a8fe38fe3e39e78851.jpg",
+          "asset:uploads/b19d62b6402d72419183.jpg",
+          "asset:uploads/2aaaaff3ad1464f20b48.jpg",
+          "asset:uploads/d3acc8329eaa8706c694.jpg",
+          "asset:uploads/d5fa01791ca4da56836f.jpg",
+          "asset:uploads/ac72944ba9c088300f8a.jpg",
+          "asset:uploads/f7afc4e7eb408820e058.jpg",
+          "asset:uploads/a836fc6ef694c37234f1.jpg",
+          "asset:uploads/bd64dd8975600bdfac64.jpg",
+          "asset:uploads/2b2620265104462cd495.jpg",
+          "asset:uploads/e9ef0e7c0d20ca842c24.jpg"
         ]
       },
       {
