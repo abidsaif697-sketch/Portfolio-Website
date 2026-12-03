@@ -182,5 +182,21 @@
    "previews/1c602480ee1cf2cacf11-p.jpg",
    "previews/ad0ab1d1c449f64e3e27-p.jpg"
   ]
+ },
+ "07bece818bce4853aa35.jpg": {
+  "cover": "previews/07bece818bce4853aa35-s.jpg",
+  "pages": [
+   "previews/127e88daa9256f65fb20-p.jpg",
+   "previews/b18c7e6bec788e068d16-p.jpg",
+   "previews/778dc851dff29d48e41f-p.jpg"
+  ]
+ },
+ "41fd486bda08b2291a96.jpg": {
+  "cover": "previews/41fd486bda08b2291a96-s.jpg",
+  "pages": [
+   "previews/e67d3bc43a273bf13e5c-p.jpg",
+   "previews/b87e783ab61117f2bf83-p.jpg",
+   "previews/ab93424704516ca20c56-p.jpg"
+  ]
  }
 }
