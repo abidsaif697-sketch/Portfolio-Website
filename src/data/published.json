@@ -824,6 +824,44 @@
         ]
       },
       {
+        "id": "34",
+        "category": "Brand Identity",
+        "title": "Marcha Marlo: Brand Guidelines",
+        "desc": "Brand guidelines for Marcha Marlo, a product swapping app, covering the logo and swap icon, colour, Poppins typography, voice, social post system and applications.",
+        "tags": [
+          "Brand Identity",
+          "Guidelines",
+          "Logo",
+          "Mobile App",
+          "Social Media"
+        ],
+        "company": "Marcha Marlo",
+        "year": "",
+        "accent": "#F05824",
+        "featured": false,
+        "image": "asset:uploads/7f2d388b24210a99aa10.jpg",
+        "screens": [
+          "asset:uploads/2d310f6217ce27fc1fd8.jpg",
+          "asset:uploads/23e8754a6e472726abc6.jpg",
+          "asset:uploads/14301390acd3057bc917.jpg",
+          "asset:uploads/f1f1d1dedce936717f8b.jpg",
+          "asset:uploads/760443aa84833d4c7249.jpg",
+          "asset:uploads/3fee30d8bb971c976d1f.jpg",
+          "asset:uploads/cfa26490034778670ed7.jpg",
+          "asset:uploads/ebc7ba80d7f0b3828288.jpg",
+          "asset:uploads/37f9e1d7d4556282a8cb.jpg",
+          "asset:uploads/b085b147f693ad11185b.jpg",
+          "asset:uploads/991b0a244841a148c654.jpg",
+          "asset:uploads/97b9c35a8c731135ca24.jpg",
+          "asset:uploads/ded53ab1b4b017d10783.jpg",
+          "asset:uploads/b8dcfef56d7d2fb8c4b6.jpg",
+          "asset:uploads/f2d5fbd2588493f3a75e.jpg",
+          "asset:uploads/528cc068c4f2b11e6602.jpg",
+          "asset:uploads/af494dbdb00dc8469ecd.jpg",
+          "asset:uploads/e62442d4ed118916c36c.jpg"
+        ]
+      },
+      {
         "id": "06",
         "year": "",
         "accent": "#3A50A2",
@@ -2342,6 +2380,44 @@
           "asset:uploads/2f5394fdd16f41bf7108.jpg",
           "asset:uploads/474de1431bc1b627f71d.jpg",
           "asset:uploads/1a7b883e547588cdf42a.jpg"
+        ]
+      },
+      {
+        "id": "34",
+        "category": "هوية بصرية",
+        "title": "مارشا مارلو: دليل الهوية",
+        "desc": "دليل هوية تطبيق مارشا مارلو لتبادل المنتجات، يشمل الشعار وأيقونة التبادل والألوان والخطوط ونبرة الصوت ومنشورات التواصل والتطبيقات.",
+        "tags": [
+          "هوية بصرية",
+          "دليل",
+          "شعار",
+          "تطبيق",
+          "تواصل اجتماعي"
+        ],
+        "company": "Marcha Marlo",
+        "year": "",
+        "accent": "#F05824",
+        "featured": false,
+        "image": "asset:uploads/7f2d388b24210a99aa10.jpg",
+        "screens": [
+          "asset:uploads/2d310f6217ce27fc1fd8.jpg",
+          "asset:uploads/23e8754a6e472726abc6.jpg",
+          "asset:uploads/14301390acd3057bc917.jpg",
+          "asset:uploads/f1f1d1dedce936717f8b.jpg",
+          "asset:uploads/760443aa84833d4c7249.jpg",
+          "asset:uploads/3fee30d8bb971c976d1f.jpg",
+          "asset:uploads/cfa26490034778670ed7.jpg",
+          "asset:uploads/ebc7ba80d7f0b3828288.jpg",
+          "asset:uploads/37f9e1d7d4556282a8cb.jpg",
+          "asset:uploads/b085b147f693ad11185b.jpg",
+          "asset:uploads/991b0a244841a148c654.jpg",
+          "asset:uploads/97b9c35a8c731135ca24.jpg",
+          "asset:uploads/ded53ab1b4b017d10783.jpg",
+          "asset:uploads/b8dcfef56d7d2fb8c4b6.jpg",
+          "asset:uploads/f2d5fbd2588493f3a75e.jpg",
+          "asset:uploads/528cc068c4f2b11e6602.jpg",
+          "asset:uploads/af494dbdb00dc8469ecd.jpg",
+          "asset:uploads/e62442d4ed118916c36c.jpg"
         ]
       },
       {
