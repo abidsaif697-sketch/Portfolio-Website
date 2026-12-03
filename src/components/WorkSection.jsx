@@ -4,27 +4,39 @@ import { useLocale } from '../hooks/useLocale';
 import { useAdmin } from '../hooks/useAdmin';
 import ProjectModal from './ProjectModal';
 import Rich from './Rich';
-import { PROJECT_GROUPS, pickFeatured, projectGroups, visibleProjects } from '../data/siteModel';
+import { PROJECT_GROUPS, projectGroups, visibleProjects } from '../data/siteModel';
 import './Work.css';
 
-const FIRST_COUNT = 9;
+const FIRST_COUNT = 12;
 const GROUP_LABEL = { uiux: 'filterUiux', social: 'filterSocial', branding: 'filterBranding', concepts: 'filterConcepts' };
 
-function Card({ project, large, viewLabel, onOpen }) {
+// "Bfare: Brand Guidelines" reads as "Bfare" in the list; the category sits beside it.
+const shortName = title => title.split(/[:：]/)[0].trim();
+
+function Row({ project, number, active, onActivate, onOpen }) {
   return (
-    <li className={large ? 'work-card large' : 'work-card'}>
-      {/* The title sits under the artwork so it never collides with lettering in the design. */}
-      <button type="button" onClick={() => onOpen(project)}>
-        <span className="work-art">
-          <img src={project.image} alt="" loading="lazy" decoding="async" />
-          <span className="work-view" aria-hidden="true">{viewLabel}</span>
-        </span>
-        <span className="work-meta">
-          <small>{project.category}</small>
-          <strong>{project.title}</strong>
-        </span>
+    <li className={active ? 'work-row active' : 'work-row'}>
+      <button type="button" onPointerEnter={onActivate} onFocus={onActivate} onClick={() => onOpen(project)}>
+        <span className="work-num" aria-hidden="true">{String(number).padStart(2, '0')}</span>
+        {/* Small cover for touch screens, where there is nothing to hover. */}
+        <img className="work-thumb" src={project.image} alt="" loading="lazy" decoding="async" />
+        <span className="work-name">{shortName(project.title)}</span>
+        <small>{project.category}</small>
       </button>
     </li>
+  );
+}
+
+function Preview({ project, viewLabel, onOpen }) {
+  return (
+    <aside className="work-preview">
+      <button type="button" className="work-art" onClick={() => onOpen(project)} tabIndex={-1} aria-hidden="true">
+        <img key={project.id} src={project.image} alt="" decoding="async" />
+      </button>
+      <h3>{project.title}</h3>
+      <p>{project.desc}</p>
+      <button type="button" className="work-view" onClick={() => onOpen(project)}>{viewLabel}</button>
+    </aside>
   );
 }
 
@@ -36,6 +48,7 @@ export default function WorkSection() {
   const t = content.text;
   const [filter, setFilter] = useState('all');
   const [expanded, setExpanded] = useState(false);
+  const [activeId, setActiveId] = useState(null);
   const [modalProject, setModalProject] = useState(null);
 
   const projects = visibleProjects(content.projects);
@@ -44,10 +57,10 @@ export default function WorkSection() {
   const inGroup = (project, group) => groupsById.get(project.id)?.includes(group);
   const groups = PROJECT_GROUPS.filter(group => projects.some(p => inGroup(p, group)));
 
-  const featured = filter === 'all' ? pickFeatured(projects) : [];
-  const rest = projects.filter(p => !featured.includes(p) && (filter === 'all' || inGroup(p, filter)));
-  const limit = filter === 'all' && !expanded ? FIRST_COUNT - featured.length : rest.length;
-  const canExpand = filter === 'all' && rest.length > FIRST_COUNT - featured.length;
+  const list = projects.filter(p => filter === 'all' || inGroup(p, filter));
+  const canExpand = list.length > FIRST_COUNT;
+  const shown = expanded ? list : list.slice(0, FIRST_COUNT);
+  const active = shown.find(p => p.id === activeId) || shown[0];
 
   return (
     <section id="work" ref={ref} className="work">
@@ -70,14 +83,17 @@ export default function WorkSection() {
         ))}
       </div>
 
-      {featured.length > 0 && (
-        <ul className={`work-featured count-${featured.length}`}>
-          {featured.map((project, i) => <Card key={project.id} project={project} large={i === 0} viewLabel={t.viewProject} onOpen={setModalProject} />)}
-        </ul>
+      {active && (
+        <div className="work-index">
+          <ol className="work-list">
+            {shown.map((project, i) => (
+              <Row key={project.id} project={project} number={i + 1} active={project.id === active.id}
+                onActivate={() => setActiveId(project.id)} onOpen={setModalProject} />
+            ))}
+          </ol>
+          <Preview project={active} viewLabel={t.viewProject} onOpen={setModalProject} />
+        </div>
       )}
-      <ul className="work-grid">
-        {rest.slice(0, limit).map(project => <Card key={project.id} project={project} viewLabel={t.viewProject} onOpen={setModalProject} />)}
-      </ul>
 
       {canExpand && (
         <button type="button" className="work-more" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>
