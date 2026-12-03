@@ -306,7 +306,7 @@
         ]
       },
       {
-        "id": "22",
+        "id": "06",
         "category": "Brand Identity",
         "title": "Riding Pink: Brand Guidelines",
         "desc": "Brand guidelines and app screens for Riding Pink, a women-only ride-hailing network in Malaysia, covering logo, colour, typography, interface and imagery.",
@@ -358,7 +358,7 @@
         ]
       },
       {
-        "id": "23",
+        "id": "07",
         "category": "Brand Identity",
         "title": "RAI: Brand Guidelines",
         "desc": "Brand guidelines for RAI, the first relationship AI app, covering logo, colour, typography, website components, app screens and mockups.",
@@ -408,7 +408,7 @@
         ]
       },
       {
-        "id": "24",
+        "id": "08",
         "category": "Brand Identity",
         "title": "Pacha: Brand Guidelines",
         "desc": "Brand guidelines and app screens for Pacha, an e-commerce app for Android and iOS, covering logo, colour, typography, interface and applications.",
@@ -458,7 +458,7 @@
         ]
       },
       {
-        "id": "25",
+        "id": "09",
         "category": "Brand Identity",
         "title": "Khuld Builders & Developers: Brand Guidelines",
         "desc": "Brand guidelines for Khuld Builders & Developers, covering logo, colour, typography, website components and applications.",
@@ -511,7 +511,7 @@
         ]
       },
       {
-        "id": "26",
+        "id": "10",
         "category": "Brand Identity",
         "title": "Atlantis Tech: Brand Guidelines",
         "desc": "Brand guidelines for Atlantis Tech, a talent and software platform, covering logo, colour, typography, website components and applications.",
@@ -563,7 +563,7 @@
         ]
       },
       {
-        "id": "27",
+        "id": "11",
         "category": "Brand Identity",
         "title": "Seven Oceans Digital Marketing: Brand Guidelines",
         "desc": "Brand guidelines for Seven Oceans Digital Marketing Private Ltd., covering the wave-striped 7 logo, ocean palette, typography and a social media post system.",
@@ -600,7 +600,7 @@
         ]
       },
       {
-        "id": "28",
+        "id": "12",
         "category": "Brand Identity",
         "title": "Khaalis: Brand Guidelines",
         "desc": "Brand guidelines for Khaalis, covering the leaf logo, clear space, colour palette and typography.",
@@ -631,7 +631,7 @@
         ]
       },
       {
-        "id": "29",
+        "id": "13",
         "category": "Brand Identity",
         "title": "Halfur Tech: Brand Guidelines",
         "desc": "Brand guidelines for Halfur Tech, covering the logo and its construction, colour and contrast, typography, slide grid and graphic devices.",
@@ -668,7 +668,7 @@
         ]
       },
       {
-        "id": "30",
+        "id": "14",
         "category": "Brand Identity",
         "title": "TriLink Internet: Brand Guidelines",
         "desc": "Brand guidelines for TriLink Internet, covering the logo, colour palette and contrast, typography, signal-arc graphic language, icons, components and applications.",
@@ -707,7 +707,7 @@
         ]
       },
       {
-        "id": "31",
+        "id": "15",
         "category": "Brand Identity",
         "title": "RAMC Events Arabia: Brand Guidelines",
         "desc": "Brand guidelines for RAMC Events Arabia, an event management company in Riyadh, covering the logo, colour, typography, graphic devices, service icons and applications.",
@@ -746,7 +746,7 @@
         ]
       },
       {
-        "id": "32",
+        "id": "16",
         "category": "Brand Identity",
         "title": "Atlantis RCM: Brand Guidelines",
         "desc": "Brand guidelines for Atlantis Revenue Cycle Management, covering the logo and lockups, blue and teal palette, Poppins typography, graphic language, interface elements and applications.",
@@ -786,7 +786,7 @@
         ]
       },
       {
-        "id": "33",
+        "id": "17",
         "category": "Brand Identity",
         "title": "Cable Internet USA: Brand Guidelines",
         "desc": "Brand guidelines for Cable Internet USA, an internet and cable TV comparison service, covering the logo, navy and red palette, typography, graphic language, icons, social templates and stationery.",
@@ -824,7 +824,7 @@
         ]
       },
       {
-        "id": "34",
+        "id": "18",
         "category": "Brand Identity",
         "title": "Marcha Marlo: Brand Guidelines",
         "desc": "Brand guidelines for Marcha Marlo, a product swapping app, covering the logo and swap icon, colour, Poppins typography, voice, social post system and applications.",
@@ -862,7 +862,7 @@
         ]
       },
       {
-        "id": "35",
+        "id": "19",
         "category": "Brand Identity",
         "title": "PRIME: Unofficial Brand Guideline Concept",
         "desc": "Unofficial brand guideline concept for PRIME, not affiliated with the brand: oversized typography, every hydration flavour, multipacks, sticks, energy and shakes, posters, story and outdoor.",
@@ -921,7 +921,7 @@
         ]
       },
       {
-        "id": "06",
+        "id": "20",
         "year": "",
         "accent": "#3A50A2",
         "image": "asset:uploads/55221229be0332e9cd6e.webp",
@@ -1007,10 +1007,10 @@
         ],
         "hidden": true,
         "featured": true,
-        "id": "07"
+        "id": "21"
       },
       {
-        "id": "08",
+        "id": "22",
         "category": "UI/UX Design",
         "title": "Ride-Sharing App UI/UX Design",
         "company": "QIDMS International · Qatar",
@@ -1034,7 +1034,7 @@
         "hidden": true
       },
       {
-        "id": "09",
+        "id": "23",
         "category": "Social Media Campaign",
         "title": "Prime Social Media Campaign 2024",
         "company": "Abid Saif · Freelance",
@@ -1056,10 +1056,11 @@
           "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
           "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "10",
+        "id": "24",
         "category": "Social Media Design",
         "title": "Social Media Campaigns 2024",
         "company": "Abid Saif · Freelance",
@@ -1090,7 +1091,7 @@
         "featured": false
       },
       {
-        "id": "11",
+        "id": "25",
         "category": "Arabic Ad Design",
         "title": "Arabic Social Media Ad Design",
         "company": "Abid Saif · Freelance",
@@ -1121,7 +1122,7 @@
         "featured": false
       },
       {
-        "id": "12",
+        "id": "26",
         "category": "Healthcare Social Media",
         "title": "Kulud Pharmacy Social Media Design",
         "company": "Kulud Pharmacy · Qatar",
@@ -1151,7 +1152,7 @@
         "featured": false
       },
       {
-        "id": "13",
+        "id": "27",
         "category": "Corporate Social Media",
         "title": "Atlantis BPO Social Media Design",
         "company": "Atlantis Tech · USA",
@@ -1176,7 +1177,7 @@
         "featured": false
       },
       {
-        "id": "14",
+        "id": "28",
         "category": "App Marketing",
         "title": "Marcha App Launch Campaign",
         "company": "Atlantis Tech · USA",
@@ -1195,7 +1196,7 @@
         "featured": false
       },
       {
-        "id": "15",
+        "id": "29",
         "category": "Concept Project (Unofficial)",
         "title": "Design Challenge: Famous Brands",
         "company": "Personal Project",
@@ -1217,7 +1218,7 @@
         "featured": false
       },
       {
-        "id": "16",
+        "id": "30",
         "category": "Concept Project (Unofficial)",
         "title": "Nokia Concept Promotional Designs",
         "company": "Personal Project",
@@ -1241,7 +1242,7 @@
         "featured": false
       },
       {
-        "id": "17",
+        "id": "31",
         "category": "Social Media Design",
         "title": "Webber Naturals Social Media Design",
         "company": "Webber Naturals",
@@ -1263,7 +1264,7 @@
         "featured": false
       },
       {
-        "id": "18",
+        "id": "32",
         "category": "Social Media Design",
         "title": "RK Organics Social Media Design",
         "company": "Rk Organics · Collaboration",
@@ -1281,7 +1282,7 @@
         "featured": false
       },
       {
-        "id": "19",
+        "id": "33",
         "category": "Real Estate Marketing",
         "title": "Khuld Builders Real Estate Social Media",
         "company": "Khuld Builders & Developers · Pakistan",
@@ -1298,10 +1299,11 @@
           "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
           "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "20",
+        "id": "34",
         "category": "Social Media Design",
         "title": "Khaalis Social Media Design, Saudi Arabia",
         "company": "Khaalis · Saudi Arabia",
@@ -1319,10 +1321,11 @@
           "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
           "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "21",
+        "id": "35",
         "category": "Infographic Design",
         "title": "Meat Cuts Infographic",
         "company": "QIDMS International · Qatar",
@@ -1339,7 +1342,8 @@
           "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
           "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       }
     ],
     "experience": [
@@ -1924,7 +1928,7 @@
         ]
       },
       {
-        "id": "22",
+        "id": "06",
         "category": "هوية بصرية",
         "title": "Riding Pink: دليل الهوية البصرية",
         "desc": "دليل الهوية البصرية وشاشات تطبيق Riding Pink، شبكة نقل خاصة بالنساء في ماليزيا، ويشمل الشعار والألوان والخطوط والواجهة والصور.",
@@ -1976,7 +1980,7 @@
         ]
       },
       {
-        "id": "23",
+        "id": "07",
         "category": "هوية بصرية",
         "title": "RAI: دليل الهوية البصرية",
         "desc": "دليل الهوية البصرية لتطبيق RAI، أول تطبيق ذكاء اصطناعي للعلاقات، ويشمل الشعار والألوان والخطوط ومكوّنات الموقع وشاشات التطبيق والمجسّمات.",
@@ -2026,7 +2030,7 @@
         ]
       },
       {
-        "id": "24",
+        "id": "08",
         "category": "هوية بصرية",
         "title": "Pacha: دليل الهوية البصرية",
         "desc": "دليل الهوية البصرية وشاشات تطبيق Pacha للتسوق الإلكتروني على أندرويد وآي أو إس، ويشمل الشعار والألوان والخطوط والواجهة والتطبيقات.",
@@ -2076,7 +2080,7 @@
         ]
       },
       {
-        "id": "25",
+        "id": "09",
         "category": "هوية بصرية",
         "title": "خولد للبناء والتطوير: دليل الهوية البصرية",
         "desc": "دليل الهوية البصرية لشركة خولد للبناء والتطوير، ويشمل الشعار والألوان والخطوط ومكوّنات الموقع والتطبيقات.",
@@ -2129,7 +2133,7 @@
         ]
       },
       {
-        "id": "26",
+        "id": "10",
         "category": "هوية بصرية",
         "title": "Atlantis Tech: دليل الهوية البصرية",
         "desc": "دليل الهوية البصرية لـ Atlantis Tech، منصة للمواهب والحلول البرمجية، ويشمل الشعار والألوان والخطوط ومكوّنات الموقع والتطبيقات.",
@@ -2181,7 +2185,7 @@
         ]
       },
       {
-        "id": "27",
+        "id": "11",
         "category": "هوية بصرية",
         "title": "سفن أوشنز للتسويق الرقمي: دليل الهوية",
         "desc": "دليل هوية سفن أوشنز للتسويق الرقمي، يشمل الشعار والألوان والخطوط ونظام منشورات التواصل الاجتماعي.",
@@ -2218,7 +2222,7 @@
         ]
       },
       {
-        "id": "28",
+        "id": "12",
         "category": "هوية بصرية",
         "title": "خالص: دليل الهوية",
         "desc": "دليل هوية خالص، يشمل الشعار والمساحة الآمنة والألوان والخطوط.",
@@ -2249,7 +2253,7 @@
         ]
       },
       {
-        "id": "29",
+        "id": "13",
         "category": "هوية بصرية",
         "title": "هالفر تك: دليل الهوية",
         "desc": "دليل هوية هالفر تك، يشمل الشعار وبنيته والألوان والتباين والخطوط وشبكة العروض والعناصر الرسومية.",
@@ -2286,7 +2290,7 @@
         ]
       },
       {
-        "id": "30",
+        "id": "14",
         "category": "هوية بصرية",
         "title": "تراي لينك للإنترنت: دليل الهوية",
         "desc": "دليل هوية تراي لينك للإنترنت، يشمل الشعار والألوان والتباين والخطوط واللغة البصرية والأيقونات والعناصر والتطبيقات.",
@@ -2325,7 +2329,7 @@
         ]
       },
       {
-        "id": "31",
+        "id": "15",
         "category": "هوية بصرية",
         "title": "رامك للفعاليات العربية: دليل الهوية",
         "desc": "دليل هوية رامك للفعاليات العربية، شركة إدارة الفعاليات في الرياض، يشمل الشعار والألوان والخطوط والعناصر الرسومية وأيقونات الخدمات والتطبيقات.",
@@ -2364,7 +2368,7 @@
         ]
       },
       {
-        "id": "32",
+        "id": "16",
         "category": "هوية بصرية",
         "title": "أتلانتس لإدارة دورة الإيرادات: دليل الهوية",
         "desc": "دليل هوية أتلانتس لإدارة دورة الإيرادات، يشمل الشعار وتركيباته والألوان والخطوط واللغة البصرية وعناصر الواجهة والتطبيقات.",
@@ -2404,7 +2408,7 @@
         ]
       },
       {
-        "id": "33",
+        "id": "17",
         "category": "هوية بصرية",
         "title": "كيبل إنترنت يو إس إيه: دليل الهوية",
         "desc": "دليل هوية كيبل إنترنت يو إس إيه، خدمة مقارنة عروض الإنترنت والتلفزيون، يشمل الشعار والألوان والخطوط واللغة البصرية والأيقونات وقوالب التواصل والقرطاسية.",
@@ -2442,7 +2446,7 @@
         ]
       },
       {
-        "id": "34",
+        "id": "18",
         "category": "هوية بصرية",
         "title": "مارشا مارلو: دليل الهوية",
         "desc": "دليل هوية تطبيق مارشا مارلو لتبادل المنتجات، يشمل الشعار وأيقونة التبادل والألوان والخطوط ونبرة الصوت ومنشورات التواصل والتطبيقات.",
@@ -2480,7 +2484,7 @@
         ]
       },
       {
-        "id": "35",
+        "id": "19",
         "category": "هوية بصرية",
         "title": "برايم: مفهوم غير رسمي لدليل الهوية",
         "desc": "مفهوم غير رسمي لدليل هوية برايم، غير تابع للعلامة: خطوط ضخمة وجميع النكهات والعبوات المتعددة والأعواد ومشروبات الطاقة والمخفوقات والملصقات.",
@@ -2539,7 +2543,7 @@
         ]
       },
       {
-        "id": "06",
+        "id": "20",
         "year": "",
         "accent": "#3A50A2",
         "image": "asset:uploads/55221229be0332e9cd6e.webp",
@@ -2625,10 +2629,10 @@
         ],
         "hidden": true,
         "featured": true,
-        "id": "07"
+        "id": "21"
       },
       {
-        "id": "08",
+        "id": "22",
         "category": "تصميم UI/UX",
         "title": "تصميم واجهة تطبيق مشاركة الرحلات",
         "company": "QIDMS International · قطر",
@@ -2652,7 +2656,7 @@
         "hidden": true
       },
       {
-        "id": "09",
+        "id": "23",
         "category": "حملة وسائل التواصل الاجتماعي",
         "title": "حملة برايم على وسائل التواصل 2024",
         "company": "عابد سيف · عمل حر",
@@ -2674,10 +2678,11 @@
           "asset:portfolio/prime-campaign-2024/af1500204572777.66ab37001e934.jpg",
           "asset:portfolio/prime-campaign-2024/e2fe4f204572777.66ab37001f7c3.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "10",
+        "id": "24",
         "category": "تصميم وسائل التواصل",
         "title": "حملات وسائل التواصل الاجتماعي 2024",
         "company": "عابد سيف · عمل حر",
@@ -2708,7 +2713,7 @@
         "featured": false
       },
       {
-        "id": "11",
+        "id": "25",
         "category": "تصميم الإعلانات العربية",
         "title": "تصميم إعلانات عربية لوسائل التواصل",
         "company": "عابد سيف · عمل حر",
@@ -2739,7 +2744,7 @@
         "featured": false
       },
       {
-        "id": "12",
+        "id": "26",
         "category": "وسائل التواصل في القطاع الصحي",
         "title": "تصاميم التواصل الاجتماعي لصيدليات كلود",
         "company": "صيدليات كلود · قطر",
@@ -2769,7 +2774,7 @@
         "featured": false
       },
       {
-        "id": "13",
+        "id": "27",
         "category": "وسائل التواصل المؤسسية",
         "title": "تصاميم التواصل الاجتماعي لأتلانتس BPO",
         "company": "Atlantis Tech · USA",
@@ -2794,7 +2799,7 @@
         "featured": false
       },
       {
-        "id": "14",
+        "id": "28",
         "category": "تسويق التطبيقات",
         "title": "حملة إطلاق تطبيق مارشا",
         "company": "Atlantis Tech · USA",
@@ -2813,7 +2818,7 @@
         "featured": false
       },
       {
-        "id": "15",
+        "id": "29",
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تحدي التصميم: علامات تجارية شهيرة",
         "company": "مشروع شخصي",
@@ -2835,7 +2840,7 @@
         "featured": false
       },
       {
-        "id": "16",
+        "id": "30",
         "category": "مشروع مفاهيمي (غير رسمي)",
         "title": "تصاميم ترويجية مفاهيمية لنوكيا",
         "company": "مشروع شخصي",
@@ -2859,7 +2864,7 @@
         "featured": false
       },
       {
-        "id": "17",
+        "id": "31",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لـ Webber Naturals",
         "company": "Webber Naturals",
@@ -2881,7 +2886,7 @@
         "featured": false
       },
       {
-        "id": "18",
+        "id": "32",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لـ RK Organics",
         "company": "Rk Organics · Collaboration",
@@ -2899,7 +2904,7 @@
         "featured": false
       },
       {
-        "id": "19",
+        "id": "33",
         "category": "التسويق العقاري",
         "title": "التسويق العقاري لشركة خلد للإنشاءات",
         "company": "Khuld Builders & Developers · Pakistan",
@@ -2916,10 +2921,11 @@
           "asset:portfolio/khuld-builders-and-developers-social-media/0d2d2b141250137.647d97b6a4df8.jpg",
           "asset:portfolio/khuld-builders-and-developers-social-media/b0f2e3141250137.6250107107f87.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "20",
+        "id": "34",
         "category": "تصميم وسائل التواصل",
         "title": "تصاميم التواصل الاجتماعي لعلامة خالص",
         "company": "Khaalis · السعودية",
@@ -2937,10 +2943,11 @@
           "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/4820c8181360837.651af9d932ff3.jpg",
           "asset:portfolio/khaalis-saudi-arabia-social-media-designs-2023/48b985181360837.651af9d933e3e.jpg"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       },
       {
-        "id": "21",
+        "id": "35",
         "category": "تصميم إنفوجرافيك",
         "title": "إنفوجرافيك قطع اللحوم",
         "company": "QIDMS International · قطر",
@@ -2957,7 +2964,8 @@
           "asset:portfolio/meat-cuts-chart/2e3f6590100685.5e0dd4ba89b8e.png",
           "asset:portfolio/meat-cuts-chart/23cc7b90100685.5e0dd4ba8a4fa.png"
         ],
-        "featured": false
+        "featured": false,
+        "hidden": true
       }
     ],
     "experience": [
