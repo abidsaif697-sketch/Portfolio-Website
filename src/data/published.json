@@ -8,15 +8,16 @@
     },
     "hero": {
       "media": {
-        "type": "image",
-        "src": "asset:hero.jpg",
         "scale": 1.2,
         "posX": 0,
         "posY": 54,
         "brightness": 150,
         "contrast": 105,
         "blur": 0,
-        "overlayStrength": 12
+        "overlayStrength": 12,
+        "type": "image",
+        "src": "asset:hero.jpg",
+        "lightSrc": "asset:uploads/e5408a4689ae8e17e57d.webp"
       },
       "bio": "8+ years designing user-centred apps, websites and brands for teams in Qatar and abroad.",
       "roles": [
@@ -2012,15 +2013,16 @@
     },
     "hero": {
       "media": {
-        "type": "image",
-        "src": "asset:hero.jpg",
         "scale": 1.2,
         "posX": 0,
         "posY": 54,
         "brightness": 150,
         "contrast": 105,
         "blur": 0,
-        "overlayStrength": 12
+        "overlayStrength": 12,
+        "type": "image",
+        "src": "asset:hero.jpg",
+        "lightSrc": "asset:uploads/e5408a4689ae8e17e57d.webp"
       },
       "bio": "أكثر من 8 سنوات في تصميم تطبيقات ومواقع وهويات تتمحور حول المستخدم، لفرق في قطر وخارجها.",
       "roles": [
